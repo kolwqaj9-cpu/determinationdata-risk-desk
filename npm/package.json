@@ -1,0 +1,46 @@
+{
+  "name": "@determinationdata/risk-desk",
+  "version": "0.1.0",
+  "description": "Zero-key CLI and MCP server for the Determination Data U.S. federal filing late-remittance register (public sample tier).",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "compliance",
+    "risk",
+    "form-5500",
+    "osha",
+    "usaspending",
+    "federal-filings",
+    "counterparty-risk"
+  ],
+  "license": "MIT",
+  "author": "Strata Data LLC (dba Determination Data) <records@determinationdata.com>",
+  "homepage": "https://determinationdata.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kolwqaj9-cpu/determinationdata-risk-desk.git"
+  },
+  "bugs": {
+    "url": "https://determinationdata.com/dispute.html"
+  },
+  "bin": {
+    "risk-desk": "bin/risk-desk.js",
+    "determinationdata-risk-desk": "bin/risk-desk.js"
+  },
+  "main": "src/client.js",
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node test/smoke.js"
+  }
+}

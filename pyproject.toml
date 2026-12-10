@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "determinationdata-risk-desk"
+version = "0.1.1"
+description = "Zero-key client and MCP server for the Determination Data U.S. federal filing late-remittance register (public sample tier)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Strata Data LLC (dba Determination Data)", email = "records@determinationdata.com" }]
+keywords = [
+  "mcp", "model-context-protocol", "compliance", "risk",
+  "form-5500", "osha", "usaspending", "federal-filings", "counterparty-risk",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Intended Audience :: Legal Industry",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business :: Financial",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://determinationdata.com"
+Methodology = "https://determinationdata.com/briefs/"
+Sample = "https://determinationdata.com/sample/"
+"Data disputes" = "https://determinationdata.com/dispute.html"
+Repository = "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk"
+
+[project.scripts]
+determinationdata-risk-desk = "determinationdata_risk_desk.mcp_server:main"
+risk-desk = "determinationdata_risk_desk.mcp_server:main"
+
+[tool.setuptools]
+packages = ["determinationdata_risk_desk"]
+
+[tool.setuptools.package-data]
+determinationdata_risk_desk = ["py.typed"]

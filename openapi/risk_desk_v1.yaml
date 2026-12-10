@@ -1,0 +1,231 @@
+openapi: 3.0.3
+info:
+  title: Determination Data — Cross-Registry Risk Desk
+  version: 1.0.0
+  description: |
+    Zero-key lookup of U.S. organisations in the Determination Data late-remittance
+    register. Returns the outstanding Form 5500 Schedule H late participant remittance,
+    a cross-registry risk indicator, the within-state percentile, and pre-built OSHA /
+    USAspending verification links.
+
+    Public 1,000-row sample of a 57,013-entity register (snapshot 2026-12-09).
+    Entity-level records only, no PII. Not a consumer report. Business-to-business use only.
+  contact:
+    name: Strata Data LLC (dba Determination Data)
+    email: records@determinationdata.com
+    url: https://determinationdata.com
+  license:
+    name: MIT
+    url: https://determinationdata.com/terms.html
+  termsOfService: https://determinationdata.com/terms.html
+externalDocs:
+  description: Methodology and codebook
+  url: https://determinationdata.com/briefs/
+
+servers:
+  - url: https://determinationdata.com
+    description: Production — live since 2026-12-10 (three endpoints verified HTTP 200)
+
+tags:
+  - name: Lookup
+    description: Entity-level queries against the public extract
+  - name: Reference
+    description: Dataset metadata and compliance position
+
+paths:
+  /risk-desk/v1/lookup:
+    get:
+      tags: [Lookup]
+      operationId: lookupEntity
+      summary: Look up an organisation by legal name
+      description: |
+        Case-insensitive substring match on the normalised legal name, optionally
+        narrowed to one two-letter state code. Results are ordered by outstanding
+        late-remittance balance, largest first.
+      parameters:
+        - name: name
+          in: query
+          required: true
+          description: Legal name or fragment, case-insensitive.
+          schema:
+            type: string
+            minLength: 1
+            example: levain
+        - name: state
+          in: query
+          required: false
+          description: Two-letter state filter.
+          schema:
+            type: string
+            pattern: '^[A-Za-z]{2}$'
+            example: NY
+        - name: limit
+          in: query
+          required: false
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 50
+            default: 20
+      responses:
+        '200':
+          description: Matches from the public sample
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/LookupResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+
+  /risk-desk/v1/state/{state}:
+    get:
+      tags: [Lookup]
+      operationId: entitiesByState
+      summary: Largest outstanding filers in one jurisdiction
+      parameters:
+        - name: state
+          in: path
+          required: true
+          description: Two-letter state code.
+          schema:
+            type: string
+            pattern: '^[A-Za-z]{2}$'
+            example: TX
+        - name: limit
+          in: query
+          required: false
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 50
+            default: 25
+      responses:
+        '200':
+          description: Entities in that jurisdiction
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/StateResponse'
+        '400':
+          $ref: '#/components/responses/BadRequest'
+
+  /risk-desk/v1/info:
+    get:
+      tags: [Reference]
+      operationId: sampleInfo
+      summary: Describe the dataset
+      description: Row count, columns, snapshot date and compliance position of the public extract.
+      responses:
+        '200':
+          description: Dataset metadata
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SampleInfo'
+
+components:
+  responses:
+    BadRequest:
+      description: Invalid query
+      content:
+        application/json:
+          schema:
+            type: object
+            properties:
+              error:
+                type: string
+  schemas:
+    Entity:
+      type: object
+      properties:
+        norm_name:
+          type: string
+          example: LEVAIN BAKERY
+        state:
+          type: string
+          example: NY
+        zip5:
+          type: string
+          example: '10001'
+        ein_masked:
+          type: string
+          nullable: true
+          example: '**-***1234'
+        late_amt_usd:
+          type: number
+          format: double
+          example: 18882.0
+        risk_light:
+          type: string
+          description: Cross-registry risk indicator.
+          example: RED_MULTI_HOP
+        naics2:
+          type: string
+          nullable: true
+          example: '72'
+        state_pct:
+          type: number
+          format: double
+          nullable: true
+          description: Within-state percentile of the outstanding balance.
+          example: 91.2
+        osha_search:
+          type: string
+          format: uri
+        usaspending_search:
+          type: string
+          format: uri
+    LookupResponse:
+      type: object
+      properties:
+        matches:
+          type: integer
+        rows:
+          type: array
+          items:
+            $ref: '#/components/schemas/Entity'
+        notice:
+          type: string
+    StateResponse:
+      type: object
+      properties:
+        state:
+          type: string
+        rows:
+          type: integer
+        entities:
+          type: array
+          items:
+            $ref: '#/components/schemas/Entity'
+        notice:
+          type: string
+    SampleInfo:
+      type: object
+      properties:
+        source:
+          type: string
+          format: uri
+        method:
+          type: string
+          format: uri
+        rows:
+          type: integer
+          example: 1000
+        rows_with_late_balance:
+          type: integer
+        outstanding_late_usd_in_sample:
+          type: number
+        red_multi_hop_rows:
+          type: integer
+        columns:
+          type: array
+          items:
+            type: string
+        register_size:
+          type: integer
+          example: 57013
+        snapshot:
+          type: string
+          example: '2026-12-09'
+        notice:
+          type: string
