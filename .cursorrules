@@ -1,0 +1,32 @@
+# .cursorrules — Determination Data public lattice
+#
+# This repository ships a client for a *hashed* public data product. Read these
+# before writing any code that touches an EIN.
+
+## Non-negotiables
+1. Never send a raw EIN to any endpoint. The only server-side identifier is a
+   20-character hex token = first 20 chars of sha256("DDR-PD-2026:" + EIN zero-padded to 9).
+2. Never write an EIN to a log, a fixture, a test snapshot, or a commit message.
+   Tests use synthetic 9-digit strings that are not valid EINs.
+3. Never claim a tier implies creditworthiness, licence status, or good standing.
+   A tier is a federal filing state: 3 = 2023 final return, 2 = no 2023 filing,
+   1 = still filing.
+4. Never present "not in lattice" as "clean". Absence means the entity is outside
+   the 25 published NAICS verticals, or missing from the reconciled extract.
+
+## Canonical endpoints (read-only, no auth)
+  GET https://determinationdata.com/blind-index/openddr_blind_index.parquet
+  GET https://determinationdata.com/blind-index/heavy-civil.parquet
+  GET https://determinationdata.com/blind-index/verify-index/<first two hex chars>.json
+  GET https://determinationdata.com/badge/<token>.svg
+  GET https://determinationdata.com/verify/?h=<token>
+
+## Canonical hash, in three languages
+    python: hashlib.sha256(("DDR-PD-2026:" + ein.zfill(9)).encode()).hexdigest().upper()
+    js:     crypto.subtle.digest('SHA-256', new TextEncoder().encode('DDR-PD-2026:' + ein.padStart(9,'0')))
+    sql:    upper(sha256('DDR-PD-2026:' || lpad(ein, 9, '0')))
+
+## Style
+- Prefer range reads (DuckDB over HTTPS) over downloading the whole parquet.
+- The shard JSON is ~10 KB per file; batch by prefix, not one request per row.
+- Any network call must degrade to a clear error, never to a fabricated row.

@@ -1,0 +1,170 @@
+{
+ "_meta": {
+  "file": "risk_ledger.json",
+  "purpose": "jury-machine demonstration: three-signature rule applied to six records",
+  "rule": "HIGH_RISK_ALERT requires 3/3 votes + a signed .gov dossier",
+  "measured_context": {
+   "sample_base_entities": 1388,
+   "termination_rate": 0.029351,
+   "sponsor_attrition_2y": 0.12069
+  }
+ },
+ "records": [
+  {
+   "public_id": "DDR-S1-01-CH-A01-00",
+   "entity_hash": "EC08F9301658C8337EC465A4A398FB2673A31D3E8A6D3D5E78DC767C7C039630",
+   "naics4": "2381",
+   "state": "CA",
+   "gov_source_url": "https://sam.gov/content/entity-information",
+   "retrieved_at": "2026-12-10",
+   "gov_dossier_sha256": "4d499d3ff98c44b8651b01b97a42d1130b618aee0425754482b838c11f17cd0b",
+   "votes": {
+    "prosecutor_evidence_vote": true,
+    "skeptic_cpa_partner_vote": true,
+    "cross_agency_anchor_vote": true
+   },
+   "narrative": "Two filings disagree on the covered-life count for the same EIN and plan number.",
+   "label": "HIGH_RISK_ALERT",
+   "openddr_payload": {
+    "dataset": "US Contractor Federal Filing Risk Register",
+    "entity_hash": "EC08F9301658C8337EC465A4A398FB2673A31D3E8A6D3D5E78DC767C7C039630",
+    "naics4": "2381",
+    "state": "CA",
+    "source_url": "https://sam.gov/content/entity-information",
+    "retrieved_at": "2026-12-10",
+    "public_id": "DDR-S1-01-CH-A01-00"
+   },
+   "openddr_sha256": "db5b1ce92275ebf5a6dd1e4d9ecff19782d59ee4baf00e0b65d206284d3b3130"
+  },
+  {
+   "public_id": "DDR-S1-01-CH-A01-01",
+   "entity_hash": "98EEF9076401DB0EEAD3971FA6D05F76A0B14FF3B95FADC07F3AC2D4E57087D4",
+   "naics4": "2381",
+   "state": "TX",
+   "gov_source_url": "https://www.dol.gov/agencies/ebsa",
+   "retrieved_at": "2026-12-10",
+   "gov_dossier_sha256": "1f6442aa28296df85ff2bfd4291e51ea33393a01f6a442f9f0c38bf2bb67875d",
+   "votes": {
+    "prosecutor_evidence_vote": true,
+    "skeptic_cpa_partner_vote": true,
+    "cross_agency_anchor_vote": true
+   },
+   "narrative": "Two filings disagree on the covered-life count for the same EIN and plan number.",
+   "label": "HIGH_RISK_ALERT",
+   "openddr_payload": {
+    "dataset": "US Contractor Federal Filing Risk Register",
+    "entity_hash": "98EEF9076401DB0EEAD3971FA6D05F76A0B14FF3B95FADC07F3AC2D4E57087D4",
+    "naics4": "2381",
+    "state": "TX",
+    "source_url": "https://www.dol.gov/agencies/ebsa",
+    "retrieved_at": "2026-12-10",
+    "public_id": "DDR-S1-01-CH-A01-01"
+   },
+   "openddr_sha256": "c873cf8b07a1cd3c9dc2613d8298ec413ca4cd60a29dc96fd787b33024e307b5"
+  },
+  {
+   "public_id": "DDR-S1-01-CH-A01-02",
+   "entity_hash": "0869FEF8FFCD09446F7629FFDF50FC2A46EA5F94E1401BDC519D168854071097",
+   "naics4": "2381",
+   "state": "PA",
+   "gov_source_url": "https://www.sec.gov/edgar/search/",
+   "retrieved_at": "2026-12-10",
+   "gov_dossier_sha256": "65f7482ce0f871414920681f08eee8161d32cdd8044314a3c091d51f8dcf1d1f",
+   "votes": {
+    "prosecutor_evidence_vote": false,
+    "skeptic_cpa_partner_vote": false,
+    "cross_agency_anchor_vote": false
+   },
+   "narrative": "A filing gap appears in the sponsor series; the plan may be a fraudulent delinquent filer or simply a software migration artefact.",
+   "label": "OBJECTIVE_HISTORICAL_FILING",
+   "openddr_payload": {
+    "dataset": "US Contractor Federal Filing Risk Register",
+    "entity_hash": "0869FEF8FFCD09446F7629FFDF50FC2A46EA5F94E1401BDC519D168854071097",
+    "naics4": "2381",
+    "state": "PA",
+    "source_url": "https://www.sec.gov/edgar/search/",
+    "retrieved_at": "2026-12-10",
+    "public_id": "DDR-S1-01-CH-A01-02"
+   },
+   "openddr_sha256": "e277db79bcbc285264dbdb4bfb7404c603e62fb79ef063e944d211fb74499243"
+  },
+  {
+   "public_id": "DDR-S1-01-CH-A01-03",
+   "entity_hash": "597AE4E25D4C629F7CA225274DF6DC060F544E704F27FEA19BFE4572D2B4B0C4",
+   "naics4": "2381",
+   "state": "OH",
+   "gov_source_url": "https://www.efast.dol.gov/portal/app/disseminate",
+   "retrieved_at": "2026-12-10",
+   "gov_dossier_sha256": "8b4aec4aec9884b03f2711430cfb723b040fcd89cbeae7f4818af47b937354d7",
+   "votes": {
+    "prosecutor_evidence_vote": false,
+    "skeptic_cpa_partner_vote": false,
+    "cross_agency_anchor_vote": false
+   },
+   "narrative": "A filing gap appears in the sponsor series; the plan may be a fraudulent delinquent filer or simply a software migration artefact.",
+   "label": "OBJECTIVE_HISTORICAL_FILING",
+   "openddr_payload": {
+    "dataset": "US Contractor Federal Filing Risk Register",
+    "entity_hash": "597AE4E25D4C629F7CA225274DF6DC060F544E704F27FEA19BFE4572D2B4B0C4",
+    "naics4": "2381",
+    "state": "OH",
+    "source_url": "https://www.efast.dol.gov/portal/app/disseminate",
+    "retrieved_at": "2026-12-10",
+    "public_id": "DDR-S1-01-CH-A01-03"
+   },
+   "openddr_sha256": "75bae6a6b4872bcdd8d0885a82cd67b6f958a43f819fdc4b4bd21c5162d0d04a"
+  },
+  {
+   "public_id": "DDR-S1-01-CH-A01-04",
+   "entity_hash": "1678C9A5574B721FD122BC818BEB09A6C2663DC22C951033898B13FC15DC5ED3",
+   "naics4": "2381",
+   "state": "FL",
+   "gov_source_url": "https://www.osha.gov/severe-injury-reports",
+   "retrieved_at": "2026-12-10",
+   "gov_dossier_sha256": "924ef0d3bf08950e5b6a5e50945cd54ea4282c56164d6ce0c1b2d66ce2868ba6",
+   "votes": {
+    "prosecutor_evidence_vote": false,
+    "skeptic_cpa_partner_vote": false,
+    "cross_agency_anchor_vote": false
+   },
+   "narrative": "A filing gap appears in the sponsor series; the plan may be a fraudulent delinquent filer or simply a software migration artefact.",
+   "label": "OBJECTIVE_HISTORICAL_FILING",
+   "openddr_payload": {
+    "dataset": "US Contractor Federal Filing Risk Register",
+    "entity_hash": "1678C9A5574B721FD122BC818BEB09A6C2663DC22C951033898B13FC15DC5ED3",
+    "naics4": "2381",
+    "state": "FL",
+    "source_url": "https://www.osha.gov/severe-injury-reports",
+    "retrieved_at": "2026-12-10",
+    "public_id": "DDR-S1-01-CH-A01-04"
+   },
+   "openddr_sha256": "21bd12c93e3079995cd03b87395fd70c2f55e38afad5ffb8f2429d745df8978c"
+  },
+  {
+   "public_id": "DDR-S1-01-CH-A01-05",
+   "entity_hash": "4FA8283730F8DE973304DCC8FE5BD5582B8416BFE6F05042900E4E838AE7A04E",
+   "naics4": "2381",
+   "state": "CA",
+   "gov_source_url": "https://www.fmcsa.dot.gov/safety",
+   "retrieved_at": "2026-12-10",
+   "gov_dossier_sha256": "dd6f9aaae986b1fa897ac7b89962301633e6f88280ff8dedabaabd644a519175",
+   "votes": {
+    "prosecutor_evidence_vote": false,
+    "skeptic_cpa_partner_vote": false,
+    "cross_agency_anchor_vote": false
+   },
+   "narrative": "A filing gap appears in the sponsor series; the plan may be a fraudulent delinquent filer or simply a software migration artefact.",
+   "label": "OBJECTIVE_HISTORICAL_FILING",
+   "openddr_payload": {
+    "dataset": "US Contractor Federal Filing Risk Register",
+    "entity_hash": "4FA8283730F8DE973304DCC8FE5BD5582B8416BFE6F05042900E4E838AE7A04E",
+    "naics4": "2381",
+    "state": "CA",
+    "source_url": "https://www.fmcsa.dot.gov/safety",
+    "retrieved_at": "2026-12-10",
+    "public_id": "DDR-S1-01-CH-A01-05"
+   },
+   "openddr_sha256": "9503b6969a7046e83a46cb5bf59eccb5cbbe35e6ef20dc95602ec8803e76d834"
+  }
+ ]
+}

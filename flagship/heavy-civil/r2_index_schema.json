@@ -1,0 +1,63 @@
+{
+ "_meta": {
+  "file": "r2_index_schema.json",
+  "version": "1.0.0",
+  "purpose": "public lattice schema — the paid wall is the dossier, never the identity",
+  "vertical": "heavy-civil",
+  "naics4": "2381",
+  "shard_rows": 300
+ },
+ "columns": [
+  {
+   "name": "ein_sha256_hash",
+   "type": "VARCHAR(64)",
+   "nullable": false,
+   "rule": "upper(hex) of sha256('DDR-PD-2026:' || lpad(ein,9,'0'))"
+  },
+  {
+   "name": "naics_sector",
+   "type": "VARCHAR(4)",
+   "nullable": false,
+   "rule": "NAICS 4-digit"
+  },
+  {
+   "name": "state",
+   "type": "VARCHAR(2)",
+   "nullable": true,
+   "rule": "sponsor mailing state, 'NA' if absent"
+  },
+  {
+   "name": "signal_tier",
+   "type": "INTEGER",
+   "nullable": false,
+   "rule": "3 final filing in latest year / 2 sponsor silent / 1 ordinary"
+  },
+  {
+   "name": "openddr_verify_url",
+   "type": "VARCHAR",
+   "nullable": false,
+   "rule": "public verify endpoint; carries no entity name and no identifier in clear"
+  }
+ ],
+ "forbidden_columns": [
+  "ein",
+  "sponsor_name",
+  "plan_name",
+  "address_line1",
+  "address_line2",
+  "zip",
+  "amount",
+  "penalty",
+  "ssn",
+  "phone",
+  "email",
+  "contact"
+ ],
+ "publish_gate": [
+  "gate2_pii_scrub",
+  "gate4_signature",
+  "gate3_jury"
+ ],
+ "row_count_this_shard": 300,
+ "high_signal_rows": 300
+}

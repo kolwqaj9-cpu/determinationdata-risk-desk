@@ -134,3 +134,33 @@ MIT — see [LICENSE](LICENSE). Data is CC BY 4.0.
 
 Strata Data LLC (dba Determination Data) · <https://determinationdata.com> ·
 <records@determinationdata.com>
+
+---
+
+## Blind match, and the five channel surfaces
+
+The register is also published as a **hashed lattice**: five columns, no names, no
+addresses, no identifiers. You hash a counterparty's nine-digit EIN locally and compare
+digests, so the identifier never leaves your machine.
+
+```bash
+python soc2_evidence/export_evidence.py --in vendors.csv --out-dir evidence --period 2026-Q4
+```
+
+| Surface | Where |
+|---|---|
+| Full parquet, 25 verticals, 58,641 rows | <https://determinationdata.com/blind-index/openddr_blind_index.parquet> |
+| Flagship slice, NAICS 2381 | <https://determinationdata.com/blind-index/heavy-civil.parquet> |
+| 256 token shards | <https://determinationdata.com/blind-index/verify-index/{prefix}.json> |
+| Tier badge | <https://determinationdata.com/badge/{token}.svg> |
+| Colab quickstart | <https://colab.research.google.com/github/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/notebooks/ddr_quickstart.ipynb> |
+| OpenAPI 3.1 | <https://determinationdata.com/blind-index/> · `openapi/blind_index_v1.yaml` |
+
+Hash rule: `upper(sha256("DDR-PD-2026:" + lpad(ein, 9, "0")))`; the verify token is the
+first 20 characters of the lowercase digest.
+
+* `soc2_evidence/` — standard-library exporter that produces a CC9.2 / CC7.1 evidence bundle.
+* `notebooks/` — the same queries, runnable, no key.
+* `courtlistener/` — credentialed court sweep (the API rejects anonymous callers; see the README).
+* `.claude/skills/ddr-blind-match/` — the skill that keeps an agent from leaking an EIN.
+* `flagship/heavy-civil/` — the flagship package this repository's data product is built around.

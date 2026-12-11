@@ -1,0 +1,127 @@
+openapi: 3.1.0
+info:
+  title: Determination Data — published lattice
+  version: 1.0.0
+  summary: Five-column hashed federal filing lattice, queried without transmitting an EIN.
+  description: |
+    The public surface of the Determination Data register. Three shapes of the same data:
+
+    * a **parquet table** for analytical reads (range requests, no auth);
+    * **256 shard files** for single-token lookups at the edge;
+    * a **badge** endpoint that renders one tier as an SVG.
+
+    There is no endpoint that accepts an EIN. The identifier is hashed by the caller with
+    `sha256("DDR-PD-2026:" + ein padded to nine digits)`; only the 20-character digest
+    prefix is ever transmitted.
+  contact:
+    name: Determination Data (Strata Data LLC)
+    email: records@determinationdata.com
+    url: https://determinationdata.com/contact.html
+  license:
+    name: Public federal filings, reconciled — see terms
+    url: https://determinationdata.com/terms.html
+servers:
+  - url: https://determinationdata.com
+    description: Production edge
+paths:
+  /blind-index/openddr_blind_index.parquet:
+    get:
+      operationId: getFullLattice
+      summary: Full hashed lattice, 25 NAICS verticals
+      description: ZSTD parquet, five columns, no names or identifiers. Readable over HTTP range requests.
+      responses:
+        '200':
+          description: Parquet file
+          content:
+            application/vnd.apache.parquet:
+              schema:
+                type: string
+                format: binary
+  /blind-index/heavy-civil.parquet:
+    get:
+      operationId: getHeavyCivilLattice
+      summary: Flagship slice, NAICS 2381 only
+      responses:
+        '200':
+          description: Parquet file
+          content:
+            application/vnd.apache.parquet:
+              schema:
+                type: string
+                format: binary
+  /blind-index/verify-index/{prefix}.json:
+    get:
+      operationId: getTokenShard
+      summary: One 256th of the token index
+      description: |
+        `prefix` is the first two lowercase hex characters of the digest. The response maps
+        each 20-character token to `[naics_sector, signal_tier, state]`.
+      parameters:
+        - name: prefix
+          in: path
+          required: true
+          schema:
+            type: string
+            pattern: '^[0-9a-f]{2}$'
+      responses:
+        '200':
+          description: Token map for that prefix
+          content:
+            application/json:
+              schema:
+                type: object
+                additionalProperties:
+                  type: array
+                  minItems: 3
+                  maxItems: 3
+                  prefixItems:
+                    - type: string
+                      description: Four-digit NAICS industry group
+                    - type: integer
+                      enum: [1, 2, 3]
+                      description: 3 filed a 2023 final return; 2 no 2023 filing; 1 still filing
+                    - type: string
+                      description: Two-letter state, or NA
+        '404':
+          description: No tokens with that prefix
+  /badge/{token}.svg:
+    get:
+      operationId: getTierBadge
+      summary: Tier shield as SVG
+      parameters:
+        - name: token
+          in: path
+          required: true
+          schema:
+            type: string
+            pattern: '^[0-9a-f]{20}$'
+      responses:
+        '200':
+          description: SVG badge; right-hand text is the tier
+          content:
+            image/svg+xml:
+              schema:
+                type: string
+        '400':
+          description: Token is not 20 lowercase hex characters
+  /verify/:
+    get:
+      operationId: verifyToken
+      summary: Human-readable verification page
+      parameters:
+        - name: h
+          in: query
+          required: false
+          schema:
+            type: string
+            pattern: '^[0-9a-f]{20}$'
+      responses:
+        '200':
+          description: HTML page; the lookup runs client-side against the shard
+          content:
+            text/html:
+              schema:
+                type: string
+components:
+  securitySchemes: {}
+security: []

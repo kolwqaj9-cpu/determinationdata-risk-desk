@@ -1,0 +1,66 @@
+{
+ "package": "CH-A01/heavy-civil",
+ "channel_id": "CH-A01",
+ "vertical_slug": "heavy-civil",
+ "family": null,
+ "depth": "scaffold",
+ "file_count": 9,
+ "files": [
+  {
+   "path": "blind_match.py",
+   "bytes": 2788,
+   "sha256": "b5a63cca6b5b7c107a6284314113561bdf710c06fa7e47f5fbe05e0afb4192a7"
+  },
+  {
+   "path": "blind_match.sql",
+   "bytes": 1001,
+   "sha256": "90dd6c2e005e2b4d182b7f58b87122bdcda3d041fbf5915ad72dcc96139d8620"
+  },
+  {
+   "path": "demo_vendors_hashed.csv",
+   "bytes": 1144,
+   "sha256": "41fc699ac6018bb9bd46f936762e5e3de86e1deb84ee94b84d977ea0b90e3dc0"
+  },
+  {
+   "path": "r2_index_build.sql",
+   "bytes": 1492,
+   "sha256": "0c6ee1c28688f6745d5706d90c6201f4da01924299798a09c2d191221251b62b"
+  },
+  {
+   "path": "r2_index_schema.json",
+   "bytes": 1292,
+   "sha256": "e5b111e1811d6a7b3b081a4e751f017a5e5d43428e1e6070dd5ae0260717fd31"
+  },
+  {
+   "path": "README.md",
+   "bytes": 4657,
+   "sha256": "3cfb901e750b5bb19ca4dcad6ab41d439ba424737f385d7fe48b3b0ecc010436"
+  },
+  {
+   "path": "risk_ledger.json",
+   "bytes": 7015,
+   "sha256": "8a3342ac9d99ea905788f86ad07c69e9eac1de41681e9c5f85afb9fd4069ec26"
+  },
+  {
+   "path": "sample_lattice.parquet",
+   "bytes": 15731,
+   "sha256": "9784e07b9b38e720e90b3394944400ae2bebd14fc0934e0a25721febe06496a8"
+  },
+  {
+   "path": "unlock_links.json",
+   "bytes": 785,
+   "sha256": "70edd8df5bd35d9f1e254930de5ab1e59d3ef38011c2d6e870e273dfea3e6255"
+  }
+ ],
+ "release_status": "local_sealed_not_published",
+ "gates_passed": [
+  "GATE_1",
+  "GATE_2",
+  "GATE_3",
+  "GATE_4",
+  "GATE_5",
+  "GATE_6"
+ ],
+ "sealed_at": "2026-12-11T08:05:57+08:00",
+ "openddr_sha256": "a6cbd282e92a4364269812d69e513e190e5b0aa77a1f03e5f4b24e3821b71cba"
+}
