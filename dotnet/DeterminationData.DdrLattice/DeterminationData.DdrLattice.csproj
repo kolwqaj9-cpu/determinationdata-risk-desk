@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);1591</NoWarn>
+    <PackageId>DeterminationData.DdrLattice</PackageId>
+    <Version>0.2.0</Version>
+    <Authors>Strata Data LLC</Authors>
+    <Company>Determination Data</Company>
+    <Description>Hash a U.S. EIN locally and read its row out of the Determination Data lattice. The identifier never leaves the process.</Description>
+    <PackageTags>ein;form-5500;public-records;compliance;due-diligence</PackageTags>
+    <PackageLicenseExpression>CC-BY-4.0</PackageLicenseExpression>
+    <PackageProjectUrl>https://determinationdata.com</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/kolwqaj9-cpu/determinationdata-risk-desk</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <Title>Determination Data lattice client</Title>
+  </PropertyGroup>
+
+</Project>
