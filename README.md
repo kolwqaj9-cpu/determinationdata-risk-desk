@@ -1,5 +1,9 @@
 # determinationdata-risk-desk
 
+<a href="https://determinationdata.com/blind-index/"><img src="https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/assets/badge/k3-5500-line4a-vfcp.svg" alt="Verify live statutory record — Form 5500 Schedule H, Line 4a (VFCP)" width="298" height="92"></a>
+
+Zero script, zero key, zero pixels: the card above is a vector probe of the public lattice (`shard 00`, 256 token buckets, digest stamped `2026-12-11T14:30Z`). A dynamic copy is served per request at `/v1/parasite-card/{key}.svg` for anyone who wants their own.
+
 mcp-name: io.github.kolwqaj9-cpu/risk-desk
 
 Zero-key client and MCP server for the **Determination Data** U.S. federal filing
@@ -86,6 +90,35 @@ curl 'https://determinationdata.com/risk-desk/v1/lookup?name=levain&state=NY'
 
 OpenAPI 3.0.3 spec: [`openapi/risk_desk_v1.yaml`](openapi/risk_desk_v1.yaml)
 
+## From a blind match to a payable link
+
+Two verbs run entirely on your machine until the last step. The EIN is normalised and hashed
+in-process; only the twenty-character token leaves, and only to fetch a static shard.
+
+```bash
+# one counterparty -> the $445 CFO link (LEDES 1998B / E112 disbursement)
+risk-desk --export-cfo-link --ein 12-3456789
+
+# a vendor file -> an FY2026 1099 close packet
+risk-desk --fy26-1099-close --in vendors.csv --out-dir ddr_cfo
+```
+
+`--export-cfo-link` prints the token prefix, the shard it read, the filing state, a free
+preview, the `$79` single-record checkout, and the `$445` CFO link. `--post` asks the
+disbursement desk to mint a payable short link instead of the static invoice route.
+
+`--fy26-1099-close` follows a **Zeigarnik cut**: the free path opens exactly one record —
+the smallest exposure in the file — so the shape of the problem is proved without giving
+away the ledger. Every other row collapses into a filing-state bucket and carries
+`[NOT FOR AUDIT SIGN-OFF]` until the desk is engaged. Output: `cfo_packet.json` +
+`cfo_link.txt`.
+
+Both verbs exist in the Node CLI too:
+
+```bash
+npx @determinationdata/risk-desk --export-cfo-link --ein 12-3456789
+```
+
 ## Data
 
 | | |
@@ -94,6 +127,7 @@ OpenAPI 3.0.3 spec: [`openapi/risk_desk_v1.yaml`](openapi/risk_desk_v1.yaml)
 | Method and codebook | <https://determinationdata.com/briefs/> |
 | Zenodo DOI | [10.5281/zenodo.25023547](https://doi.org/10.5281/zenodo.25023547) |
 | Kaggle mirror | [us-contractor-federal-filing-risk-register](https://www.kaggle.com/datasets/wqajkol/us-contractor-federal-filing-risk-register) |
+| Citation | [`CITATION.cff`](CITATION.cff) · five-identifier cross-consensus, no isolated-pool hosts |
 | Licence (data) | CC BY 4.0 |
 | Licence (code) | MIT |
 
@@ -124,6 +158,8 @@ Listed in the official MCP Registry as `io.github.kolwqaj9-cpu/risk-desk`.
 ```
 determinationdata_risk_desk/   Python package (PyPI: determinationdata-risk-desk)
 npm/                           Node package (npm: @determinationdata/risk-desk)
+assets/badge/                  zero-JS verification cards (vector, <300px)
+CITATION.cff                   citation manifest
 openapi/                       OpenAPI 3.0.3 specification
 server.json                    MCP Registry manifest
 ```
@@ -156,8 +192,10 @@ python soc2_evidence/export_evidence.py --in vendors.csv --out-dir evidence --pe
 | Colab quickstart | <https://colab.research.google.com/github/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/notebooks/ddr_quickstart.ipynb> |
 | OpenAPI 3.1 | <https://determinationdata.com/blind-index/> · `openapi/blind_index_v1.yaml` |
 
-Hash rule: `upper(sha256("DDR-PD-2026:" + lpad(ein, 9, "0")))`; the verify token is the
-first 20 characters of the lowercase digest.
+Hash rule: `sha256("DDR-PD-2026:" + lpad(ein, 9, "0"))` read as hex; the verify token is the
+first 20 characters, lower-case, and the shard file is named after the first two of them
+(`blind-index/verify-index/{xx}.json`, 256 files). Case matters: upper-case tokens match
+nothing.
 
 * `soc2_evidence/` — standard-library exporter that produces a CC9.2 / CC7.1 evidence bundle.
 * `notebooks/` — the same queries, runnable, no key.
