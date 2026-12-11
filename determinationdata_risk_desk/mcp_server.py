@@ -130,7 +130,27 @@ def _send(msg: dict[str, Any]) -> None:
     sys.stdout.flush()
 
 
+_CLI_ENTRY = (
+    "--export-cfo-link", "--fy26-1099-close", "--ein", "--in", "--in-column",
+    "--ein-column", "--out-dir", "--post", "--json", "--version", "-h", "--help",
+)
+
+
 def main() -> None:
+    """No arguments -> MCP stdio server, which is what an MCP client launches.
+
+    Any recognised CLI verb or flag -> the command-line surface. One installed
+    console script therefore serves both audiences:
+
+        risk-desk                                  # MCP stdio
+        risk-desk --export-cfo-link --ein 12-3456789
+        python -m determinationdata_risk_desk --fy26-1099-close --in vendors.csv
+    """
+    argv = sys.argv[1:]
+    if argv and (argv[0].startswith("-") or argv[0] in _CLI_ENTRY):
+        from . import cli
+
+        raise SystemExit(cli.main(argv))
     sys.stderr.write("determinationdata-risk-desk MCP server ready on stdio\n")
     for line in sys.stdin:
         line = line.strip()
