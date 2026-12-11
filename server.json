@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.kolwqaj9-cpu/risk-desk",
   "title": "Determination Data — Cross-Registry Risk Desk",
-  "description": "Zero-key U.S. Form 5500 late-remittance lookup: amounts, risk signal, state percentile.",
-  "version": "0.1.1",
+  "description": "Zero-key U.S. Form 5500 late-remittance lookup, blind-match lattice tokens, and a local CLI that hashes an EIN in-process and mints a payable CFO link.",
+  "version": "0.2.2",
   "websiteUrl": "https://determinationdata.com",
   "repository": {
     "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk",
@@ -14,7 +14,7 @@
       "registryType": "pypi",
       "registryBaseUrl": "https://pypi.org",
       "identifier": "determinationdata-risk-desk",
-      "version": "0.1.1",
+      "version": "0.2.2",
       "runtimeHint": "python",
       "transport": {
         "type": "stdio"
