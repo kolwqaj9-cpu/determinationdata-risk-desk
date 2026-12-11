@@ -1,0 +1,82 @@
+# Citation manifest for the register, the lattice derived from it, and the client
+# that reads both. Five identifiers, one artefact, four registries that index it
+# plus the hash rule that makes it reproducible. No isolated-pool host appears
+# here by design: this artefact is served from determinationdata.com only.
+cff-version: 1.2.0
+message: >-
+  Cite the concept DOI below for the register and the blind-match lattice. The
+  source repository and the two mirrors carry the same artefact; whichever your
+  venue indexes is the right one to cite.
+title: >-
+  Determination Data — U.S. Federal Filing Late-Remittance Register and Blind-Match Lattice
+abstract: >-
+  A cross-sectional panel of U.S. employer filings (DOL/EBSA Form 5500 Schedule H)
+  carrying an outstanding late participant remittance, joined to OSHA enforcement
+  records and USAspending for a cross-registry risk signal. Published in two forms:
+  an entity-level register of 57,013 rows, and a hashed five-column lattice of
+  58,641 rows across 25 verticals that lets a counterparty match on EIN without
+  transmitting it. Entity-level public records only, no personal data. Not a
+  consumer report; business-to-business use only. Data CC BY 4.0, code MIT.
+type: dataset
+authors:
+  - name: "Strata Data LLC (dba Determination Data)"
+    website: "https://determinationdata.com"
+    affiliation: "Strata Data LLC"
+contact:
+  - name: "Records Desk"
+    email: "records@determinationdata.com"
+    website: "https://determinationdata.com/dispute.html"
+license: CC-BY-4.0
+license-url: "https://creativecommons.org/licenses/by/4.0/"
+url: "https://determinationdata.com"
+repository-code: "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk"
+repository-artifact: "https://determinationdata.com/blind-index/"
+doi: 10.5281/zenodo.25023547
+version: "0.2.2"
+date-released: 2026-12-11
+keywords:
+  - federal filings
+  - Form 5500
+  - late remittance
+  - VFCP
+  - counterparty risk
+  - blind match
+  - privacy-preserving record linkage
+  - programmatic SEO
+  - public records
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25023547
+    description: >-
+      Zenodo archive of the register, the codebook and the lattice build script.
+  - type: url
+    value: "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk"
+    description: >-
+      Source of the zero-key client, the MCP server and the lattice exporter.
+  - type: url
+    value: "https://www.kaggle.com/datasets/wqajkol/us-contractor-federal-filing-risk-register"
+    description: "Kaggle mirror of the 1,000-row public sample."
+  - type: url
+    value: "https://glama.ai/mcp/servers/kolwqaj9-cpu/determinationdata-risk-desk"
+    description: "MCP registry listing of the risk-desk server."
+  - type: other
+    value: "sha256 rule DDR-PD-2026"
+    description: >-
+      Token rule that makes a match reproducible without the identifier:
+      sha256('DDR-PD-2026:' + lpad(ein, 9, '0')) as lower-case hex, first 20
+      characters, sharded by those first two characters into 256 static JSON
+      files.
+preferred-citation:
+  type: dataset
+  title: >-
+    U.S. Federal Filing Late-Remittance Register (2021-2026 cumulative, snapshot 2026-12-09)
+  authors:
+    - name: "Strata Data LLC (dba Determination Data)"
+  doi: 10.5281/zenodo.25023547
+  url: "https://determinationdata.com/blind-index/"
+  publisher:
+    name: "Zenodo"
+  version: "0.2.2"
+  year: 2026
+  notes: >-
+    Verification stamp at build time: shard 00 digest d5ad5014, read 2026-12-11T14:30Z.
