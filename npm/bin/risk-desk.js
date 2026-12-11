@@ -6,10 +6,13 @@
  *   risk-desk lookup "levain" [--state NY] [--limit 10]
  *   risk-desk state TX [--limit 25]
  *   risk-desk info
+ *   risk-desk --export-cfo-link --ein 12-3456789 [--post]
+ *   risk-desk --fy26-1099-close --in vendors.csv [--out-dir ddr_cfo]
  *   risk-desk mcp          # MCP stdio server
  */
 
 const client = require('../src/client');
+const cfo = require('../src/cfo');
 const mcp = require('../src/mcp_server');
 
 function usage() {
@@ -20,6 +23,8 @@ function usage() {
       '  risk-desk lookup "<name>" [--state ST] [--limit N]',
       '  risk-desk state <ST> [--limit N]',
       '  risk-desk info',
+      '  risk-desk --export-cfo-link --ein 12-3456789 [--post] [--json]',
+      '  risk-desk --fy26-1099-close --in vendors.csv [--ein-column ein] [--out-dir ddr_cfo]',
       '  risk-desk mcp',
       '',
       `Data:   ${client.SAMPLE_URL}`,
@@ -36,6 +41,9 @@ function flag(argv, name, fallback) {
   return argv[i + 1];
 }
 
+const has = (argv, name) => argv.includes(`--${name}`);
+const money = (a) => a === '--export-cfo-link' || a === '--fy26-1099-close';
+
 async function main() {
   const argv = process.argv.slice(2);
   const cmd = argv[0];
@@ -43,6 +51,28 @@ async function main() {
   if (!cmd || cmd === '-h' || cmd === '--help') {
     usage();
     process.exit(cmd ? 0 : 1);
+  }
+
+  if (cmd === '--version') {
+    process.stdout.write(`${client.VERSION}\n`);
+    return;
+  }
+
+  if (money(argv)) {
+    const out = has(argv, 'export-cfo-link')
+      ? await cfo.exportCfoLink({
+          ein: flag(argv, 'ein', null),
+          post: has(argv, 'post'),
+          json: has(argv, 'json'),
+        })
+      : await cfo.fy26Close({
+          infile: flag(argv, 'in', null),
+          einColumn: flag(argv, 'ein-column', 'ein'),
+          outDir: flag(argv, 'out-dir', 'ddr_cfo'),
+          json: has(argv, 'json'),
+        });
+    process.stdout.write(`${out}\n`);
+    return;
   }
 
   if (cmd === 'mcp') {
