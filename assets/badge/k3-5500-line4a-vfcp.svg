@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="298" height="92" viewBox="0 0 298 92" role="img" aria-label="Verify live statutory record — Form 5500 Schedule H Line 4a (VFCP)">
+<title>Verify live statutory record — Form 5500 Schedule H Line 4a (VFCP)</title>
+<rect width="298" height="92" rx="6" fill="#0b0f14"/>
+<rect x="0.5" y="0.5" width="297" height="91" rx="6" fill="none" stroke="#22303f"/>
+<path d="M0 13 h298" stroke="#22303f" stroke-width="1"/>
+<circle cx="11.2" cy="6.5" r="2.2" fill="#ff5f57"/>
+<circle cx="16.04" cy="6.5" r="2.2" fill="#febc2e"/>
+<circle cx="20.880000000000003" cy="6.5" r="2.2" fill="#28c840"/>
+<text x="149" y="8.7" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="6.4" fill="#7b8ca1">determinationdata.com/blind-index</text>
+<text x="9" y="23.0" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8.1" fill="#7b8ca1" font-weight="400">$ ddr verify --form 5500 --line 4a</text>
+<text x="9" y="34.2" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8.1" fill="#d7e3f0" font-weight="400">lattice DDR-PD-2026 · shard 00 · 256 tokens</text>
+<text x="9" y="45.4" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8.1" fill="#5aa9ff" font-weight="400">tier 3 ── 2023 final return on file</text>
+<text x="9" y="56.6" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="8.1" fill="#3ddc97" font-weight="600">VERIFIED 2026-12-11T14:30Z · sha256 d5ad5014</text>
+</svg>
