@@ -1,0 +1,13 @@
+{
+  "name": "@kolwqaj9/ddr-blind-match",
+  "version": "0.2.3",
+  "description": "Blind-index tokenisation for US employer identifiers: salt, SHA-256, twenty lower-case hex characters, 256 static shards.",
+  "license": "MIT",
+  "exports": {
+    ".": "./mod.ts"
+  },
+  "publish": {
+    "include": ["mod.ts", "README.md", "LICENSE"],
+    "exclude": ["node_modules"]
+  }
+}
