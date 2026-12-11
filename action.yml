@@ -1,0 +1,67 @@
+name: Determination Data blind match
+description: Resolve a US employer identifier to its lattice row without putting the identifier on the wire.
+author: Determination Data
+branding:
+  icon: shield
+  color: blue
+inputs:
+  ein:
+    description: Nine-digit employer identifier. Separators are stripped.
+    required: true
+  base-url:
+    description: Lattice origin.
+    required: false
+    default: https://determinationdata.com
+outputs:
+  token:
+    description: Twenty-character lower-case token for the identifier.
+  shard:
+    description: Static shard file the token resolves to.
+  found:
+    description: "true when the token appears in the shard, otherwise false."
+  tier:
+    description: Filing state carried by the row, empty on a miss.
+runs:
+  using: composite
+  steps:
+    - id: match
+      shell: bash
+      env:
+        EIN_INPUT: ${{ inputs.ein }}
+        BASE_URL: ${{ inputs.base-url }}
+      run: |
+        set -euo pipefail
+        digits=$(printf '%s' "$EIN_INPUT" | tr -cd '0-9')
+        if [ "${#digits}" -ne 9 ]; then
+          echo "::error::identifier must contain exactly nine digits, got ${#digits}"
+          exit 1
+        fi
+        token=$(printf '%s' "DDR-PD-2026:$digits" | sha256sum | cut -c1-20)
+        shard=$(printf '%s' "$token" | cut -c1-2)
+        tmp=$(mktemp)
+        curl -fsS --retry 3 --retry-delay 2 \
+          -A 'Mozilla/5.0 (compatible; OpenDDR-ChannelAudit/0.2.3)' \
+          "$BASE_URL/blind-index/verify-index/$shard.json" -o "$tmp"
+        tier=$(python3 - "$tmp" "$token" <<'PY'
+        import json, sys
+        rows = json.load(open(sys.argv[1]))
+        token = sys.argv[2]
+        row = None
+        if isinstance(rows, dict):
+            row = rows.get(token)
+        elif isinstance(rows, list):
+            for r in rows:
+                if isinstance(r, dict) and r.get("token") == token:
+                    row = r
+                    break
+        print("" if row is None else str(row.get("tier", "")))
+        PY
+        )
+        if [ -n "$tier" ]; then found=true; else found=false; fi
+        {
+          echo "token=$token"
+          echo "shard=$shard.json"
+          echo "found=$found"
+          echo "tier=$tier"
+        } >> "$GITHUB_OUTPUT"
+        echo "token=$token shard=$shard.json found=$found tier=${tier:-none}" >> "$GITHUB_STEP_SUMMARY"
