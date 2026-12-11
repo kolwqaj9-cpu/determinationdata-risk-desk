@@ -1,0 +1,55 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+# ddr — the suspense check. Hash the EIN here, print the one shard that answers it,
+# and open nothing that costs money.
+
+require "ddr_lattice"
+
+args = ARGV.dup
+cmd = args.shift
+
+case cmd
+when "token"
+  ein = args.shift
+  abort "ddr: need an EIN" unless ein
+  token, = DdrLattice.digest(ein)
+  puts token
+when "verify"
+  ein = args.shift
+  abort "ddr: need an EIN" unless ein
+  shard_at = args.index("--shard")
+  shard_file = shard_at ? args[shard_at + 1] : nil
+  token, hex = DdrLattice.digest(ein)
+  puts "token        #{token}"
+  puts "shard        #{DdrLattice::BASE}#{DdrLattice.shard_path(hex)}"
+  puts "fetch        curl -s "#{DdrLattice::BASE}#{DdrLattice.shard_path(hex)}""
+  if shard_file && File.exist?(shard_file)
+    row = DdrLattice.parse_shard(File.read(shard_file), token)
+    if row
+      puts "filing state tier #{row['tier']} — #{row['tier_label']}"
+      puts "naics / state #{row['naics']} / #{row['state']}"
+      puts "amount       #{row['amount']}"
+      puts "cfo link     #{row['cfo_link']}"
+      puts "one record   #{DdrLattice::WATERMARK}"
+    else
+      puts "filing state not in the lattice — a zero about the register, not about the entity"
+    end
+  else
+    puts "filing state add --shard <file.json> to read the row from the file you fetched"
+    puts "cfo link     #{DdrLattice.cfo_link(token)}"
+    puts "one record   #{DdrLattice.one_record_link}"
+  end
+else
+  warn <<~USAGE
+    ddr — Determination Data lattice, local blind match
+
+    ddr verify <EIN> [--shard <file.json>]
+    ddr token <EIN>
+
+    The EIN is hashed in this process. Nothing identifying is sent anywhere;
+    the only network call this tool tells you to make is a static GET.
+    #{DdrLattice::WATERMARK}
+  USAGE
+  exit 2
+end
