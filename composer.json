@@ -1,0 +1,35 @@
+{
+  "name": "determinationdata/ddr-lattice",
+  "description": "Hash a U.S. EIN locally and read its row out of the Determination Data lattice. The identifier never leaves the process.",
+  "type": "library",
+  "license": "CC-BY-4.0",
+  "homepage": "https://determinationdata.com",
+  "keywords": [
+    "ein",
+    "form-5500",
+    "public-records",
+    "compliance",
+    "due-diligence",
+    "naics"
+  ],
+  "authors": [
+    {
+      "name": "Strata Data LLC",
+      "email": "records@determinationdata.com",
+      "homepage": "https://determinationdata.com"
+    }
+  ],
+  "support": {
+    "issues": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/issues",
+    "source": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk"
+  },
+  "require": {
+    "php": ">=8.1",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "DeterminationData\\DdrLattice\\": "src/"
+    }
+  }
+}
