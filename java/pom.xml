@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+  <groupId>com.determinationdata</groupId>
+  <artifactId>ddr-lattice</artifactId>
+  <version>0.2.0</version>
+  <packaging>jar</packaging>
+
+  <name>DDR lattice</name>
+  <description>Hash a U.S. EIN locally and read its row out of the Determination Data lattice.</description>
+  <url>https://determinationdata.com</url>
+
+  <licenses>
+    <license>
+      <name>CC BY 4.0</name>
+      <url>https://creativecommons.org/licenses/by/4.0/</url>
+      <distribution>repo</distribution>
+    </license>
+  </licenses>
+
+  <developers>
+    <developer>
+      <name>Strata Data LLC</name>
+      <email>records@determinationdata.com</email>
+      <organization>Determination Data</organization>
+      <organizationUrl>https://determinationdata.com</organizationUrl>
+    </developer>
+  </developers>
+
+  <scm>
+    <url>https://github.com/kolwqaj9-cpu/determinationdata-risk-desk</url>
+    <connection>scm:git:https://github.com/kolwqaj9-cpu/determinationdata-risk-desk.git</connection>
+  </scm>
+
+  <properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <maven.compiler.release>17</maven.compiler.release>
+  </properties>
+
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <version>3.13.0</version>
+      </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-jar-plugin</artifactId>
+        <version>3.4.1</version>
+        <configuration>
+          <archive>
+            <manifest>
+              <mainClass>com.determinationdata.ddr.DdrClient</mainClass>
+            </manifest>
+          </archive>
+        </configuration>
+      </plugin>
+    </plugins>
+  </build>
+</project>
