@@ -1,0 +1,19 @@
+[package]
+name = "ddr-lattice"
+version = "0.2.2"
+edition = "2021"
+description = "Hash a U.S. EIN locally and read its row out of the Determination Data lattice."
+license = "CC-BY-4.0"
+repository = "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk"
+homepage = "https://determinationdata.com"
+documentation = "https://determinationdata.com/blind-index/"
+readme = "README.md"
+keywords = ["ein", "form-5500", "public-records", "compliance"]
+categories = ["api-bindings", "network-programming"]
+
+[dependencies]
+sha2 = "0.10"
+
+[[bin]]
+name = "ddr"
+path = "src/main.rs"
