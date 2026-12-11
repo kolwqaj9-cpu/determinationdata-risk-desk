@@ -1,6 +1,6 @@
 [package]
 name = "ddr-lattice"
-version = "0.2.0"
+version = "0.2.2"
 edition = "2021"
 description = "Hash a U.S. EIN locally and read its row out of the Determination Data lattice."
 license = "CC-BY-4.0"
@@ -13,3 +13,7 @@ categories = ["api-bindings", "network-programming"]
 
 [dependencies]
 sha2 = "0.10"
+
+[[bin]]
+name = "ddr"
+path = "src/main.rs"
