@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "determinationdata-risk-desk"
-version = "0.1.1"
-description = "Zero-key client and MCP server for the Determination Data U.S. federal filing late-remittance register (public sample tier)."
+version = "0.2.2"
+description = "Zero-key client, MCP server and CFO-link CLI for the Determination Data U.S. federal filing late-remittance register and blind-match lattice."
 readme = "README.md"
 requires-python = ">=3.9"
 license = "MIT"
@@ -32,6 +32,8 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://determinationdata.com"
+"Blind-index" = "https://determinationdata.com/blind-index/"
+"Citation" = "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/CITATION.cff"
 Methodology = "https://determinationdata.com/briefs/"
 Sample = "https://determinationdata.com/sample/"
 "Data disputes" = "https://determinationdata.com/dispute.html"
