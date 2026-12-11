@@ -1,0 +1,11 @@
+{
+  "name": "@kolwqaj9/ddr-blind-match",
+  "version": "0.2.3",
+  "exports": "./mod.ts",
+  "tasks": {
+    "check": "deno check mod.ts"
+  },
+  "fmt": {
+    "lineWidth": 100
+  }
+}
