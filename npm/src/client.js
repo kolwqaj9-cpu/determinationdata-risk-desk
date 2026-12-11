@@ -8,7 +8,7 @@
  * Data: https://determinationdata.com/sample/  -  Method: https://determinationdata.com/briefs/
  */
 
-const VERSION = '0.1.0';
+const VERSION = '0.2.2';
 
 const BASE_URL = 'https://determinationdata.com';
 const SAMPLE_URL = `${BASE_URL}/sample/determinationdata_sample_1000.csv`;
