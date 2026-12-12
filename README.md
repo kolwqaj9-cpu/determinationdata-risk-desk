@@ -202,3 +202,24 @@ nothing.
 * `courtlistener/` — credentialed court sweep (the API rejects anonymous callers; see the README).
 * `.claude/skills/ddr-blind-match/` — the skill that keeps an agent from leaking an EIN.
 * `flagship/heavy-civil/` — the flagship package this repository's data product is built around.
+
+---
+
+## Machine-readable catalog
+
+Both published datasets are declared in a DCAT-US 1.1 catalog and in `schema.org/Dataset`
+markup, so aggregators and agents can resolve them without a human in the loop.
+
+| Dataset | Slug | Scale |
+|---|---|---|
+| Contractor Late-Remittance Register | `us-contractor-filing-risk` | 57,013 entities |
+| Form 5500 Sponsor Audit-Opinion & Schedule H Fiduciary Risk Cohort | `us-sponsor-audit-opinion-cohort` | 1,203 sponsors |
+
+* Catalog (DCAT-US 1.1) — <https://determinationdata.com/data.json>
+* Dataset markup — <https://determinationdata.com/sample/> (L0 contractor, L2 sponsor cohort)
+* Agent index — <https://determinationdata.com/llms.txt>
+* Methodology briefs — <https://determinationdata.com/briefs/R051-sponsor-audit-opinion-divergence.html> · <https://determinationdata.com/briefs/R051-auditor-signing-quality.html> · <https://determinationdata.com/briefs/R051-schedule-h-late-remittance-exposure.html>
+* Firm reconciliation sheets — <https://determinationdata.com/reconcile/>
+
+The two datasets are separate artifacts: entity overlap is 1.04 percent, and neither is a
+subset of the other.
