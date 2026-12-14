@@ -14,7 +14,7 @@ single legal person files under several names, the legal form is used once.
 
 ## 2. The eight publications
 
-| Code | Reconciliation | Cells | Tier-1 entities | Verified union | Narrowest overlap | Short link |
+| Code | Reconciliation | Cells | Tier-1 entities | Verified union | Peak cell overlap | Short link |
 |---|---|---|---|---|---|---|
 | SD-01 | Institutional Payer Records against the ERISA Audit Registry | 3 | 1,020 | 58,980 | 41.57% | https://determinationdata.com/sd01 |
 | SD-02 | Statutory Super-Priority Exposure inside Borrower Universes | 3 | 1,363 | 23,238 | 20.20% | https://determinationdata.com/sd02 |
@@ -29,14 +29,14 @@ single legal person files under several names, the legal form is used once.
 
 | Code | Axis A | Axis B | A entities | B entities | Exact | Union | Overlap of smaller |
 |---|---|---|---|---|---|---|---|
-| SD-01 | Form 990 institutional payer and government-contract records | ERISA Schedule H Level-2 audit pool | 37,429 | 2,743 | 929 | 39,243 | 33.87% |
-| SD-02 | Fiduciary direct-filing disclosures (Form 4410) | PACA trust and customs-bonded principal registrations | 4,410 | 12,404 | 891 | 15,923 | 20.2% |
-| SD-03 | Pension benefit guarantee shrinkage sponsors | Level-3 adverse and qualified audit registry | 7,601 | 2,083 | 110 | 9,574 | 5.28% |
-| SD-04 | Form 990 institutional payer and government-contract records | Government financial-note disclosure, level two | 37,429 | 18,138 | 4,983 | 50,584 | 27.47% |
-| SD-05 | ERISA Schedule H Level-2 audit pool | Level-3 adverse and qualified audit registry | 2,743 | 2,083 | 1,827 | 2,999 | 87.71% |
-| SD-06 | Form 990 institutional payer and government-contract records | Employee-classification and exempt-organisation cluster | 37,429 | 15,926 | 1,009 | 52,346 | 6.34% |
-| SD-07 | Private foundation Form 990-PF filers | State grant and solicitation-ban registry | 117,309 | 19,025 | 934 | 135,400 | 4.91% |
-| SD-08 | Form 990 welded vendor and contractor-outflow records | Pension benefit guarantee shrinkage sponsors | 20,451 | 7,601 | 467 | 27,585 | 6.14% |
+| SD-01 | Form 990 institutional payer and contractor-outflow records | ERISA Schedule H Level-2 audit pool (100+ participants) | 37,429 | 2,743 | 929 | 39,243 | 33.87% |
+| SD-02 | Franchise disclosure (FDD) lender and large-plan records | PACA floating trust and CBP customs-lien universe | 4,410 | 12,404 | 891 | 15,923 | 20.2% |
+| SD-03 | PBGC pension-shrinkage plan sponsors | ERISA Level-3 adverse or qualified audit registry | 7,601 | 2,083 | 110 | 9,574 | 5.28% |
+| SD-04 | Form 990 institutional payer and contractor-outflow records | Government financial-note disclosure records | 37,429 | 18,138 | 4,983 | 50,584 | 27.47% |
+| SD-05 | ERISA Schedule H Level-2 audit pool (100+ participants) | ERISA Level-3 adverse or qualified audit registry | 2,743 | 2,083 | 1,827 | 2,999 | 87.71% |
+| SD-06 | Form 990 institutional payer and contractor-outflow records | ECA controlled-group cluster registry | 37,429 | 15,926 | 1,009 | 52,346 | 6.34% |
+| SD-07 | Form 990-PF private foundation filings | State registry and tax-ban official record | 117,309 | 19,025 | 934 | 135,400 | 4.91% |
+| SD-08 | Form 990 welded-vendor and won-contract records | PBGC pension-shrinkage plan sponsors | 20,451 | 7,601 | 467 | 27,585 | 6.14% |
 
 ## 4. Method
 
@@ -44,10 +44,14 @@ single legal person files under several names, the legal form is used once.
    identities; the counts on each axis are the size of that set.
 2. The intersection is the set intersection of the two identity sets; the union is the set union.
 3. `Overlap of smaller` is the intersection divided by the smaller of the two axis counts.
-4. Tier-1 entities are those in the intersection whose identity is verified against a second
-   independent attribute of the same filing, not merely a name match.
+4. `tier1_entities` is the count of distinct entities across **all core cells** of the volume
+   whose cross-source identity is verified to tier 1 against a second independent attribute of
+   the same filing — not a subset of any single cell's intersection, so it may exceed that
+   cell's exact intersection.
 5. Every rate in this abstract is recomputable from `sd_denominators.csv` and `sd_cells.csv`.
-6. The sixty long-tail axis pairs that are not a volume's primary cell ship as `sd_matrix60.csv`.
+6. The sixty-pair catalogue in `sd_matrix60.csv` lists sixty non-empty cross-reconciliation
+   pairs across the fourteen statutory universes: the 24 volume cells plus 36 additional
+   custom-extraction pairs.
 
 ## 5. Verification sample
 
@@ -61,7 +65,7 @@ readable form.
 
 Compiled exclusively from public statutory filings: Form 990 and Form 990-PF, Form 5500 and its
 schedules, PACA trust and customs-bonded principal registrations, franchise disclosure records,
-pension benefit guarantee filings, fiduciary direct-filing disclosures and federal lien filings.
+pension benefit guarantee filings, franchise disclosure documents (FDD) and federal lien filings.
 Not a consumer report, not a credit report, not a legal opinion, not a regulated investment
 recommendation. Entity-level only; no personal data is resold. Identifier masking in samples is a
 presentation convention, not anonymisation of the underlying public record.
