@@ -1,0 +1,105 @@
+# Statutory Data Desk — Methodology Abstract and Verifiable Sample
+
+**Publisher:** Strata Data LLC, Albuquerque, New Mexico, United States
+**Publication family:** three entity-level reconciliations of public statutory filings
+**Entry point:** https://determinationdata.com/statutory-desk/
+**Contact:** records@determinationdata.com
+**Engagement model:** strictly written. Email correspondence and self-service browser verification. No introductory calls required.
+
+---
+
+## 1. What this is
+
+Each publication matches two independent statutory universes **at the entity level** and publishes only what survives the intersection. Denominators are counts of distinct statutory filing entities — not rows, not estimates, not model output. Everything is reproducible from public filings by identifier.
+
+Two sheets ship with every publication, physically segregated:
+
+1. **Statutory filing facts** — the reconciled counts and the entity schedule.
+2. **Analytical Model Overlay** — model-derived material, clearly labelled, separable at licensing time.
+
+## 2. The three publications
+
+### SD-01 — Institutional Payer & ERISA Audit Gap Dossier
+
+Reconciles Form 990 institutional payer and contractor-outflow records against the ERISA Schedule H Level-2 audit pool, and separately against the ERISA Level-3 adverse or qualified audit registry.
+
+| Quantity | Value |
+|---|---|
+| Axis A — Form 990 institutional payer and contractor-outflow records | 37,429 |
+| Axis B — ERISA Schedule H Level-2 audit pool (plans with 100+ participants) | 2,743 |
+| Exact intersection | **929 entities** |
+| Verified union | 39,243 |
+| Overlap of the smaller pool | 33.87% |
+| Tier-1 intersection entities | 1,020 |
+| Verified union pool | 39,408 |
+
+### SD-02 — Super-Priority Lien & Distressed Credit Screen
+
+Reconciles franchise disclosure (FDD) lender and large-plan records against the PACA floating trust and CBP customs-lien universe, and separately reconciles PBGC pension-shrinkage sponsors against the same lien universe.
+
+| Quantity | Value |
+|---|---|
+| Axis A — Franchise disclosure lender and large-plan records | 4,410 |
+| Axis B — PACA floating trust and CBP customs-lien universe | 12,404 |
+| Exact intersection | **891 entities** |
+| Verified union | 15,923 |
+| Overlap of the smaller pool | 20.20% |
+| Tier-1 intersection entities | 1,363 |
+| Verified union pool | 23,238 |
+
+### SD-03 — CPA Peer Review & PBGC Dossier
+
+Reconciles PBGC pension-shrinkage plan sponsors against the ERISA Level-3 adverse or qualified audit registry.
+
+| Quantity | Value |
+|---|---|
+| Axis A — PBGC pension-shrinkage plan sponsors | 7,601 |
+| Axis B — ERISA Level-3 adverse or qualified audit registry | 2,083 |
+| Exact intersection | **110 entities** |
+| Verified union | 9,574 |
+| Overlap of the smaller pool | 5.28% |
+| Tier-1 intersection entities | 110 |
+
+## 3. Three redacted proofs
+
+Reproduced verbatim from the live pages. Identifiers are masked to the last four digits; entity names and states are as filed.
+
+```
+SD-01   XX-XXX1497  THE PRESIDENT & TRUSTEES OF COLBY COLLEGE           ME
+        XX-XXX9205  SANSUM CLINIC                                      CA
+        XX-XXX9503  ILLINOIS VALLEY ECONOMIC DEVELOPMENT CORPORATION    IL
+
+SD-02   XX-XXX0067  REISER GROUP SONIC MANAGEMENT CO, LLC    LA
+        XX-XXX0388  NEMJ INC.                                NJ
+        XX-XXX7525  BLACK ANGUS STEAKHOUSES, LLC             CA
+
+SD-03   XX-XXX6772  ARTSTOCK          ME
+        XX-XXX7558  BJC HEALTH SYSTEM  MO
+        XX-XXX7327  SHARP HEALTHCARE   CA
+```
+
+## 4. Offline verification, no account, no install
+
+Every publication page carries a verification box that runs entirely in the browser with network access declared off (`connect-src 'none'`). Type any nine-digit identifier and it answers one of three ways: on the intersection, in the union only, or absent. Nothing is transmitted and nothing is installed.
+
+- SD-01 — https://determinationdata.com/sd01
+- SD-02 — https://determinationdata.com/sd02
+- SD-03 — https://determinationdata.com/sd03
+
+## 5. Licensing
+
+| Tier | Price (USD) | Scope |
+|---|---|---|
+| Departmental P-Card pass | 2,450 | five entities, fully credited toward an annual license |
+| Annual reference license | 8,820 (list 9,800) | two physically segregated workbooks |
+| Practice-wide desk seat | 9,800 | three seats per metro area, 72-hour e-signed purchase order |
+
+All tiers sit below the federal simplified-acquisition threshold, so a departmental P-Card can clear one without a procurement cycle. Settlement runs through a US Merchant-of-Record rail: Form W-9 invoice, corporate P-Card, or domestic ACH. Where a buyer's charter requires direct supplier ACH without a merchant of record, the publisher furnishes an executed Form W-8BEN-E with an entity-classification memorandum and a classification of the transaction; the buyer's tax adviser governs its own remittance reporting.
+
+## 6. Compliance posture
+
+Compiled exclusively from public statutory filings: Form 990, Form 5500 and its schedules, franchise disclosure records, and federal lien filings. Not a consumer report, not a credit report, not a legal opinion, and not a regulated investment recommendation. Entity-level only; no personal data is resold. Identifier masking in samples is a presentation convention, not anonymisation of the underlying public record.
+
+## 7. Suggested citation
+
+Statutory Data Desk, publications SD-01, SD-02 and SD-03. Strata Data LLC, 2026. https://determinationdata.com/statutory-desk/
