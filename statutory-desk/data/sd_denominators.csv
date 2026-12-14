@@ -1,0 +1,4 @@
+sku_code,axis_a,axis_a_records,axis_b,axis_b_records,exact_intersection,verified_union,overlap_of_smaller_pool_pct,tier1_intersection,tier1_union
+SD-01,Form 990 institutional payer and contractor-outflow records,37429,ERISA Schedule H Level-2 audit pool,2743,929,39243,33.87,1020,39408
+SD-02,Franchise disclosure lender and large-plan records,4410,PACA floating trust and CBP customs-lien universe,12404,891,15923,20.20,1363,23238
+SD-03,PBGC pension-shrinkage plan sponsors,7601,ERISA Level-3 adverse or qualified audit registry,2083,110,9574,5.28,110,9574
