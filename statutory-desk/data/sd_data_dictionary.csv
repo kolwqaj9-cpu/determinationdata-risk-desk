@@ -1,0 +1,8 @@
+field,type,description
+sku_code,string,"Publication code: SD-01, SD-02 or SD-03"
+identifier_masked,string,Filing identifier masked to the last four digits
+entity_name,string,Entity name as filed with the statutory source
+state,string,Two-letter US state or territory code of the filing address
+identifier_last4,integer,"Last four digits of the filing identifier, retained for join testing"
+axis_a_source,string,Left-hand statutory universe for the publication
+axis_b_source,string,Right-hand statutory universe for the publication
