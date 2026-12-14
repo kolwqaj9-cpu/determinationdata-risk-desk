@@ -7,7 +7,7 @@ recomputable from the denominator table below.
 
 ## The eight volumes
 
-| Volume | Reconciliation | Cells | Tier-1 entities | Verified union | Narrowest overlap | Publication | Short link |
+| Volume | Reconciliation | Cells | Tier-1 entities | Verified union | Peak cell overlap | Publication | Short link |
 |---|---|---|---|---|---|---|---|
 | SD-01 | Institutional Payer Records against the ERISA Audit Registry | 3 | 1,020 | 58,980 | 41.57% | https://determinationdata.com/statutory-desk/sku-01-payer-erisa-audit-gap.html | https://determinationdata.com/sd01 |
 | SD-02 | Statutory Super-Priority Exposure inside Borrower Universes | 3 | 1,363 | 23,238 | 20.20% | https://determinationdata.com/statutory-desk/sku-02-superlien-distressed-credit.html | https://determinationdata.com/sd02 |
@@ -22,35 +22,36 @@ recomputable from the denominator table below.
 
 | Volume | Axis A | Axis B | A entities | B entities | Exact | Union | Overlap of smaller |
 |---|---|---|---|---|---|---|---|
-| SD-01 | Form 990 institutional payer and government-contract records | ERISA Schedule H Level-2 audit pool | 37,429 | 2,743 | 929 | 39,243 | 33.87% |
-| SD-01 | Form 990 institutional payer and government-contract records | Level-3 adverse and qualified audit registry | 37,429 | 2,083 | 866 | 38,646 | 41.57% |
-| SD-01 | Form 990 institutional payer and government-contract records | Form 990 welded vendor and contractor-outflow records | 37,429 | 20,451 | 788 | 57,092 | 3.85% |
-| SD-02 | Fiduciary direct-filing disclosures (Form 4410) | PACA trust and customs-bonded principal registrations | 4,410 | 12,404 | 891 | 15,923 | 20.2% |
-| SD-02 | Pension benefit guarantee shrinkage sponsors | PACA trust and customs-bonded principal registrations | 7,601 | 12,404 | 504 | 19,501 | 6.63% |
-| SD-02 | Business development company quarterly holdings | PACA trust and customs-bonded principal registrations | 442 | 12,404 | 15 | 12,831 | 3.39% |
-| SD-03 | Pension benefit guarantee shrinkage sponsors | Level-3 adverse and qualified audit registry | 7,601 | 2,083 | 110 | 9,574 | 5.28% |
-| SD-03 | ERISA Schedule H Level-2 audit pool | Pension benefit guarantee shrinkage sponsors | 2,743 | 7,601 | 154 | 10,190 | 5.61% |
-| SD-04 | Form 990 institutional payer and government-contract records | Government financial-note disclosure, level two | 37,429 | 18,138 | 4,983 | 50,584 | 27.47% |
-| SD-04 | Employee-classification and exempt-organisation cluster | Government financial-note disclosure, level two | 15,926 | 18,138 | 236 | 33,828 | 1.48% |
-| SD-04 | Form 990 welded vendor and contractor-outflow records | Government financial-note disclosure, level two | 20,451 | 18,138 | 195 | 38,394 | 1.08% |
-| SD-05 | ERISA Schedule H Level-2 audit pool | Level-3 adverse and qualified audit registry | 2,743 | 2,083 | 1,827 | 2,999 | 87.71% |
-| SD-05 | ERISA Schedule H Level-2 audit pool | Employee-classification and exempt-organisation cluster | 2,743 | 15,926 | 217 | 18,452 | 7.91% |
-| SD-05 | ERISA Schedule H Level-2 audit pool | Government financial-note disclosure, level two | 2,743 | 18,138 | 176 | 20,705 | 6.42% |
-| SD-05 | ERISA Schedule H Level-2 audit pool | Dark-plan and terminated-plan signals in pension benefit filings | 2,743 | 15,513 | 19 | 18,237 | 0.69% |
-| SD-06 | Form 990 institutional payer and government-contract records | Employee-classification and exempt-organisation cluster | 37,429 | 15,926 | 1,009 | 52,346 | 6.34% |
-| SD-06 | Employee-classification and exempt-organisation cluster | PACA trust and customs-bonded principal registrations | 15,926 | 12,404 | 619 | 27,711 | 4.99% |
-| SD-06 | Employee-classification and exempt-organisation cluster | Fiduciary direct-filing disclosures (Form 4410) | 15,926 | 4,410 | 379 | 19,957 | 8.59% |
-| SD-07 | Private foundation Form 990-PF filers | State grant and solicitation-ban registry | 117,309 | 19,025 | 934 | 135,400 | 4.91% |
-| SD-07 | Form 990 institutional payer and government-contract records | State grant and solicitation-ban registry | 37,429 | 19,025 | 374 | 56,080 | 1.97% |
-| SD-08 | Form 990 welded vendor and contractor-outflow records | Pension benefit guarantee shrinkage sponsors | 20,451 | 7,601 | 467 | 27,585 | 6.14% |
-| SD-08 | Pension benefit guarantee shrinkage sponsors | Employee-classification and exempt-organisation cluster | 7,601 | 15,926 | 618 | 22,909 | 8.13% |
-| SD-08 | Form 990 institutional payer and government-contract records | Pension benefit guarantee shrinkage sponsors | 37,429 | 7,601 | 362 | 44,668 | 4.76% |
-| SD-08 | Form 990 welded vendor and contractor-outflow records | Dark-plan and terminated-plan signals in pension benefit filings | 20,451 | 15,513 | 423 | 35,541 | 2.73% |
+| SD-01 | Form 990 institutional payer and contractor-outflow records | ERISA Schedule H Level-2 audit pool (100+ participants) | 37,429 | 2,743 | 929 | 39,243 | 33.87% |
+| SD-01 | Form 990 institutional payer and contractor-outflow records | ERISA Level-3 adverse or qualified audit registry | 37,429 | 2,083 | 866 | 38,646 | 41.57% |
+| SD-01 | Form 990 institutional payer and contractor-outflow records | Form 990 welded-vendor and won-contract records | 37,429 | 20,451 | 788 | 57,092 | 3.85% |
+| SD-02 | Franchise disclosure (FDD) lender and large-plan records | PACA floating trust and CBP customs-lien universe | 4,410 | 12,404 | 891 | 15,923 | 20.2% |
+| SD-02 | PBGC pension-shrinkage plan sponsors | PACA floating trust and CBP customs-lien universe | 7,601 | 12,404 | 504 | 19,501 | 6.63% |
+| SD-02 | BDC private-credit portfolio borrowers | PACA floating trust and CBP customs-lien universe | 442 | 12,404 | 15 | 12,831 | 3.39% |
+| SD-03 | PBGC pension-shrinkage plan sponsors | ERISA Level-3 adverse or qualified audit registry | 7,601 | 2,083 | 110 | 9,574 | 5.28% |
+| SD-03 | ERISA Schedule H Level-2 audit pool (100+ participants) | PBGC pension-shrinkage plan sponsors | 2,743 | 7,601 | 154 | 10,190 | 5.61% |
+| SD-04 | Form 990 institutional payer and contractor-outflow records | Government financial-note disclosure records | 37,429 | 18,138 | 4,983 | 50,584 | 27.47% |
+| SD-04 | ECA controlled-group cluster registry | Government financial-note disclosure records | 15,926 | 18,138 | 236 | 33,828 | 1.48% |
+| SD-04 | Form 990 welded-vendor and won-contract records | Government financial-note disclosure records | 20,451 | 18,138 | 195 | 38,394 | 1.08% |
+| SD-05 | ERISA Schedule H Level-2 audit pool (100+ participants) | ERISA Level-3 adverse or qualified audit registry | 2,743 | 2,083 | 1,827 | 2,999 | 87.71% |
+| SD-05 | ERISA Schedule H Level-2 audit pool (100+ participants) | ECA controlled-group cluster registry | 2,743 | 15,926 | 217 | 18,452 | 7.91% |
+| SD-05 | ERISA Schedule H Level-2 audit pool (100+ participants) | Government financial-note disclosure records | 2,743 | 18,138 | 176 | 20,705 | 6.42% |
+| SD-05 | ERISA Schedule H Level-2 audit pool (100+ participants) | PBGC dark (non-filing) plan universe | 2,743 | 15,513 | 19 | 18,237 | 0.69% |
+| SD-06 | Form 990 institutional payer and contractor-outflow records | ECA controlled-group cluster registry | 37,429 | 15,926 | 1,009 | 52,346 | 6.34% |
+| SD-06 | ECA controlled-group cluster registry | PACA floating trust and CBP customs-lien universe | 15,926 | 12,404 | 619 | 27,711 | 4.99% |
+| SD-06 | ECA controlled-group cluster registry | Franchise disclosure (FDD) lender and large-plan records | 15,926 | 4,410 | 379 | 19,957 | 8.59% |
+| SD-07 | Form 990-PF private foundation filings | State registry and tax-ban official record | 117,309 | 19,025 | 934 | 135,400 | 4.91% |
+| SD-07 | Form 990 institutional payer and contractor-outflow records | State registry and tax-ban official record | 37,429 | 19,025 | 374 | 56,080 | 1.97% |
+| SD-08 | Form 990 welded-vendor and won-contract records | PBGC pension-shrinkage plan sponsors | 20,451 | 7,601 | 467 | 27,585 | 6.14% |
+| SD-08 | PBGC pension-shrinkage plan sponsors | ECA controlled-group cluster registry | 7,601 | 15,926 | 618 | 22,909 | 8.13% |
+| SD-08 | Form 990 institutional payer and contractor-outflow records | PBGC pension-shrinkage plan sponsors | 37,429 | 7,601 | 362 | 44,668 | 4.76% |
+| SD-08 | Form 990 welded-vendor and won-contract records | PBGC dark (non-filing) plan universe | 20,451 | 15,513 | 423 | 35,541 | 2.73% |
 
 ## The long tail: sixty cross-reconciliation cells
 
-Sixty ordered axis pairs that are not the primary cell of any volume are published as a
-custom-extraction catalogue. Each is priced at the same two entry tiers.
+Sixty non-empty cross-reconciliation pairs across the fourteen statutory universes,
+comprising the 24 volume cells and 36 additional custom-extraction pairs. Each is priced at
+the same two entry tiers.
 
 | Cell | Axis A | Axis B | Exact | Union | Overlap |
 |---|---|---|---|---|---|
