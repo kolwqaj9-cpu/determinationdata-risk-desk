@@ -103,3 +103,24 @@ Compiled exclusively from public statutory filings: Form 990, Form 5500 and its 
 ## 7. Suggested citation
 
 Statutory Data Desk, publications SD-01, SD-02 and SD-03. Strata Data LLC, 2026. https://determinationdata.com/statutory-desk/
+
+## The eight volumes (0.2.0)
+
+| Code | Reconciliation | Tier-1 entities | Verified union |
+|---|---|---|---|
+| SD-01 | Form 990 payer records against the ERISA audit registry | 1,020 | 58,980 |
+| SD-02 | Statutory super-priority exposure inside borrower universes | 1,363 | 23,238 |
+| SD-03 | PBGC shrinkage sponsors against the adverse audit registry | 110 | 10,435 |
+| SD-04 | Payer outflows against government financial-note disclosure | 4,983 | 84,769 |
+| SD-05 | ERISA Level-2 audit pool against the Level-3 adverse registry | 1,827 | 51,856 |
+| SD-06 | Controlled-group contagion across trade-lien and franchise exposure | 1,919 | 67,156 |
+| SD-07 | Foundations and grantors against state grant/solicitation limits | 1,307 | 172,444 |
+| SD-08 | Critical vendors against pension-shrinkage and dark-plan signals | 1,761 | 92,879 |
+
+Files in this directory: `SD_STATUTORY_DESK_DOSSIER_8VOL.md` (methodology, every per-cell
+denominator, and the sixty-cell catalogue), `sd_volumes.csv`, `sd_cells.csv`,
+`sd_matrix60.csv`, plus the original three-volume dossier and verification sample.
+
+SD-07 is a State Public Official Record: strictly for grantee pre-disbursement compliance
+verification, CPA practice quality control and internal audit workpapers; strictly prohibited for
+commercial fundraising solicitation directed at listed plan sponsors or charitable organizations.
