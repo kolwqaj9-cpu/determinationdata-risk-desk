@@ -1,0 +1,61 @@
+cell,axis_a,axis_b,intersection,union,overlap_pct
+PAIR-01,Form 990 institutional payer and contractor-outflow records,Government financial-note disclosure records,4983,50584,27.47
+PAIR-02,ERISA Schedule H Level-2 audit pool (100+ participants),ERISA Level-3 adverse or qualified audit registry,1827,2999,87.71
+PAIR-03,Form 990 institutional payer and contractor-outflow records,ECA controlled-group cluster registry,1009,52346,6.34
+PAIR-04,State registry and tax-ban official record,Form 990-PF private foundation filings,934,135400,4.91
+PAIR-05,Form 990 institutional payer and contractor-outflow records,ERISA Schedule H Level-2 audit pool (100+ participants),929,39243,33.87
+PAIR-06,Franchise disclosure (FDD) lender and large-plan records,PACA floating trust and CBP customs-lien universe,891,15923,20.20
+PAIR-07,Form 990 institutional payer and contractor-outflow records,ERISA Level-3 adverse or qualified audit registry,866,38646,41.57
+PAIR-08,Form 990 institutional payer and contractor-outflow records,Form 990 welded-vendor and won-contract records,788,57092,3.85
+PAIR-09,ECA controlled-group cluster registry,PACA floating trust and CBP customs-lien universe,619,27711,4.99
+PAIR-10,PBGC pension-shrinkage plan sponsors,ECA controlled-group cluster registry,618,22909,8.13
+PAIR-11,PBGC pension-shrinkage plan sponsors,PACA floating trust and CBP customs-lien universe,504,19501,6.63
+PAIR-12,Form 990 welded-vendor and won-contract records,PBGC pension-shrinkage plan sponsors,467,27585,6.14
+PAIR-13,Form 990 welded-vendor and won-contract records,PBGC dark (non-filing) plan universe,423,35541,2.73
+PAIR-14,ECA controlled-group cluster registry,Franchise disclosure (FDD) lender and large-plan records,379,19957,8.59
+PAIR-15,Form 990 institutional payer and contractor-outflow records,State registry and tax-ban official record,374,56080,1.97
+PAIR-16,Form 990 institutional payer and contractor-outflow records,PBGC pension-shrinkage plan sponsors,362,44668,4.76
+PAIR-17,Form 990 welded-vendor and won-contract records,ECA controlled-group cluster registry,274,36103,1.72
+PAIR-18,ECA controlled-group cluster registry,Government financial-note disclosure records,236,33828,1.48
+PAIR-19,ERISA Schedule H Level-2 audit pool (100+ participants),ECA controlled-group cluster registry,217,18452,7.91
+PAIR-20,Form 990 welded-vendor and won-contract records,Government financial-note disclosure records,195,38394,1.08
+PAIR-21,PBGC pension-shrinkage plan sponsors,Franchise disclosure (FDD) lender and large-plan records,188,11823,4.26
+PAIR-22,Form 990 institutional payer and contractor-outflow records,PBGC dark (non-filing) plan universe,181,52761,1.17
+PAIR-23,ERISA Schedule H Level-2 audit pool (100+ participants),Government financial-note disclosure records,176,20705,6.42
+PAIR-24,Government financial-note disclosure records,ERISA Level-3 adverse or qualified audit registry,161,20060,7.73
+PAIR-25,ECA controlled-group cluster registry,ERISA Level-3 adverse or qualified audit registry,156,17853,7.49
+PAIR-26,ERISA Schedule H Level-2 audit pool (100+ participants),PBGC pension-shrinkage plan sponsors,154,10190,5.61
+PAIR-27,State registry and tax-ban official record,Government financial-note disclosure records,149,37014,0.82
+PAIR-28,Form 990 institutional payer and contractor-outflow records,Franchise disclosure (FDD) lender and large-plan records,135,41704,3.06
+PAIR-29,Form 990 welded-vendor and won-contract records,ERISA Schedule H Level-2 audit pool (100+ participants),129,23065,4.70
+PAIR-30,PBGC pension-shrinkage plan sponsors,ERISA Level-3 adverse or qualified audit registry,110,9574,5.28
+PAIR-31,Form 990 welded-vendor and won-contract records,PACA floating trust and CBP customs-lien universe,100,32755,0.81
+PAIR-32,Form 990 welded-vendor and won-contract records,ERISA Level-3 adverse or qualified audit registry,93,22441,4.46
+PAIR-33,ERISA Schedule H Level-2 audit pool (100+ participants),PACA floating trust and CBP customs-lien universe,88,15059,3.21
+PAIR-34,PBGC pension-shrinkage plan sponsors,Government financial-note disclosure records,88,25651,1.16
+PAIR-35,Form 990 welded-vendor and won-contract records,Franchise disclosure (FDD) lender and large-plan records,86,24775,1.95
+PAIR-36,Form 990 welded-vendor and won-contract records,"Schedule H filing firms whose plans hold 50 to 1,999 participants",70,20616,29.79
+PAIR-37,Form 990 institutional payer and contractor-outflow records,PACA floating trust and CBP customs-lien universe,68,49765,0.55
+PAIR-38,PBGC pension-shrinkage plan sponsors,BDC private-credit portfolio borrowers,54,7989,12.22
+PAIR-39,PACA floating trust and CBP customs-lien universe,ERISA Level-3 adverse or qualified audit registry,52,14435,2.50
+PAIR-40,ECA controlled-group cluster registry,BDC private-credit portfolio borrowers,49,16319,11.09
+PAIR-41,Form 990 welded-vendor and won-contract records,BDC private-credit portfolio borrowers,41,20852,9.28
+PAIR-42,Form 990 welded-vendor and won-contract records,Form 990-PF private foundation filings,36,137724,0.18
+PAIR-43,PBGC dark (non-filing) plan universe,ECA controlled-group cluster registry,36,31403,0.23
+PAIR-44,PBGC dark (non-filing) plan universe,Form 990-PF private foundation filings,33,132789,0.21
+PAIR-45,PBGC dark (non-filing) plan universe,Government financial-note disclosure records,29,33622,0.19
+PAIR-46,PBGC dark (non-filing) plan universe,PACA floating trust and CBP customs-lien universe,28,27889,0.23
+PAIR-47,Franchise disclosure (FDD) lender and large-plan records,Government financial-note disclosure records,25,22523,0.57
+PAIR-48,ERISA Schedule H Level-2 audit pool (100+ participants),Franchise disclosure (FDD) lender and large-plan records,24,7129,0.87
+PAIR-49,Form 990 welded-vendor and won-contract records,State registry and tax-ban official record,21,39455,0.11
+PAIR-50,PBGC dark (non-filing) plan universe,PBGC pension-shrinkage plan sponsors,21,23093,0.28
+PAIR-51,ERISA Schedule H Level-2 audit pool (100+ participants),PBGC dark (non-filing) plan universe,19,18237,0.69
+PAIR-52,PBGC dark (non-filing) plan universe,Franchise disclosure (FDD) lender and large-plan records,19,19904,0.43
+PAIR-53,BDC private-credit portfolio borrowers,Franchise disclosure (FDD) lender and large-plan records,16,4836,3.62
+PAIR-54,ECA controlled-group cluster registry,State registry and tax-ban official record,15,34936,0.09
+PAIR-55,BDC private-credit portfolio borrowers,PACA floating trust and CBP customs-lien universe,15,12831,3.39
+PAIR-56,PBGC dark (non-filing) plan universe,ERISA Level-3 adverse or qualified audit registry,13,17583,0.62
+PAIR-57,ECA controlled-group cluster registry,"Schedule H filing firms whose plans hold 50 to 1,999 participants",13,16148,5.53
+PAIR-58,Form 990 institutional payer and contractor-outflow records,Form 990-PF private foundation filings,12,154726,0.03
+PAIR-59,Franchise disclosure (FDD) lender and large-plan records,ERISA Level-3 adverse or qualified audit registry,12,6481,0.58
+PAIR-60,Government financial-note disclosure records,PACA floating trust and CBP customs-lien universe,10,30532,0.08
