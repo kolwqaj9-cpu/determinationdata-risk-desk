@@ -1,25 +1,25 @@
 sku,axis_a,axis_b,axis_a_entities,axis_b_entities,intersection,union,overlap_pct,kind
-SD-01,ENG01_990_PAYER,ENG02_L2_POOL,37429,2743,929,39243,33.87,core
-SD-01,ENG01_990_PAYER,ENG13_L3_ADVERSE,37429,2083,866,38646,41.57,core
-SD-01,ENG01_990_PAYER,ENG01_990_WELDED_VENDOR,37429,20451,788,57092,3.85,addon
-SD-02,ENG09_FDD_4410,ENG12_PACA_CBP,4410,12404,891,15923,20.2,core
-SD-02,ENG04_PBGC_SHRINK,ENG12_PACA_CBP,7601,12404,504,19501,6.63,core
-SD-02,ENG08_BDC_080,ENG12_PACA_CBP,442,12404,15,12831,3.39,core
-SD-03,ENG04_PBGC_SHRINK,ENG13_L3_ADVERSE,7601,2083,110,9574,5.28,core
-SD-03,ENG02_L2_POOL,ENG04_PBGC_SHRINK,2743,7601,154,10190,5.61,addon
-SD-04,ENG01_990_PAYER,ENG10_GOV_NOTES_L2,37429,18138,4983,50584,27.47,core
-SD-04,ENG05_ECA_CLUSTER,ENG10_GOV_NOTES_L2,15926,18138,236,33828,1.48,addon
-SD-04,ENG01_990_WELDED_VENDOR,ENG10_GOV_NOTES_L2,20451,18138,195,38394,1.08,addon
-SD-05,ENG02_L2_POOL,ENG13_L3_ADVERSE,2743,2083,1827,2999,87.71,core
-SD-05,ENG02_L2_POOL,ENG05_ECA_CLUSTER,2743,15926,217,18452,7.91,addon
-SD-05,ENG02_L2_POOL,ENG10_GOV_NOTES_L2,2743,18138,176,20705,6.42,addon
-SD-05,ENG02_L2_POOL,ENG03_PBGC_DARK,2743,15513,19,18237,0.69,addon
-SD-06,ENG01_990_PAYER,ENG05_ECA_CLUSTER,37429,15926,1009,52346,6.34,core
-SD-06,ENG05_ECA_CLUSTER,ENG12_PACA_CBP,15926,12404,619,27711,4.99,core
-SD-06,ENG05_ECA_CLUSTER,ENG09_FDD_4410,15926,4410,379,19957,8.59,core
-SD-07,ENG15_990PF,ENG06_GM_TAX_BAN,117309,19025,934,135400,4.91,core
-SD-07,ENG01_990_PAYER,ENG06_GM_TAX_BAN,37429,19025,374,56080,1.97,core
-SD-08,ENG01_990_WELDED_VENDOR,ENG04_PBGC_SHRINK,20451,7601,467,27585,6.14,core
-SD-08,ENG04_PBGC_SHRINK,ENG05_ECA_CLUSTER,7601,15926,618,22909,8.13,core
-SD-08,ENG01_990_WELDED_VENDOR,ENG03_PBGC_DARK,20451,15513,423,35541,2.73,core
-SD-08,ENG01_990_PAYER,ENG04_PBGC_SHRINK,37429,7601,362,44668,4.76,core
+SD-01,Form 990 institutional payer and government-contract records,ERISA Schedule H Level-2 audit pool,37429,2743,929,39243,33.87,core
+SD-01,Form 990 institutional payer and government-contract records,Level-3 adverse and qualified audit registry,37429,2083,866,38646,41.57,core
+SD-01,Form 990 institutional payer and government-contract records,Form 990 welded vendor and contractor-outflow records,37429,20451,788,57092,3.85,addon
+SD-02,Fiduciary direct-filing disclosures (Form 4410),PACA trust and customs-bonded principal registrations,4410,12404,891,15923,20.2,core
+SD-02,Pension benefit guarantee shrinkage sponsors,PACA trust and customs-bonded principal registrations,7601,12404,504,19501,6.63,core
+SD-02,Business development company quarterly holdings,PACA trust and customs-bonded principal registrations,442,12404,15,12831,3.39,core
+SD-03,Pension benefit guarantee shrinkage sponsors,Level-3 adverse and qualified audit registry,7601,2083,110,9574,5.28,core
+SD-03,ERISA Schedule H Level-2 audit pool,Pension benefit guarantee shrinkage sponsors,2743,7601,154,10190,5.61,addon
+SD-04,Form 990 institutional payer and government-contract records,"Government financial-note disclosure, level two",37429,18138,4983,50584,27.47,core
+SD-04,Employee-classification and exempt-organisation cluster,"Government financial-note disclosure, level two",15926,18138,236,33828,1.48,addon
+SD-04,Form 990 welded vendor and contractor-outflow records,"Government financial-note disclosure, level two",20451,18138,195,38394,1.08,addon
+SD-05,ERISA Schedule H Level-2 audit pool,Level-3 adverse and qualified audit registry,2743,2083,1827,2999,87.71,core
+SD-05,ERISA Schedule H Level-2 audit pool,Employee-classification and exempt-organisation cluster,2743,15926,217,18452,7.91,addon
+SD-05,ERISA Schedule H Level-2 audit pool,"Government financial-note disclosure, level two",2743,18138,176,20705,6.42,addon
+SD-05,ERISA Schedule H Level-2 audit pool,Dark-plan and terminated-plan signals in pension benefit filings,2743,15513,19,18237,0.69,addon
+SD-06,Form 990 institutional payer and government-contract records,Employee-classification and exempt-organisation cluster,37429,15926,1009,52346,6.34,core
+SD-06,Employee-classification and exempt-organisation cluster,PACA trust and customs-bonded principal registrations,15926,12404,619,27711,4.99,core
+SD-06,Employee-classification and exempt-organisation cluster,Fiduciary direct-filing disclosures (Form 4410),15926,4410,379,19957,8.59,core
+SD-07,Private foundation Form 990-PF filers,State grant and solicitation-ban registry,117309,19025,934,135400,4.91,core
+SD-07,Form 990 institutional payer and government-contract records,State grant and solicitation-ban registry,37429,19025,374,56080,1.97,core
+SD-08,Form 990 welded vendor and contractor-outflow records,Pension benefit guarantee shrinkage sponsors,20451,7601,467,27585,6.14,core
+SD-08,Pension benefit guarantee shrinkage sponsors,Employee-classification and exempt-organisation cluster,7601,15926,618,22909,8.13,core
+SD-08,Form 990 institutional payer and government-contract records,Pension benefit guarantee shrinkage sponsors,37429,7601,362,44668,4.76,core
+SD-08,Form 990 welded vendor and contractor-outflow records,Dark-plan and terminated-plan signals in pension benefit filings,20451,15513,423,35541,2.73,addon
