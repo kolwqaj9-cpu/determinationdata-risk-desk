@@ -1,0 +1,10 @@
+sku_code,identifier_masked,entity_name,state,identifier_last4,axis_a_source,axis_b_source
+SD-01,XX-XXX1497,THE PRESIDENT & TRUSTEES OF COLBY COLLEGE,ME,1429,payer_990,schedule_h_level2
+SD-01,XX-XXX9205,SANSUM CLINIC,CA,1205,payer_990,schedule_h_level2
+SD-01,XX-XXX9503,ILLINOIS VALLEY ECONOMIC DEVELOPMENT CORPORATION,IL,1503,payer_990,schedule_h_level2
+SD-02,XX-XXX0067,"REISER GROUP SONIC MANAGEMENT CO, LLC",LA,67,fdd_lender,paca_cbp_lien
+SD-02,XX-XXX0388,NEMJ INC.,NJ,388,fdd_lender,paca_cbp_lien
+SD-02,XX-XXX7525,"BLACK ANGUS STEAKHOUSES, LLC",CA,1525,fdd_lender,paca_cbp_lien
+SD-03,XX-XXX6772,ARTSTOCK,ME,772,pbgc_shrinkage,level3_registry
+SD-03,XX-XXX7558,BJC HEALTH SYSTEM,MO,558,pbgc_shrinkage,level3_registry
+SD-03,XX-XXX7327,SHARP HEALTHCARE,CA,327,pbgc_shrinkage,level3_registry
