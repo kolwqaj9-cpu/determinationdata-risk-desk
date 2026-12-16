@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Determination Data — Risk Desk API reference (v0.3.0)</title>
+<meta name="description" content="OpenAPI reference for the Determination Data Risk Desk and Statutory Data Desk (six seats P1-P6, PS-00..PS-03).">
+<link rel="canonical" href="https://determinationdata.com/statutory-desk/">
+<style>
+  :root{--ink:#0f172a;--mut:#475569;--line:#e2e8f0;--bg:#f8fafc;--accent:#0f766e}
+  *{box-sizing:border-box} body{margin:0;font:16px/1.65 system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--bg)}
+  header{background:#0f172a;color:#fff;padding:28px 22px}
+  header h1{margin:0 0 6px;font-size:24px} header p{margin:0;color:#cbd5e1;font-size:14px}
+  main{max-width:1040px;margin:0 auto;padding:26px 22px 60px}
+  section{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:0 0 16px}
+  h2{font-size:18px;margin:0 0 10px} code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+  pre{background:#0f172a;color:#e2e8f0;border-radius:8px;padding:14px;overflow:auto;font-size:13px}
+  table{width:100%;border-collapse:collapse;font-size:14px} th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left}
+  a{color:var(--accent)} footer{max-width:1040px;margin:0 auto;padding:16px 22px;color:var(--mut);font-size:13px}
+</style>
+</head>
+<body>
+<header><h1>Determination Data — Risk Desk API reference</h1><p>v0.3.0 · entity-level statutory public records · six industry seats · PS-00..PS-03</p></header>
+<main>
+<section><h2>Servers</h2><table><tr><th>Base URL</th><th>Role</th></tr>
+<tr><td><code>https://determinationdata.com</code></td><td>Public register, methodology, delivery &amp; settlement pages</td></tr>
+<tr><td><code>https://desk.determinationdata.com</code></td><td>Statutory Data Desk seat pages P1–P6 and order hand-off</td></tr></table>
+<p>Machine-readable spec: <a href="https://determinationdata.com/openapi.json">/openapi.json</a> (OpenAPI 3.1, v1.3.0) and the repository <code>openapi/risk_desk_v1.yaml</code>.</p></section>
+<section><h2>Seats</h2><table><tr><th>Seat</th><th>Industry desk</th></tr>
+<tr><td>P1</td><td>Turnaround, DIP Financing &amp; Withdrawal-Cliff</td></tr>
+<tr><td>P2</td><td>ERISA Form 5500 &amp; Single-Audit CPA</td></tr>
+<tr><td>P3</td><td>Commercial Surety, Bond &amp; OSHA/UCC Lien MGA</td></tr>
+<tr><td>P4</td><td>Healthcare Compliance &amp; Federal Audit MGA</td></tr>
+<tr><td>P5</td><td>Environmental Liability &amp; ESG Underwriting</td></tr>
+<tr><td>P6</td><td>Portfolio Trustee, Equipment Finance &amp; Cross-Border Look-Through</td></tr></table></section>
+<section><h2>Price tiers (written invoice settlement)</h2><table><tr><th>SKU</th><th>Price</th><th>Unit</th></tr>
+<tr><td>PS-00</td><td>$390</td><td>single desk brief</td></tr>
+<tr><td>PS-01</td><td>$2,450</td><td>single desk workpaper</td></tr>
+<tr><td>PS-02</td><td>$4,950</td><td>quarterly</td></tr>
+<tr><td>PS-02B</td><td>$9,800</td><td>annual</td></tr>
+<tr><td>PS-03</td><td>$25,000</td><td>annual multi-desk</td></tr></table>
+<p>Settlement rails: US Domestic ACH · Fedwire · Corporate Card (pending). Invoice requests: <a href="https://determinationdata.com/statutory-desk/invoice.html">invoice.html</a>. Delivery: ≤14 calendar days (<a href="https://determinationdata.com/delivery.html">delivery.html</a>).</p></section>
+<section><h2>Quick start (MCP)</h2><pre>{
+  "mcpServers": {
+    "determinationdata-risk-desk": {
+      "command": "python",
+      "args": ["-m", "determinationdata_risk_desk"],
+      "env": {}
+    }
+  }
+}</pre></section>
+<section><h2>Citation</h2><p>Reference note DOI <a href="https://doi.org/10.5281/zenodo.25285373">10.5281/zenodo.25285373</a> · register concept DOI <a href="https://doi.org/10.5281/zenodo.25023547">10.5281/zenodo.25023547</a> · <a href="https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/CITATION.cff">CITATION.cff</a>.</p></section>
+</main>
+<footer>Strata Data LLC · Determination Data · <a href="mailto:records@determinationdata.com">records@determinationdata.com</a> · <a href="https://determinationdata.com/terms.html">Terms</a> · <a href="https://determinationdata.com/privacy.html">Privacy</a> · <a href="https://determinationdata.com/delivery.html">Delivery</a> · <a href="https://determinationdata.com/refund.html">Refund</a> · <a href="https://determinationdata.com/dispute.html">Dispute</a></footer>
+</body>
+</html>

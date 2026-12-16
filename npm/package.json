@@ -1,7 +1,7 @@
 {
   "name": "@determinationdata/risk-desk",
-  "version": "0.2.2",
-  "description": "Zero-key CLI and MCP server for the Determination Data U.S. federal filing late-remittance register (public sample tier).",
+  "version": "0.3.0",
+  "description": "Zero-key CLI and MCP server for the Determination Data U.S. statutory public-record register, six-seat Statutory Data Desk workpapers (PS-00..PS-03) and offline SHA-256 blind match.",
   "keywords": [
     "mcp",
     "model-context-protocol",

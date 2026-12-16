@@ -1,0 +1,70 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "identifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk",
+  "name": "Determination Data — Risk Desk (statutory public-record client, MCP server, blind-match lattice)",
+  "description": "Zero-key Python/Node/Go clients, MCP server and offline SHA-256 blind-match tooling for the Determination Data U.S. federal filing late-remittance register and the Statutory Data Desk six-seat workpaper programme (PS-00..PS-03).",
+  "version": "0.3.0",
+  "dateModified": "2026-12-16",
+  "license": "https://spdx.org/licenses/MIT",
+  "codeRepository": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk",
+  "issueTracker": "https://determinationdata.com/dispute.html",
+  "programmingLanguage": [
+    "Python",
+    "JavaScript",
+    "Go",
+    "TypeScript",
+    "Rust",
+    "Java",
+    "PHP",
+    "Ruby",
+    "C#"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Strata Data LLC",
+    "alternateName": "Determination Data",
+    "email": "records@determinationdata.com",
+    "url": "https://determinationdata.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Strata Data LLC (dba Determination Data)"
+  },
+  "keywords": [
+    "statutory data",
+    "public records",
+    "Form 5500",
+    "ERISA",
+    "blind match",
+    "record linkage",
+    "MCP",
+    "model context protocol",
+    "compliance",
+    "counterparty risk",
+    "environmental liability",
+    "surety bonds",
+    "turnaround",
+    "DIP financing"
+  ],
+  "softwareRequirements": "Python >=3.9, Node >=18, Go >=1.21",
+  "referencePublication": [
+    {
+      "@type": "ScholarlyArticle",
+      "name": "Cross-Department Statutory Public-Record Reconciliation and Offline SHA-256 Blind Verification — Reference Specification v1.0",
+      "identifier": "https://doi.org/10.5281/zenodo.25285373"
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "name": "Determination Data register and blind-match lattice",
+      "identifier": "https://doi.org/10.5281/zenodo.25177349"
+    }
+  ],
+  "url": "https://determinationdata.com",
+  "relatedLink": [
+    "https://desk.determinationdata.com/",
+    "https://determinationdata.com/statutory-desk/pricing.html",
+    "https://determinationdata.com/statutory-desk/invoice.html",
+    "https://determinationdata.com/delivery.html"
+  ]
+}
