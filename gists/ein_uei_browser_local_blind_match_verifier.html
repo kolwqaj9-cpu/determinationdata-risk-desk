@@ -1,0 +1,19 @@
+<!doctype html>
+<meta charset="utf-8"><title>EIN/UEI browser-local SHA-256 blind-match verifier</title>
+<h1>Browser-local EIN blind-match — a 30-line WebCrypto verifier</h1>
+<p>Nothing you type leaves the page. The EIN is normalised to 9 digits and hashed locally:
+<code>SHA-256("DDR-PD-2026:" + lpad(ein,9,"0"))</code>, upper-case hex; the first two hex characters select one static shard
+(<code>https://determinationdata.com/blind-index/verify-index/&lt;xx&gt;.json</code>). No key, no account, no upload.</p>
+<input id="ein" placeholder="12-3456789" inputmode="numeric"><button id="go">hash locally</button>
+<pre id="out"></pre>
+<script>
+const enc = new TextEncoder();
+document.getElementById('go').onclick = async () => {
+  const digits = document.getElementById('ein').value.replace(/\D/g, '').padStart(9, '0').slice(-9);
+  const buf = await crypto.subtle.digest('SHA-256', enc.encode('DDR-PD-2026:' + digits));
+  const hex = [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('').toUpperCase();
+  document.getElementById('out').textContent = 'shard ' + hex.slice(0, 2).toLowerCase() +
+    '\nsha256 ' + hex + '\nGET https://determinationdata.com/blind-index/verify-index/' + hex.slice(0, 2).toLowerCase() + '.json';
+};
+</script>
+<p>Spec: https://determinationdata.com/openapi.json · Terms: https://determinationdata.com/terms.html</p>
