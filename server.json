@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.kolwqaj9-cpu/risk-desk",
   "title": "Determination Data — Cross-Registry Risk Desk",
-  "description": "Zero-key U.S. Form 5500 late-remittance lookup, blind-match lattice tokens, and a local CLI that hashes an EIN in-process and mints a payable CFO link.",
-  "version": "0.2.2",
-  "websiteUrl": "https://determinationdata.com",
+  "description": "Zero-key U.S. statutory public-record lookup and offline SHA-256 blind-match lattice; PS-* workpapers across six industry desks; MCP server and local CLI.",
+  "version": "0.2.5",
+  "websiteUrl": "https://determinationdata.com/statutory-desk/",
   "repository": {
     "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk",
     "source": "github"
@@ -14,7 +14,7 @@
       "registryType": "pypi",
       "registryBaseUrl": "https://pypi.org",
       "identifier": "determinationdata-risk-desk",
-      "version": "0.2.2",
+      "version": "0.2.5",
       "runtimeHint": "python",
       "transport": {
         "type": "stdio"
