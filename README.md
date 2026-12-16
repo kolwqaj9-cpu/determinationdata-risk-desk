@@ -1,5 +1,7 @@
 # determinationdata-risk-desk
 
+**Install (PyPI 0.5.0):** `pip install determinationdata-risk-desk==0.5.0` · [PyPI](https://pypi.org/project/determinationdata-risk-desk/0.5.0/) · MCP endpoint: `https://determinationdata.com/api/mcp`
+
 <a href="https://determinationdata.com/blind-index/"><img src="https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/assets/badge/k3-5500-line4a-vfcp.svg" alt="Verify live statutory record — Form 5500 Schedule H, Line 4a (VFCP)" width="298" height="92"></a>
 
 Zero script, zero key, zero pixels: the card above is a vector probe of the public lattice (`shard 00`, 256 token buckets, digest stamped `2026-12-11T14:30Z`). A dynamic copy is served per request at `/v1/parasite-card/{key}.svg` for anyone who wants their own.
