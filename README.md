@@ -209,3 +209,21 @@ nothing.
 - Unified PS-* pricing: https://determinationdata.com/statutory-desk/pricing.html (machine copy: /statutory-desk/ps-pricing.json)
 - Feeds: https://determinationdata.com/rss.xml · /atom.xml · /feed.json
 - Ordering statement: **Asynchronous Written Desk Only**.
+
+
+---
+
+## Statutory Data Desk — six industry seats, PS-* pricing, and written settlement
+
+The repository also anchors the **Statutory Data Desk** published by Strata Data LLC (brand: Determination Data):
+
+- **Six industry seats** (turnaround/DIP, ERISA & Single-Audit CPA, commercial surety/OSHA MGA, healthcare compliance MGA, environmental & ESG MGA, portfolio trustee/cross-border): https://desk.determinationdata.com/seats/
+- **Pricing matrix (PS-*)**: $390 single-entity workpaper · $2,450 single-vertical snapshot · $4,950 portfolio blind-match unlock · $9,800 annual monitoring · $25,000 institutional seat: https://determinationdata.com/statutory-desk/pricing.html
+- **Institutional invoice & US Domestic ACH / Fedwire settlement** (banking details are issued only on a PDF Commercial Invoice, never posted publicly): https://determinationdata.com/statutory-desk/invoice.html
+- **Delivery policy** — electronic delivery within 14 calendar days: https://determinationdata.com/delivery.html
+- **Offline SHA-256 blind-match verifier**: https://desk.determinationdata.com/portfolio_blind_match.html
+- **Reference specification v1.0** (DOI 10.5281/zenodo.25285373; concept DOI 10.5281/zenodo.25177349)
+- **Hugging Face reference dataset**: https://huggingface.co/datasets/shjkv/statutory-desk-public-reference
+- **Internet Archive reference note**: https://archive.org/details/statutory-desk-reference-note-20261216
+
+Business-to-business only; no natural-person PII; Asynchronous Written Desk Only.
