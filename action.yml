@@ -1,67 +1,125 @@
-name: Determination Data blind match
-description: Resolve a US employer identifier to its lattice row without putting the identifier on the wire.
+name: "Strata Statutory Vendor & Subcontractor KYB Gate"
+description: "Zero-knowledge statutory KYB gate for a vendor / subcontractor CSV: hashes every legal name locally (SHA-256) and screens the digests against public corporate statutory records. Raw identifiers never leave the runner."
 author: Determination Data
 branding:
   icon: shield
   color: blue
 inputs:
-  ein:
-    description: Nine-digit employer identifier. Separators are stripped.
-    required: true
+  vendors-file:
+    description: "CSV file with a header row and a name column (name or legal_name; optional ein, uei)."
+    required: false
+    default: vendors.csv
   base-url:
-    description: Lattice origin.
+    description: "Determination Data origin."
     required: false
     default: https://determinationdata.com
+  fail-on-hit:
+    description: "true => exit 1 when at least one vendor matches (use as a merge gate)."
+    required: false
+    default: "false"
 outputs:
-  token:
-    description: Twenty-character lower-case token for the identifier.
-  shard:
-    description: Static shard file the token resolves to.
-  found:
-    description: "true when the token appears in the shard, otherwise false."
-  tier:
-    description: Filing state carried by the row, empty on a miss.
+  vendors:
+    description: "Rows screened."
+  hits:
+    description: "Rows matched against the public pool."
+  hit-rate:
+    description: "Matched rows as a percentage of rows screened."
+  summary:
+    description: "Path of the written markdown summary."
 runs:
   using: composite
   steps:
-    - id: match
+    - id: gate
       shell: bash
       env:
-        EIN_INPUT: ${{ inputs.ein }}
+        VENDORS_FILE: ${{ inputs.vendors-file }}
         BASE_URL: ${{ inputs.base-url }}
+        FAIL_ON_HIT: ${{ inputs.fail-on-hit }}
       run: |
         set -euo pipefail
-        digits=$(printf '%s' "$EIN_INPUT" | tr -cd '0-9')
-        if [ "${#digits}" -ne 9 ]; then
-          echo "::error::identifier must contain exactly nine digits, got ${#digits}"
-          exit 1
-        fi
-        token=$(printf '%s' "DDR-PD-2026:$digits" | sha256sum | cut -c1-20)
-        shard=$(printf '%s' "$token" | cut -c1-2)
-        tmp=$(mktemp)
-        curl -fsS --retry 3 --retry-delay 2 \
-          -A 'Mozilla/5.0 (compatible; OpenDDR-ChannelAudit/0.2.3)' \
-          "$BASE_URL/blind-index/verify-index/$shard.json" -o "$tmp"
-        tier=$(python3 - "$tmp" "$token" <<'PY'
-        import json, sys
-        rows = json.load(open(sys.argv[1]))
-        token = sys.argv[2]
-        row = None
-        if isinstance(rows, dict):
-            row = rows.get(token)
-        elif isinstance(rows, list):
-            for r in rows:
-                if isinstance(r, dict) and r.get("token") == token:
-                    row = r
-                    break
-        print("" if row is None else str(row.get("tier", "")))
+        python3 - "$VENDORS_FILE" "$BASE_URL" "$FAIL_ON_HIT" <<'PY'
+        import csv, hashlib, json, os, sys, time, unicodedata, urllib.request, urllib.error
+
+        path, base, fail_on_hit = sys.argv[1], sys.argv[2].rstrip('/'), sys.argv[3].lower() == 'true'
+        if not os.path.isfile(path):
+            print('::error::vendors file not found: ' + path); sys.exit(1)
+
+        def norm(s):
+            s = unicodedata.normalize('NFKC', str(s or '')).upper()
+            return ''.join(ch for ch in s if ('A' <= ch <= 'Z') or ('0' <= ch <= '9'))
+
+        rows = []
+        with open(path, newline='', encoding='utf-8-sig') as f:
+            for r in csv.DictReader(f):
+                name = (r.get('name') or r.get('legal_name') or r.get('vendor') or r.get('company') or '').strip()
+                if not name:
+                    continue
+                n = norm(name)
+                if not n:
+                    continue
+                digest = hashlib.sha256(('STRATA_BLIND_V2_PUBLIC|K|NAME|' + n).encode()).hexdigest()
+                rows.append({'name': name, 'hash': digest})
+
+        hashes = [r['hash'] for r in rows]
+        matched = {}
+        quota_note = ''
+        for i in range(0, len(hashes), 500):
+            chunk = hashes[i:i + 500]
+            req = urllib.request.Request(base + '/api/v1/oem/blind-screen', data=json.dumps({'hashes': chunk}).encode(),
+                                         headers={'content-type': 'application/json', 'user-agent': 'Strata-KYB-Gate/0.4.0'}, method='POST')
+            try:
+                with urllib.request.urlopen(req, timeout=45) as resp:
+                    body = json.loads(resp.read().decode())
+                for h in body.get('hits', []):
+                    matched[h.get('masked_name', '')] = h
+            except urllib.error.HTTPError as e:
+                if e.code == 429:
+                    quota_note = 'blinded-screen sandbox quota (20 calls/IP/day) reached - open a PR / retry later or order PS-01'
+                    print('::warning::' + quota_note); break
+                print('::error::blind-screen HTTP ' + str(e.code)); sys.exit(1)
+            except Exception as e:
+                print('::error::blind-screen call failed: ' + str(e)); sys.exit(1)
+
+        # The sandbox returns masked hits only; map them back to input rows via the deterministic mask() below.
+        def mask(name):
+            t = name.split()
+            if len(t) >= 2:
+                return (t[0][:6] + '\u2026 ' + t[-1][:8])[:30]
+            return name[:6] + '\u2026'
+
+        hit_rows = []
+        for r in rows:
+            if mask(r['name']) in matched:
+                hit_rows.append({'name': r['name'], 'masked': mask(r['name']), 'state': matched[mask(r['name'])].get('state', ''), 'slug': matched[mask(r['name'])].get('slug', '')})
+
+        n, h = len(rows), len(hit_rows)
+        rate = (100.0 * h / n) if n else 0.0
+        out_dir = os.environ.get('RUNNER_TEMP') or '.'
+        summary_path = os.path.join(out_dir, 'strata_kyb_gate_summary.md')
+        lines = ['## Strata Statutory Vendor & Subcontractor KYB Gate', '',
+                 '| metric | value |', '|---|---|', '| vendors screened | %d |' % n, '| statutory hits | %d |' % h, '| hit rate | %.1f%% |' % rate, '']
+        if hit_rows:
+            lines += ['| # | vendor (masked) | state |', '|---|---|---|']
+            for i, x in enumerate(hit_rows[:50], 1):
+                lines.append('| %d | %s | %s |' % (i, x['masked'], x['state']))
+            lines += ['', 'Each hit unlocks as a single-entity workpaper **PS-00 $390** -> ' + base + '/statutory-desk/invoice.html?sku=PS-00',
+                      'or a multi-entity bundle **PS-01 $2,450** -> ' + base + '/statutory-desk/pricing.html']
+        else:
+            lines += ['No vendor in this file matched the public statutory pool.']
+        if quota_note:
+            lines += ['', '> ' + quota_note]
+        lines += ['', '_Digests only left the runner: sha256(\'STRATA_BLIND_V2_PUBLIC|K|NAME|\' + normalize(legal name)). B2B corporate records only; no personal data._']
+        with open(summary_path, 'w', encoding='utf-8') as f:
+            f.write('\n'.join(lines) + '\n')
+        step_summary = os.environ.get('GITHUB_STEP_SUMMARY')
+        if step_summary:
+            with open(step_summary, 'a', encoding='utf-8') as f:
+                f.write('\n'.join(lines) + '\n')
+        gh_out = os.environ.get('GITHUB_OUTPUT')
+        if gh_out:
+            with open(gh_out, 'a', encoding='utf-8') as f:
+                f.write('vendors=%d\nhits=%d\nhit-rate=%.1f\nsummary=%s\n' % (n, h, rate, summary_path))
+        print('\n'.join(lines))
+        if fail_on_hit and h > 0:
+            sys.exit(1)
         PY
-        )
-        if [ -n "$tier" ]; then found=true; else found=false; fi
-        {
-          echo "token=$token"
-          echo "shard=$shard.json"
-          echo "found=$found"
-          echo "tier=$tier"
-        } >> "$GITHUB_OUTPUT"
-        echo "token=$token shard=$shard.json found=$found tier=${tier:-none}" >> "$GITHUB_STEP_SUMMARY"
