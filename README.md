@@ -202,3 +202,10 @@ nothing.
 * `courtlistener/` — credentialed court sweep (the API rejects anonymous callers; see the README).
 * `.claude/skills/ddr-blind-match/` — the skill that keeps an agent from leaking an EIN.
 * `flagship/heavy-civil/` — the flagship package this repository's data product is built around.
+
+## Statutory Data Desk — pricing and machine surfaces
+
+- Hub: https://determinationdata.com/statutory-desk/
+- Unified PS-* pricing: https://determinationdata.com/statutory-desk/pricing.html (machine copy: /statutory-desk/ps-pricing.json)
+- Feeds: https://determinationdata.com/rss.xml · /atom.xml · /feed.json
+- Ordering statement: **Asynchronous Written Desk Only**.
