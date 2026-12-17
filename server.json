@@ -1,50 +1,30 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.kolwqaj9-cpu/risk-desk",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.kolwqaj9-cpu/determinationdata-risk-desk",
   "title": "Determination Data — Cross-Registry Risk Desk",
-  "description": "Zero-key US statutory public-record lookup and offline SHA-256 blind-match lattice; PS-* workpapers across six industry desks; MCP server (stdio + remote streamable HTTP), published on PyPI and npm.",
-  "version": "0.5.1",
-  "websiteUrl": "https://determinationdata.com/developers/oem-api-mcp.html",
+  "description": "Zero-key MCP server & CLI for US statutory public records: 237 listed US issuers mapped to statutory filing events, 60-period point-in-time panel, blind-probe and unlock API. Remote MCP: https://determinationdata.com/api/mcp (standby: https://desk.determinationdata.com/api/mcp).",
+  "version": "0.6.2",
+  "websiteUrl": "https://determinationdata.com/",
   "repository": {
     "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk",
     "source": "github"
   },
   "packages": [
     {
-      "registryType": "pypi",
-      "registryBaseUrl": "https://pypi.org",
-      "identifier": "determinationdata-risk-desk",
-      "version": "0.5.1",
-      "runtimeHint": "python",
+      "registryType": "npm",
+      "identifier": "@determinationdata/risk-desk",
+      "version": "0.6.2",
       "transport": {
         "type": "stdio"
-      },
-      "packageArguments": [
-        {
-          "type": "positional",
-          "value": "-m"
-        },
-        {
-          "type": "positional",
-          "value": "determinationdata_risk_desk"
-        }
-      ]
+      }
     },
     {
-      "registryType": "npm",
-      "registryBaseUrl": "https://registry.npmjs.org",
-      "identifier": "@determinationdata/risk-desk",
-      "version": "0.5.1",
-      "runtimeHint": "npx",
+      "registryType": "pypi",
+      "identifier": "determinationdata-risk-desk",
+      "version": "0.6.2",
       "transport": {
         "type": "stdio"
-      },
-      "packageArguments": [
-        {
-          "type": "positional",
-          "value": "mcp"
-        }
-      ]
+      }
     }
   ],
   "remotes": [
