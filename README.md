@@ -1,6 +1,6 @@
 # determinationdata-risk-desk
 
-**Install (PyPI 0.5.1):** `pip install determinationdata-risk-desk==0.5.1` · [PyPI](https://pypi.org/project/determinationdata-risk-desk/0.5.1/) · MCP endpoint: `https://determinationdata.com/api/mcp` (hot standby: `https://desk.determinationdata.com/api/mcp`)
+**Install (PyPI 0.5.1):** `pip install determinationdata-risk-desk==0.6.2` · [PyPI](https://pypi.org/project/determinationdata-risk-desk/0.5.1/) · MCP endpoint: `https://determinationdata.com/api/mcp` (hot standby: `https://desk.determinationdata.com/api/mcp`)
 
 <a href="https://determinationdata.com/blind-index/"><img src="https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/assets/badge/k3-5500-line4a-vfcp.svg" alt="Verify live statutory record — Form 5500 Schedule H, Line 4a (VFCP)" width="298" height="92"></a>
 
@@ -33,7 +33,7 @@ pip install determinationdata-risk-desk
 Node 18+:
 
 ```bash
-npx -y @determinationdata/risk-desk@0.5.1
+npx -y @determinationdata/risk-desk@0.6.2
 ```
 
 ## Use as an MCP server
@@ -166,6 +166,29 @@ CITATION.cff                   citation manifest
 openapi/                       OpenAPI 3.0.3 specification
 server.json                    MCP Registry manifest
 ```
+
+## Ecosystem entry points (0.6.2)
+
+| Surface | Where |
+| --- | --- |
+| PyPI package | https://pypi.org/project/determinationdata-risk-desk/ (`determinationdata-risk-desk==0.6.2`) |
+| npm package | https://www.npmjs.com/package/@determinationdata/risk-desk (`@determinationdata/risk-desk@0.6.2`) |
+| GitHub Release | https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/releases/tag/v0.6.2 |
+| Remote MCP (primary) | https://determinationdata.com/api/mcp |
+| Remote MCP (standby) | https://desk.determinationdata.com/api/mcp |
+| Machine surfaces | https://determinationdata.com/openapi.json · https://determinationdata.com/.well-known/mcp.json · https://determinationdata.com/llms.txt |
+| Live counters | https://determinationdata.com/api/v1/public-stats |
+| Developer landing | https://determinationdata.com/developers/oem-api-mcp.html |
+| Statutory data desk | https://determinationdata.com/statutory-data-desk.html |
+| Vintage audit (dilisights carrier traffic) | https://determinationdata.com/vintage-audit.html |
+| Distress index (state × segment slices) | https://determinationdata.com/issuer-distress-index.html |
+| Self-serve trial (reference-tagged) | https://determinationdata.com/oem.html?ref=github_readme#trial |
+| Registry listings | Glama · MCP registry · Smithery (see the Registry section below) |
+| Hugging Face datasets | https://huggingface.co/shjkv |
+| Zenodo DOI | 10.5281/zenodo.25285373 · 10.5281/zenodo.25310704 |
+
+Install pins in this README refer to the current release, 0.6.2. The 0.5.1 notes below are kept as
+historical context for the dual-live Remote MCP failover behaviour.
 
 ## Licence
 
@@ -318,8 +341,8 @@ Machine-readable pricing: https://determinationdata.com/statutory-desk/ps-pricin
 
 | Channel | Install / link |
 |---|---|
-| PyPI 0.5.1 | `pip install determinationdata-risk-desk==0.5.1` — https://pypi.org/project/determinationdata-risk-desk/0.5.1/ |
-| npm 0.5.1 | `npx -y @determinationdata/risk-desk@0.5.1` — https://www.npmjs.com/package/@determinationdata/risk-desk |
+| PyPI 0.5.1 | `pip install determinationdata-risk-desk==0.6.2` — https://pypi.org/project/determinationdata-risk-desk/0.5.1/ |
+| npm 0.5.1 | `npx -y @determinationdata/risk-desk@0.6.2` — https://www.npmjs.com/package/@determinationdata/risk-desk |
 | Remote MCP (primary) | `https://determinationdata.com/api/mcp` |
 | Remote MCP (hot standby) | `https://desk.determinationdata.com/api/mcp` |
 | Zenodo DOI (reference spec) | [10.5281/zenodo.25285373](https://doi.org/10.5281/zenodo.25285373) |
