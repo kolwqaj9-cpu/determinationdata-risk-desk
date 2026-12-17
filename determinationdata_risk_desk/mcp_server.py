@@ -1,8 +1,9 @@
 """Minimal MCP stdio server for the Determination Data public extract.
 
 Transport: newline-delimited JSON-RPC 2.0 on stdin/stdout. Zero dependencies,
-zero credentials for the read-only public tools; the two Strata Apex tools call the
-hosted tollbooth over HTTPS (blind_probe needs no key, unlock needs an st_live_ token).
+zero credentials for the read-only public tools; the Strata Apex tools call the hosted
+tollbooth over HTTPS (blind_probe needs no key, unlock needs an st_live_ token, corporate trial
+needs only a work e-mail, and pit_panel_sample returns the remote DuckDB PIT Parquet recipe).
 """
 
 from __future__ import annotations
@@ -108,6 +109,34 @@ TOOLS: list[dict[str, Any]] = [
             "required": ["token", "tokens"],
         },
     },
+    {
+        "name": "apply_corporate_trial",
+        "description": (
+            "Apply for the self-serve corporate trial: 3 unlock units (st_live_ token, 14 days) plus a signed "
+            "proforma invoice, for corporate / fund / law-firm work e-mail domains only (one trial per "
+            "registrable domain per 30 days; public mailboxes receive a consultation receipt). Fully "
+            "asynchronous; no call is scheduled. Idempotent for the same email + company + tier."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "email": {"type": "string", "description": "Work e-mail address (corporate domain)."},
+                "company": {"type": "string", "description": "Organisation name (optional)."},
+                "tier": {"type": "string", "description": "Tier of interest: API_PACK (default), QUANT_TICKER_FEED, OEM_ANNUAL, CAPEX_INTENT_FEED."},
+                "ref": {"type": "string", "description": "Optional attribution ref code, e.g. sdk_python."},
+            },
+            "required": ["email"],
+        },
+    },
+    {
+        "name": "pit_panel_sample",
+        "description": (
+            "Describe the public 5-year point-in-time (PIT) panel Parquet sample: HTTPS URL, 13 columns, "
+            "2,697 rows (40 top parents x 60 months + latest month for all 237 listed parents), and the "
+            "ready-to-run remote DuckDB query example."
+        ),
+        "inputSchema": {"type": "object", "properties": {}},
+    },
 ]
 
 COMPLIANCE_NOTE = (
@@ -162,6 +191,14 @@ def call_tool(name: str, args: dict[str, Any]) -> dict[str, Any]:
             )
         return _text(res)
 
+    if name == "apply_corporate_trial":
+        res = client.apply_corporate_trial(str(args.get("email") or ""), str(args.get("company") or ""),
+                                           str(args.get("tier") or "API_PACK"), str(args.get("ref") or "sdk_mcp"))
+        return _text(res)
+
+    if name == "pit_panel_sample":
+        return _text(client.pit_panel_info())
+
     raise ValueError(f"Unknown tool: {name}")
 
 
@@ -174,7 +211,8 @@ def _apex_post(path: str, payload: dict[str, Any], headers: dict[str, str] | Non
     unlock after a lost response is idempotent and never double-charges.
     """
     body = json.dumps(payload).encode("utf-8")
-    h = {"Content-Type": "application/json", "User-Agent": "determinationdata-risk-desk/" + client.__version__}
+    h = {"Content-Type": "application/json", "User-Agent": "determinationdata-risk-desk/" + client.__version__,
+         "X-Strata-Ref": "sdk_mcp"}
     if headers:
         h.update(headers)
     last: Any = {"ok": False, "error": "request_not_sent"}
@@ -237,6 +275,7 @@ def _send(msg: dict[str, Any]) -> None:
 _CLI_ENTRY = (
     "--export-cfo-link", "--fy26-1099-close", "--ein", "--in", "--in-column",
     "--ein-column", "--out-dir", "--post", "--json", "--version", "-h", "--help",
+    "--trial-apply", "--email", "--company", "--tier", "--ref", "--pit-sample", "--mcp-ping",
 )
 
 

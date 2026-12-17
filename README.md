@@ -233,6 +233,40 @@ Business-to-business only; no natural-person PII; Asynchronous Written Desk Only
 
 ---
 
+## V2.0 surfaces — SDK 0.6.2
+
+The tollbooth publishes machine-readable V2.0 contracts; SDK 0.6.2 aligns both the Python and the
+npm packages with them.
+
+| Surface | URL |
+|---|---|
+| OpenAPI 3.1.0 (14 paths) | https://determinationdata.com/openapi.json |
+| MCP manifest (streamable-http) | https://determinationdata.com/.well-known/mcp.json |
+| Public stats | https://determinationdata.com/api/v1/public-stats |
+| 5-year PIT panel Parquet (sample) | https://determinationdata.com/samples/strata_pit_panel_sample.parquet |
+| Corporate trial (3 free unlock units) | https://determinationdata.com/oem.html#trial |
+
+```python
+from determinationdata_risk_desk import apply_corporate_trial, unlock_evidence, pit_panel_query
+
+# 1) Corporate 3-unit trial (work e-mail domains; one per domain / 30 days; async, no call)
+trial = apply_corporate_trial("analyst@yourfirm.com", company="Your Firm", tier="API_PACK")
+tok = trial["trial_token"]                 # st_live_... (quota 3, valid 14 days)
+
+# 2) Idempotent unlock — retries never double-charge
+res = unlock_evidence(tok, ["<64-hex blind uid sha256>"])
+tok = res.get("token_refresh") or tok     # quota_remaining is authoritative
+
+# 3) Remote DuckDB query straight over HTTPS (pip install duckdb)
+rows = pit_panel_query(limit=10)           # 5-year PIT panel: 237 parents x 60 months
+```
+
+V2.0 evidence carried by the public stats endpoint: PIT panel 14,220 parent-months (INV_5 violations 0),
+OpenFIGI composite FIGI 236/237 and LEI 140/237 listed parents, 233 negative 8-K events (lead-time
+median 162 days, hazard ratio 0.909), CapEx expansion 4,030 clean companies / 7,332 signals, and the
+INV_1..INV_5 proof certificate (sha256 `478828dd…`). Prebuilt wheel: GitHub Release `v0.6.2`;
+npm: `@determinationdata/risk-desk@0.6.2`.
+
 ## Remote MCP — dual-live endpoints with failover (0.5.1)
 
 | Endpoint | Role | Probe |
@@ -244,7 +278,7 @@ Business-to-business only; no natural-person PII; Asynchronous Written Desk Only
 standby on any HTTP / parse failure, returning `{"ok", "endpoint", "server", "version", "tried"}`.
 Free sandbox limits apply per IP per UTC day.
 
-## Strata Apex tollbooth tools (0.6.1)
+## Strata Apex tollbooth tools (0.6.2)
 
 The bundled MCP server exposes two hosted tools against `https://determinationdata.com` (stdlib only):
 

@@ -8,12 +8,19 @@
  * Data: https://determinationdata.com/sample/  -  Method: https://determinationdata.com/briefs/
  */
 
-const VERSION = '0.5.1';
+const VERSION = '0.6.2';
 
 const BASE_URL = 'https://determinationdata.com';
 const SAMPLE_URL = `${BASE_URL}/sample/determinationdata_sample_1000.csv`;
 const METHOD_URL = `${BASE_URL}/briefs/`;
 const DISPUTE_URL = `${BASE_URL}/dispute.html`;
+const OPENAPI_URL = `${BASE_URL}/openapi.json`;
+const MCP_CONFIG_URL = `${BASE_URL}/.well-known/mcp.json`;
+const PIT_SAMPLE_URL = `${BASE_URL}/samples/strata_pit_panel_sample.parquet`;
+const BLIND_PROBE_URL = `${BASE_URL}/api/v1/blind-probe`;
+const UNLOCK_URL = `${BASE_URL}/api/v1/unlock`;
+const SELF_SERVE_URL = `${BASE_URL}/api/v1/self-serve-order`;
+const OEM_TRIAL_URL = `${BASE_URL}/oem.html#trial`;
 
 const COLUMNS = [
   'norm_name',
@@ -166,16 +173,115 @@ async function sampleInfo() {
   };
 }
 
+
+// ---- V2.0 surfaces (SDK 0.6.2) ----
+
+async function httpJson(url, payload, headers = {}, retries = 2, backoffMs = 600) {
+  const body = payload === undefined || payload === null ? undefined : JSON.stringify(payload);
+  const h = { Accept: 'application/json', 'User-Agent': `determinationdata-risk-desk/${VERSION}`, ...headers };
+  if (body !== undefined) h['Content-Type'] = 'application/json';
+  let last = { ok: false, error: 'request_not_sent' };
+  for (let attempt = 0; attempt <= retries; attempt += 1) {
+    let retryable = false;
+    try {
+      const res = await fetch(url, { method: body === undefined ? 'GET' : 'POST', headers: h, body });
+      const text = await res.text();
+      let j = null;
+      try { j = JSON.parse(text); } catch (e) { j = { ok: false, error: `HTTP ${res.status}` }; }
+      if (res.ok) return j;
+      last = j || { ok: false, error: `HTTP ${res.status}` };
+      retryable = res.status >= 500 || res.status === 429;
+    } catch (err) {
+      last = { ok: false, error: String(err && err.message ? err.message : err).slice(0, 160) };
+      retryable = true;
+    }
+    if (!retryable || attempt >= retries) break;
+    await new Promise((r) => setTimeout(r, backoffMs * (attempt + 1)));
+  }
+  return last;
+}
+
+const getOpenapi = () => httpJson(OPENAPI_URL, null, {}, 1);
+const getMcpConfig = () => httpJson(MCP_CONFIG_URL, null, {}, 1);
+const blindProbe = (tokens, ref = 'sdk_npm') =>
+  httpJson(BLIND_PROBE_URL, { tokens: Array.from(tokens || []) }, { 'X-Strata-Ref': ref }, 2);
+const unlockEvidence = async (token, tokens, ref = 'sdk_npm') => {
+  const res = await httpJson(
+    UNLOCK_URL,
+    { tokens: Array.from(tokens || []) },
+    { Authorization: `Bearer ${String(token || '').trim()}`, 'X-Strata-Ref': ref },
+    3,
+  );
+  if (res && res.ok === true && !res.sdk_note) {
+    res.sdk_note =
+      'Idempotent billing: re-sending the same token + tokens returns quota_charged=0 and ' +
+      'idempotent_replays>=1 without charging again; quota_remaining is authoritative.';
+  }
+  return res;
+};
+const applyCorporateTrial = (email, company = '', tier = 'API_PACK', ref = 'sdk_npm') =>
+  httpJson(
+    SELF_SERVE_URL,
+    { email: String(email || '').trim(), company: String(company || ''), tier: String(tier || 'API_PACK'), ref },
+    { 'X-Strata-Ref': ref },
+    2,
+  );
+
+const PIT_EXAMPLE_SQL =
+  "SELECT parent_ticker, parent_name, as_of_date, units_active_18m, acute_90d_events, " +
+  "active_18m_events, TRY_CAST(exp_active_18m_usd AS DOUBLE) AS exp_active_18m_usd, " +
+  "max_record_public_date FROM read_parquet('{parquet}') " +
+  "WHERE panel_scope = 'LATEST_MONTH_ALL_PARENTS' " +
+  "ORDER BY TRY_CAST(exp_active_18m_usd AS DOUBLE) DESC LIMIT {limit}";
+
+function pitPanelInfo() {
+  return {
+    parquet_url: PIT_SAMPLE_URL,
+    rows: 2697,
+    parents: 237,
+    months: 60,
+    panel_scope_values: [
+      'TOP40_PARENTS_BY_LATEST_ACTIVE_EXPOSURE',
+      'LATEST_MONTH_ALL_PARENTS',
+      'ALL_LISTED_PARENTS_AGGREGATE',
+    ],
+    columns: [
+      'as_of_date', 'month', 'parent_cik', 'parent_ticker', 'parent_name', 'n_entities',
+      'units_active_18m', 'new_events_month', 'acute_90d_events', 'active_18m_events',
+      'exp_active_18m_usd', 'max_record_public_date', 'panel_scope',
+    ],
+    example_sql: PIT_EXAMPLE_SQL,
+    duckdb_snippet: `INSTALL httpfs; LOAD httpfs;\nSELECT * FROM read_parquet('${PIT_SAMPLE_URL}') LIMIT 20;`,
+    note:
+      'Strict point-in-time panel (INV_5: 14,220 parent-month rows checked, 0 look-ahead violations). ' +
+      'Sample exposes 40 top parents x 60 months + latest month for all 237 parents.',
+  };
+}
+
 module.exports = {
   VERSION,
   BASE_URL,
   SAMPLE_URL,
   METHOD_URL,
   DISPUTE_URL,
+  OPENAPI_URL,
+  MCP_CONFIG_URL,
+  PIT_SAMPLE_URL,
+  BLIND_PROBE_URL,
+  UNLOCK_URL,
+  SELF_SERVE_URL,
+  OEM_TRIAL_URL,
+  PIT_EXAMPLE_SQL,
   COLUMNS,
   parseCsv,
   loadSample,
   lookupEntity,
   entitiesByState,
   sampleInfo,
+  getOpenapi,
+  getMcpConfig,
+  blindProbe,
+  unlockEvidence,
+  applyCorporateTrial,
+  pitPanelInfo,
 };

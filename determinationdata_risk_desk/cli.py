@@ -26,13 +26,13 @@ from pathlib import Path
 from typing import Any
 
 BASE = "https://determinationdata.com"
-__version__ = "0.5.1"
+__version__ = "0.6.2"
 SHARD = BASE + "/blind-index/verify-index/{}.json"
 DISBURSE = BASE + "/v1/disburse/forward"
 SALT = "DDR-PD-2026"
 FLASH_SKU = "FLASH_79"
 DISBURSE_SKU = "DISBURSE_445"
-UA = "determinationdata-risk-desk-cli/0.5.1"
+UA = "determinationdata-risk-desk-cli/0.6.2"
 
 TIER_LABEL = {
     3: "2023 final return on file",
@@ -211,6 +211,12 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--post", action="store_true", help="have the disbursement desk mint the payable short link")
     ap.add_argument("--json", action="store_true", help="machine-readable output")
     ap.add_argument("--mcp-ping", action="store_true", help="probe remote MCP endpoints (primary + desk standby) with failover")
+    ap.add_argument("--trial-apply", action="store_true", help="apply for the corporate 3-unit trial (work e-mail required)")
+    ap.add_argument("--email", default=None, help="work e-mail for --trial-apply")
+    ap.add_argument("--company", default="", help="organisation name for --trial-apply")
+    ap.add_argument("--tier", default="API_PACK", help="tier of interest for --trial-apply")
+    ap.add_argument("--ref", default="sdk_cli", help="attribution ref code for --trial-apply")
+    ap.add_argument("--pit-sample", action="store_true", help="print the remote PIT Parquet sample recipe (DuckDB)")
     ap.add_argument("--version", action="store_true", help="print the client version and exit")
     args = ap.parse_args(argv)
 
@@ -222,6 +228,17 @@ def main(argv: list[str] | None = None) -> int:
         res = remote_mcp_ping()
         print(json.dumps(res, ensure_ascii=False, indent=None if args.json else 1))
         return 0 if res.get("ok") else 2
+    if args.trial_apply:
+        if not args.email:
+            ap.error("--trial-apply needs --email <work e-mail>")
+        from .client import apply_corporate_trial
+        res = apply_corporate_trial(args.email, args.company, args.tier, args.ref)
+        print(json.dumps(res, ensure_ascii=False, indent=None if args.json else 1))
+        return 0 if res.get("ok") else 2
+    if args.pit_sample:
+        from .client import pit_panel_info
+        print(json.dumps(pit_panel_info(), ensure_ascii=False, indent=None if args.json else 1))
+        return 0
     if args.export_cfo_link:
         if not args.ein:
             ap.error("--export-cfo-link needs --ein")

@@ -3,7 +3,8 @@
  * Minimal MCP stdio server for the Determination Data public extract.
  *
  * Transport: newline-delimited JSON-RPC 2.0 on stdin/stdout. Zero dependencies,
- * zero credentials, three read-only tools.
+ * zero credentials: read-only sample tools plus the V2.0 tollbooth tools (blind_probe,
+ * unlock_statutory_evidence, apply_corporate_trial, pit_panel_sample).
  */
 
 const client = require('./client');
@@ -60,6 +61,30 @@ const TOOLS = [
       'public extract.',
     inputSchema: { type: 'object', properties: {} },
   },
+  {
+    name: 'apply_corporate_trial',
+    description:
+      'Apply for the self-serve corporate trial: 3 unlock units (st_live_ token, 14 days) plus a signed ' +
+      'proforma invoice, for corporate / fund / law-firm work e-mail domains only (one per registrable ' +
+      'domain per 30 days). Fully asynchronous; no call is scheduled.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        email: { type: 'string', description: 'Work e-mail address (corporate domain).' },
+        company: { type: 'string', description: 'Organisation name (optional).' },
+        tier: { type: 'string', description: 'Tier of interest (default API_PACK).' },
+        ref: { type: 'string', description: 'Optional attribution ref code, e.g. sdk_npm.' },
+      },
+      required: ['email'],
+    },
+  },
+  {
+    name: 'pit_panel_sample',
+    description:
+      'Describe the public 5-year point-in-time (PIT) panel Parquet sample: HTTPS URL, 13 columns, ' +
+      '2,697 rows, and the ready-to-run remote DuckDB query example.',
+    inputSchema: { type: 'object', properties: {} },
+  },
 ];
 
 const COMPLIANCE_NOTE =
@@ -92,6 +117,12 @@ async function callTool(name, args) {
   }
   if (name === 'sample_info') {
     return asText(await client.sampleInfo());
+  }
+  if (name === 'apply_corporate_trial') {
+    return asText(await client.applyCorporateTrial(a.email || '', a.company || '', a.tier || 'API_PACK', a.ref || 'sdk_mcp'));
+  }
+  if (name === 'pit_panel_sample') {
+    return asText(client.pitPanelInfo());
   }
   throw new Error(`Unknown tool: ${name}`);
 }

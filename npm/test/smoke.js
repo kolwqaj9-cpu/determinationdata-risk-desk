@@ -14,6 +14,11 @@ assert.strictEqual(rows.length, 2, 'two data rows');
 assert.strictEqual(rows[0].norm_name, 'LEVAIN BAKERY');
 assert.strictEqual(rows[0].state, 'NEW YORK', 'quoted field parsed');
 assert.strictEqual(rows[1].late_amt_usd, '0');
+assert.strictEqual(typeof client.applyCorporateTrial, 'function', 'trial helper exported');
+assert.strictEqual(typeof client.unlockEvidence, 'function', 'idempotent unlock helper exported');
+assert.ok(client.PIT_SAMPLE_URL.endsWith('/samples/strata_pit_panel_sample.parquet'));
+const pit = client.pitPanelInfo();
+assert.strictEqual(pit.parents, 237, 'PIT panel info');
 
 (async () => {
   const info = await client.sampleInfo();

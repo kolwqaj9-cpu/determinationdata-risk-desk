@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "determinationdata-risk-desk"
-version = "0.6.1"
+version = "0.6.2"
 description = "Zero-key client, MCP server and CFO-link CLI for the Determination Data U.S. federal filing late-remittance register and blind-match lattice."
 readme = "README.md"
 requires-python = ">=3.9"
@@ -42,6 +42,9 @@ Repository = "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk"
 [project.scripts]
 determinationdata-risk-desk = "determinationdata_risk_desk.mcp_server:main"
 risk-desk = "determinationdata_risk_desk.mcp_server:main"
+
+[project.optional-dependencies]
+pit = ["duckdb>=1.0"]
 
 [tool.setuptools]
 packages = ["determinationdata_risk_desk"]

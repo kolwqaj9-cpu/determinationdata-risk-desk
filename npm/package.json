@@ -1,7 +1,7 @@
 {
   "name": "@determinationdata/risk-desk",
-  "version": "0.5.1",
-  "description": "Zero-key CLI and MCP server for the Determination Data U.S. statutory public-record register, six-seat Statutory Data Desk workpapers (PS-00..PS-03) and offline SHA-256 blind match.",
+  "version": "0.6.2",
+  "description": "Zero-key CLI and MCP server for the Determination Data U.S. statutory public-record register, V2.0 hosted surfaces (OpenAPI 3.1, .well-known MCP manifest, idempotent unlock, corporate 3-unit trial, remote DuckDB PIT Parquet) and offline SHA-256 blind match.",
   "keywords": [
     "mcp",
     "model-context-protocol",

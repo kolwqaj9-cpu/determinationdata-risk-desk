@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software, the Strata Apex vintage book or the six-seat radar datasets, please cite them as below."
 type: software
 title: "Determination Data Risk Desk — zero-key US statutory public-record MCP server, CLI, SDK and radar datasets"
-abstract: "Zero-key MCP server, CLI, Python SDK and public-reference datasets over US statutory public records (corporate registry, UCC liens, tax liens, OSHA/EPA enforcement, healthcare compliance, cross-border LEI, SEC EDGAR Exhibit 21 subsidiary registers, GLEIF LEI chains, USAspending/SAM recipient-parent links). Ships remote MCP endpoints, a blind-match SHA-256 lattice, an idempotent Cloudflare D1 unlock ledger (SDK 0.6.1: st_live_ tokens, quota rotation, retry-safe unlock) and six vertical radar seats. Software is MIT-licensed; derived public tables are CC BY 4.0; no natural-person consumer data."
-version: "0.6.1"
+abstract: "Zero-key MCP server, CLI, Python SDK and public-reference datasets over US statutory public records (corporate registry, UCC liens, tax liens, OSHA/EPA enforcement, healthcare compliance, cross-border LEI, SEC EDGAR Exhibit 21 subsidiary registers, GLEIF LEI chains, USAspending/SAM recipient-parent links). Ships remote MCP endpoints, a blind-match SHA-256 lattice, an idempotent Cloudflare D1 unlock ledger (SDK 0.6.2: st_live_ tokens, quota rotation, retry-safe idempotent unlock, V2.0 OpenAPI 3.1 / .well-known MCP manifest, corporate 3-unit trial helper, remote DuckDB 5-year PIT panel Parquet) and six vertical radar seats. Software is MIT-licensed; derived public tables are CC BY 4.0; no natural-person consumer data."
+version: "0.6.2"
 date-released: "2026-12-17"
 license: MIT
 repository-code: "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk"

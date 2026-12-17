@@ -9,6 +9,7 @@ One HTTPS GET, no dependencies, no credentials, no API key. Entity-level records
 - Data: <https://determinationdata.com/sample/>
 - Method: <https://determinationdata.com/briefs/>
 - Python twin: `pip install determinationdata-risk-desk`
+- V2.0 surfaces: <https://determinationdata.com/openapi.json> · <https://determinationdata.com/.well-known/mcp.json> · corporate trial <https://determinationdata.com/oem.html#trial>
 
 ## Install
 

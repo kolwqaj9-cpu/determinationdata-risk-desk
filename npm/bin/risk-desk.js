@@ -6,6 +6,8 @@
  *   risk-desk lookup "levain" [--state NY] [--limit 10]
  *   risk-desk state TX [--limit 25]
  *   risk-desk info
+ *   risk-desk trial --email you@firm.com [--company Firm] [--tier API_PACK]
+ *   risk-desk pit-sample
  *   risk-desk --export-cfo-link --ein 12-3456789 [--post]
  *   risk-desk --fy26-1099-close --in vendors.csv [--out-dir ddr_cfo]
  *   risk-desk mcp          # MCP stdio server
@@ -23,6 +25,8 @@ function usage() {
       '  risk-desk lookup "<name>" [--state ST] [--limit N]',
       '  risk-desk state <ST> [--limit N]',
       '  risk-desk info',
+      '  risk-desk trial --email you@firm.com [--company Firm] [--tier API_PACK]',
+      '  risk-desk pit-sample',
       '  risk-desk --export-cfo-link --ein 12-3456789 [--post] [--json]',
       '  risk-desk --fy26-1099-close --in vendors.csv [--ein-column ein] [--out-dir ddr_cfo]',
       '  risk-desk mcp',
@@ -83,6 +87,22 @@ async function main() {
   if (cmd === 'info') {
     const info = await client.sampleInfo();
     process.stdout.write(`${JSON.stringify(info, null, 2)}\n`);
+    return;
+  }
+
+  if (cmd === 'trial') {
+    const email = flag(argv, 'email', null);
+    if (!email) {
+      usage();
+      process.exit(1);
+    }
+    const res = await client.applyCorporateTrial(email, flag(argv, 'company', ''), flag(argv, 'tier', 'API_PACK'), flag(argv, 'ref', 'sdk_cli'));
+    process.stdout.write(`${JSON.stringify(res, null, 2)}\n`);
+    return;
+  }
+
+  if (cmd === 'pit-sample') {
+    process.stdout.write(`${JSON.stringify(client.pitPanelInfo(), null, 2)}\n`);
     return;
   }
 

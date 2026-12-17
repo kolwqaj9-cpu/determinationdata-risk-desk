@@ -3,13 +3,13 @@
   "@type": "SoftwareSourceCode",
   "identifier": "https://doi.org/10.5281/zenodo.25310704",
   "name": "Determination Data Risk Desk",
-  "description": "Zero-key MCP server, CLI and public-reference datasets over US statutory public records: corporate registry, UCC liens, tax liens, OSHA/EPA enforcement, healthcare compliance and cross-border LEI. Remote MCP at https://determinationdata.com/api/mcp, blind-match SHA-256 lattice, six vertical radar seats, no natural-person consumer data.",
-  "version": "0.5.1",
+  "description": "Zero-key MCP server, CLI and public-reference datasets over US statutory public records: corporate registry, UCC liens, tax liens, OSHA/EPA enforcement, healthcare compliance and cross-border LEI. Remote MCP at https://determinationdata.com/api/mcp (manifest /.well-known/mcp.json), OpenAPI 3.1 at /openapi.json, idempotent D1 unlock ledger, self-serve corporate 3-unit trial, 5-year point-in-time panel Parquet sample, six vertical radar seats, no natural-person consumer data.",
+  "version": "0.6.2",
   "datePublished": "2026-12-17",
   "license": "https://spdx.org/licenses/MIT.html",
   "codeRepository": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk",
   "url": "https://determinationdata.com/",
-  "downloadUrl": "https://pypi.org/project/determinationdata-risk-desk/0.5.1/",
+  "downloadUrl": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/releases/download/v0.6.2/determinationdata_risk_desk-0.6.2-py3-none-any.whl",
   "issueTracker": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/issues",
   "programmingLanguage": [
     "Python",
@@ -46,9 +46,11 @@
     }
   ],
   "relatedLink": [
-    "https://pypi.org/project/determinationdata-risk-desk/0.5.1/",
+    "https://pypi.org/project/determinationdata-risk-desk/0.6.2/",
     "https://www.npmjs.com/package/@determinationdata/risk-desk",
     "https://huggingface.co/datasets/shjkv/statutory-desk-public-reference",
-    "https://determinationdata.com/data/croissant.json"
+    "https://determinationdata.com/data/croissant.json",
+    "https://determinationdata.com/openapi.json",
+    "https://determinationdata.com/.well-known/mcp.json"
   ]
 }
