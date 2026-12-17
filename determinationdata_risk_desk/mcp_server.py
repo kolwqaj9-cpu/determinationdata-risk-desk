@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import sys
+import time
 import urllib.error
 import urllib.request
 from typing import Any
@@ -64,10 +65,10 @@ TOOLS: list[dict[str, Any]] = [
     {
         "name": "blind_probe",
         "description": (
-            "Blind-screen up to 1,000 SHA-256 entity tokens (32-64 hex) against the OpenTimestamps-anchored "
-            "Strata vintage book. Returns matched_total, hit counts by family, empirical and empirical-Bayes "
-            "shrunk lift, the vintage Merkle root and an unlock URL. No API key required; discloses no names, "
-            "case files or identifiers."
+            "Blind-screen up to 1,000 SHA-256 entity tokens (32-64 hex) against the OpenTimestamps "
+            "Bitcoin-attested Strata vintage book. Returns matched_total, hit counts by family, empirical and "
+            "empirical-Bayes shrunk lift, the vintage Merkle root, lock date and an unlock URL. No API key "
+            "required; discloses no names, case files or identifiers."
         ),
         "inputSchema": {
             "type": "object",
@@ -86,9 +87,12 @@ TOOLS: list[dict[str, Any]] = [
     {
         "name": "unlock_statutory_evidence",
         "description": (
-            "Unlock redacted statutory case references, contagion hop, evidence digest and rounded exposure "
-            "band for blind tokens, using a paid st_live_ API token (offline HMAC verification; each call "
-            "decrements the signed quota and returns a refreshed token)."
+            "Unlock redacted statutory case references, contagion hop, evidence digest, rounded measured-exposure "
+            "band and vintage Merkle reference for up to 100 blind tokens, using a paid st_live_ API token. "
+            "Response carries quota_charged, idempotent_replays, billing_fingerprint_sha256_12, ledger mode, "
+            "quota_remaining, token_refresh and per-unit evidence fields. Billing is idempotent per "
+            "(token, blind_uid_sha256): transport/5xx retries are safe and never double-charge. Pass token_refresh "
+            "as the token of the next call."
         ),
         "inputSchema": {
             "type": "object",
@@ -146,28 +150,53 @@ def call_tool(name: str, args: dict[str, Any]) -> dict[str, Any]:
         tok = str(args.get("token") or "").strip()
         if not tok:
             return _text({"ok": False, "error": "an st_live_... API token is required as arguments.token"})
-        return _text(_apex_post("/api/v1/unlock", {"tokens": args.get("tokens") or []},
-                                {"Authorization": "Bearer " + tok}))
+        # Retries reuse the exact same bearer token + tokens list, so the server-side idempotency
+        # fingerprint (token_fp, blind_uid) guarantees a retried request is never charged twice.
+        res = _apex_post("/api/v1/unlock", {"tokens": args.get("tokens") or []},
+                         {"Authorization": "Bearer " + tok}, retries=3)
+        if isinstance(res, dict) and res.get("ok") is True:
+            res["sdk_note"] = (
+                "Idempotent billing: re-sending the same token + tokens returns quota_charged=0 and "
+                "idempotent_replays>=1 without charging again. quota_remaining is authoritative; when "
+                "token_refresh is non-null, use it as the token for the next unlock call."
+            )
+        return _text(res)
 
     raise ValueError(f"Unknown tool: {name}")
 
 
-def _apex_post(path: str, payload: dict[str, Any], headers: dict[str, str] | None = None) -> Any:
-    """POST JSON to the hosted Strata Apex tollbooth (stdlib only)."""
+def _apex_post(path: str, payload: dict[str, Any], headers: dict[str, str] | None = None,
+               retries: int = 2, backoff: float = 0.6) -> Any:
+    """POST JSON to the hosted Strata Apex tollbooth (stdlib only).
+
+    Retries on transport errors and HTTP 5xx (and 429) with linear backoff, re-sending the identical
+    payload and bearer token. The tollbooth bills per (token_fp, blind_uid) pair in D1, so a retried
+    unlock after a lost response is idempotent and never double-charges.
+    """
+    body = json.dumps(payload).encode("utf-8")
     h = {"Content-Type": "application/json", "User-Agent": "determinationdata-risk-desk/" + client.__version__}
     if headers:
         h.update(headers)
-    req = urllib.request.Request(APEX_BASE + path, data=json.dumps(payload).encode("utf-8"), headers=h, method="POST")
-    try:
-        with urllib.request.urlopen(req, timeout=45) as r:
-            return json.loads(r.read().decode("utf-8"))
-    except urllib.error.HTTPError as exc:
+    last: Any = {"ok": False, "error": "request_not_sent"}
+    for attempt in range(retries + 1):
+        req = urllib.request.Request(APEX_BASE + path, data=body, headers=h, method="POST")
+        retryable = False
         try:
-            return json.loads(exc.read().decode("utf-8"))
-        except Exception:  # noqa: BLE001
-            return {"ok": False, "error": f"HTTP {exc.code}"}
-    except Exception as exc:  # noqa: BLE001
-        return {"ok": False, "error": type(exc).__name__ + ": " + str(exc)[:160]}
+            with urllib.request.urlopen(req, timeout=45) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as exc:
+            try:
+                last = json.loads(exc.read().decode("utf-8"))
+            except Exception:  # noqa: BLE001
+                last = {"ok": False, "error": f"HTTP {exc.code}"}
+            retryable = exc.code >= 500 or exc.code == 429
+        except Exception as exc:  # noqa: BLE001
+            last = {"ok": False, "error": type(exc).__name__ + ": " + str(exc)[:160]}
+            retryable = True
+        if not retryable or attempt >= retries:
+            break
+        time.sleep(backoff * (attempt + 1))
+    return last
 
 
 def handle(req: dict[str, Any]) -> dict[str, Any] | None:

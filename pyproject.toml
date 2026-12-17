@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "determinationdata-risk-desk"
-version = "0.6.0"
+version = "0.6.1"
 description = "Zero-key client, MCP server and CFO-link CLI for the Determination Data U.S. federal filing late-remittance register and blind-match lattice."
 readme = "README.md"
 requires-python = ">=3.9"

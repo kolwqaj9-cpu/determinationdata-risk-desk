@@ -14,7 +14,7 @@ import json
 import urllib.request
 from typing import Any, Iterable
 
-__version__ = "0.6.0"
+__version__ = "0.6.1"
 
 BASE_URL = "https://determinationdata.com"
 SAMPLE_URL = f"{BASE_URL}/sample/determinationdata_sample_1000.csv"
@@ -79,7 +79,7 @@ def load_sample(refresh: bool = False) -> list[dict[str, Any]]:
         SAMPLE_URL,
         headers={
             "Accept": "text/csv",
-            "User-Agent": "determinationdata-risk-desk/0.1.1 (+https://determinationdata.com)",
+            "User-Agent": "determinationdata-risk-desk/" + __version__ + " (+https://determinationdata.com)",
         },
     )
     with urllib.request.urlopen(req, timeout=30) as resp:  # noqa: S310 - fixed https URL

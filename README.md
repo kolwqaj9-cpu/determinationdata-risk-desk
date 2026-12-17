@@ -244,6 +244,22 @@ Business-to-business only; no natural-person PII; Asynchronous Written Desk Only
 standby on any HTTP / parse failure, returning `{"ok", "endpoint", "server", "version", "tried"}`.
 Free sandbox limits apply per IP per UTC day.
 
+## Strata Apex tollbooth tools (0.6.1)
+
+The bundled MCP server exposes two hosted tools against `https://determinationdata.com` (stdlib only):
+
+| Tool | Auth | What it returns |
+|---|---|---|
+| `blind_probe` | none | `matched_total`, per-family hit counts, empirical & empirical-Bayes shrunk lift, vintage Merkle root, lock date, unlock URL. Up to 1,000 SHA-256 blind tokens per call. |
+| `unlock_statutory_evidence` | `st_live_...` bearer token | Up to 100 tokens. Per unit: `unit_token_sha256`, `family`, `severity_tier`, `statutory_reference_masked`, `contagion_hop`, `evidence_digest`, `measured_exposure_usd_rounded`, `vintage_merkle_ref`. Envelope: `quota_charged`, `idempotent_replays`, `billing_fingerprint_sha256_12`, `ledger`, `quota_total`, `quota_remaining`, `token_refresh`, `vintage`. |
+
+**Idempotent billing and retry.** Quota is charged once per new `(token_fp, blind_uid_sha256)` pair in the
+Durable Object ledger. Retrying with the identical bearer token and token list after a timeout or HTTP 5xx
+returns `quota_charged: 0` and `idempotent_replays >= 1` — the SDK's `_apex_post` retries up to 3 times on
+transport errors, HTTP 5xx and 429 with linear backoff and never double-charges. Pass `token_refresh` as the
+bearer token of the next call; `quota_remaining` is authoritative. `HTTP 402 QUOTA_EXHAUSTED` means the
+remaining quota is 0 and the request contains blind tokens not yet unlocked under this token.
+
 ## Verified public-record truth (as of 2026-12-17)
 
 - **19,556** de-duplicated canonical legal entities across **37,087** statutory records (multi-track core).
