@@ -1,9 +1,10 @@
 cff-version: 1.2.0
-message: "If you use this software or the six-seat radar datasets, please cite them as below."
+message: "If you use this software, the Strata Apex vintage book or the six-seat radar datasets, please cite them as below."
 type: software
-title: "Determination Data Risk Desk — zero-key US statutory public-record MCP server, CLI and radar datasets"
-abstract: "Zero-key MCP server, CLI and public-reference datasets over US statutory public records (corporate registry, UCC liens, tax liens, OSHA/EPA enforcement, healthcare compliance, cross-border LEI). Ships remote MCP endpoints, a blind-match SHA-256 lattice and six vertical radar seats. Software is MIT-licensed; derived public tables are CC BY 4.0; no natural-person consumer data."
-version: "0.5.1"
+title: "Determination Data Risk Desk — zero-key US statutory public-record MCP server, CLI, SDK and radar datasets"
+abstract: "Zero-key MCP server, CLI, Python SDK and public-reference datasets over US statutory public records (corporate registry, UCC liens, tax liens, OSHA/EPA enforcement, healthcare compliance, cross-border LEI, SEC EDGAR Exhibit 21 subsidiary registers, GLEIF LEI chains, USAspending/SAM recipient-parent links). Ships remote MCP endpoints, a blind-match SHA-256 lattice, an idempotent Cloudflare D1 unlock ledger (SDK 0.6.1: st_live_ tokens, quota rotation, retry-safe unlock) and six vertical radar seats. Software is MIT-licensed; derived public tables are CC BY 4.0; no natural-person consumer data."
+version: "0.6.1"
+date-released: "2026-12-17"
 license: MIT
 repository-code: "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk"
 url: "https://determinationdata.com/"
@@ -16,6 +17,9 @@ keywords:
   - openapi
   - open-data
   - compliance
+  - sec-edgar
+  - exhibit-21
+  - opentimestamps
 authors:
   - name: "Strata Data LLC (dba Determination Data)"
     alias: "kolwqaj9-cpu"
@@ -28,6 +32,9 @@ identifiers:
     description: "Six-seat statutory radar dataset (9 files)"
 references:
   - type: software
+    title: "Determination Data Risk Desk 0.6.1 — GitHub Release (wheel + SHA256SUMS)"
+    url: "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/releases/tag/v0.6.1"
+  - type: software
     title: "Determination Data Risk Desk on PyPI (0.5.1)"
     url: "https://pypi.org/project/determinationdata-risk-desk/0.5.1/"
   - type: software
@@ -36,3 +43,9 @@ references:
   - type: dataset
     title: "Determination Data — public reference dataset v26 (Hugging Face)"
     url: "https://huggingface.co/datasets/shjkv/statutory-desk-public-reference"
+  - type: report
+    title: "Orthogonal Statutory Contagion & Blind-Matched Corporate Distress Signals Across Fragmented Public Registries — Methodology Whitepaper V1.1 (2026-W51)"
+    url: "https://determinationdata.com/whitepaper.pdf"
+  - type: dataset
+    title: "Strata Vintage Notary — out-of-sample OpenTimestamps-anchored Merkle commitments (vintage 2026-W51, Bitcoin block 980,508)"
+    url: "https://github.com/kolwqaj9-cpu/strata-vintage-notary"
