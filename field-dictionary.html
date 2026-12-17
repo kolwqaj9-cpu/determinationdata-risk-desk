@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>18-column field dictionary — Determination Data</title><meta name="description" content="18-column field dictionary: US statutory public-record methodology and field reference (B2B, non-FCRA, zero natural-person PII).">
+<link rel="canonical" href="https://determinationdata.com/data/"><style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:880px;margin:40px auto;padding:0 20px;line-height:1.65;color:#14202b}a{color:#0b63c5}code,pre{background:#f4f6f8;border-radius:6px}pre{padding:12px;overflow:auto}h1{font-size:1.6rem}footer{margin-top:48px;border-top:1px solid #dde3e9;padding-top:16px;font-size:.9rem;color:#556}</style></head><body>
+<p><a href="./index.html">← Determination Data reference mirror</a></p><h1>18-column field dictionary</h1>
+<table border="1" cellpadding="6" cellspacing="0"><tr><th>column</th><th>meaning</th></tr>
+<tr><td>row_type</td><td>core or longtail</td></tr><tr><td>sha256_prefix16</td><td>first 16 hex of the keyed EIN/UEI digest</td></tr>
+<tr><td>track_count</td><td>number of statutory tracks matched</td></tr><tr><td>track_mask</td><td>bit mask of matched tracks</td></tr>
+<tr><td>exposure_band</td><td>quantised exposure band</td></tr><tr><td>seat</td><td>industry seat P1..P6</td></tr>
+<tr><td>state</td><td>two-letter state or jurisdiction code</td></tr><tr><td>sector</td><td>NAICS-style sector label</td></tr>
+<tr><td>source</td><td>statutory source family</td></tr><tr><td>last_violation</td><td>most recent record date</td></tr>
+<tr><td>penalty_usd</td><td>public statutory amount (USD)</td></tr><tr><td>statutory_fact</td><td>one-sentence fact derived from public filings</td></tr>
+<tr><td>entity_slug</td><td>public entity page slug</td></tr><tr><td>unlock_invoice_url</td><td>workpaper purchase entry</td></tr>
+<tr><td>blind_screen_url</td><td>blind-match screening entry</td></tr>
+</table>
+<p>No natural-person identifiers are stored. B2B corporate records only.</p>
+<footer>Determination Data (Strata Data LLC) · mirrors the public methodology at <a href="https://determinationdata.com/">determinationdata.com</a> · B2B statutory records only, no natural-person PII, non-FCRA.</footer></body></html>

@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Offline blind-match auditor — Determination Data</title><meta name="description" content="Offline blind-match auditor: US statutory public-record methodology and field reference (B2B, non-FCRA, zero natural-person PII).">
+<link rel="canonical" href="https://determinationdata.com/blind-index/"><style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:880px;margin:40px auto;padding:0 20px;line-height:1.65;color:#14202b}a{color:#0b63c5}code,pre{background:#f4f6f8;border-radius:6px}pre{padding:12px;overflow:auto}h1{font-size:1.6rem}footer{margin-top:48px;border-top:1px solid #dde3e9;padding-top:16px;font-size:.9rem;color:#556}</style></head><body>
+<p><a href="./index.html">← Determination Data reference mirror</a></p><h1>Offline blind-match auditor</h1>
+<p>The offline auditor hashes identifiers locally (<code>sha256('STRATA_BLIND_V2_PUBLIC|K|'+key)</code>) and matches against the public blind-index lattice. No raw identifier ever leaves the browser.</p>
+<pre>sha256('STRATA_BLIND_V2_PUBLIC|EIN|123456789')  # digest is computed locally</pre>
+<p>Download the auditor and lattice shards at <a href="https://determinationdata.com/blind-index/">determinationdata.com/blind-index/</a>.</p>
+<footer>Determination Data (Strata Data LLC) · mirrors the public methodology at <a href="https://determinationdata.com/">determinationdata.com</a> · B2B statutory records only, no natural-person PII, non-FCRA.</footer></body></html>

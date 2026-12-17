@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DuckDB SQL cheat sheet — Determination Data</title><meta name="description" content="DuckDB SQL cheat sheet: US statutory public-record methodology and field reference (B2B, non-FCRA, zero natural-person PII).">
+<link rel="canonical" href="https://determinationdata.com/developers/duckdb-parquet-lake.html"><style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:880px;margin:40px auto;padding:0 20px;line-height:1.65;color:#14202b}a{color:#0b63c5}code,pre{background:#f4f6f8;border-radius:6px}pre{padding:12px;overflow:auto}h1{font-size:1.6rem}footer{margin-top:48px;border-top:1px solid #dde3e9;padding-top:16px;font-size:.9rem;color:#556}</style></head><body>
+<p><a href="./index.html">← Determination Data reference mirror</a></p><h1>DuckDB SQL cheat sheet</h1>
+<pre>INSTALL httpfs; LOAD httpfs;
+SELECT state, count(*) AS entities, sum(penalty_usd) AS usd
+FROM read_parquet('https://determinationdata.com/lake/strata_statutory_radar_public_v26.parquet')
+WHERE track_count &gt;= 2
+GROUP BY state ORDER BY usd DESC LIMIT 20;</pre>
+<p>Mirrors: Hugging Face <code>shjkv/statutory-desk-public-reference</code>, Cloudflare R2 <code>/data/strata_statutory_radar_public_v26.parquet</code>. Full developer page: <a href="https://determinationdata.com/developers/duckdb-parquet-lake.html">determinationdata.com/developers/duckdb-parquet-lake.html</a>.</p>
+<footer>Determination Data (Strata Data LLC) · mirrors the public methodology at <a href="https://determinationdata.com/">determinationdata.com</a> · B2B statutory records only, no natural-person PII, non-FCRA.</footer></body></html>
