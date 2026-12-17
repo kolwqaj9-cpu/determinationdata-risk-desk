@@ -1,19 +1,23 @@
 """Minimal MCP stdio server for the Determination Data public extract.
 
 Transport: newline-delimited JSON-RPC 2.0 on stdin/stdout. Zero dependencies,
-zero credentials, three read-only tools.
+zero credentials for the read-only public tools; the two Strata Apex tools call the
+hosted tollbooth over HTTPS (blind_probe needs no key, unlock needs an st_live_ token).
 """
 
 from __future__ import annotations
 
 import json
 import sys
+import urllib.error
+import urllib.request
 from typing import Any
 
 from . import client
 
 PROTOCOL_VERSION = "2024-11-05"
 SERVER_INFO = {"name": "determinationdata-risk-desk", "version": client.__version__}
+APEX_BASE = "https://determinationdata.com"
 
 TOOLS: list[dict[str, Any]] = [
     {
@@ -57,6 +61,49 @@ TOOLS: list[dict[str, Any]] = [
         ),
         "inputSchema": {"type": "object", "properties": {}},
     },
+    {
+        "name": "blind_probe",
+        "description": (
+            "Blind-screen up to 1,000 SHA-256 entity tokens (32-64 hex) against the OpenTimestamps-anchored "
+            "Strata vintage book. Returns matched_total, hit counts by family, empirical and empirical-Bayes "
+            "shrunk lift, the vintage Merkle root and an unlock URL. No API key required; discloses no names, "
+            "case files or identifiers."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "tokens": {
+                    "type": "array",
+                    "items": {"type": "string"},
+                    "minItems": 1,
+                    "maxItems": 1000,
+                    "description": "SHA-256 blind entity tokens (hex).",
+                }
+            },
+            "required": ["tokens"],
+        },
+    },
+    {
+        "name": "unlock_statutory_evidence",
+        "description": (
+            "Unlock redacted statutory case references, contagion hop, evidence digest and rounded exposure "
+            "band for blind tokens, using a paid st_live_ API token (offline HMAC verification; each call "
+            "decrements the signed quota and returns a refreshed token)."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "token": {"type": "string", "description": "st_live_... API token."},
+                "tokens": {
+                    "type": "array",
+                    "items": {"type": "string"},
+                    "maxItems": 100,
+                    "description": "SHA-256 blind entity tokens to unlock.",
+                },
+            },
+            "required": ["token", "tokens"],
+        },
+    },
 ]
 
 COMPLIANCE_NOTE = (
@@ -92,7 +139,35 @@ def call_tool(name: str, args: dict[str, Any]) -> dict[str, Any]:
     if name == "sample_info":
         return _text(client.sample_info())
 
+    if name == "blind_probe":
+        return _text(_apex_post("/api/v1/blind-probe", {"tokens": args.get("tokens") or []}))
+
+    if name == "unlock_statutory_evidence":
+        tok = str(args.get("token") or "").strip()
+        if not tok:
+            return _text({"ok": False, "error": "an st_live_... API token is required as arguments.token"})
+        return _text(_apex_post("/api/v1/unlock", {"tokens": args.get("tokens") or []},
+                                {"Authorization": "Bearer " + tok}))
+
     raise ValueError(f"Unknown tool: {name}")
+
+
+def _apex_post(path: str, payload: dict[str, Any], headers: dict[str, str] | None = None) -> Any:
+    """POST JSON to the hosted Strata Apex tollbooth (stdlib only)."""
+    h = {"Content-Type": "application/json", "User-Agent": "determinationdata-risk-desk/" + client.__version__}
+    if headers:
+        h.update(headers)
+    req = urllib.request.Request(APEX_BASE + path, data=json.dumps(payload).encode("utf-8"), headers=h, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=45) as r:
+            return json.loads(r.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        try:
+            return json.loads(exc.read().decode("utf-8"))
+        except Exception:  # noqa: BLE001
+            return {"ok": False, "error": f"HTTP {exc.code}"}
+    except Exception as exc:  # noqa: BLE001
+        return {"ok": False, "error": type(exc).__name__ + ": " + str(exc)[:160]}
 
 
 def handle(req: dict[str, Any]) -> dict[str, Any] | None:

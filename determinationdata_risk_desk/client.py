@@ -14,7 +14,7 @@ import json
 import urllib.request
 from typing import Any, Iterable
 
-__version__ = "0.5.1"
+__version__ = "0.6.0"
 
 BASE_URL = "https://determinationdata.com"
 SAMPLE_URL = f"{BASE_URL}/sample/determinationdata_sample_1000.csv"
