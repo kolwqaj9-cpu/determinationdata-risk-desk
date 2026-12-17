@@ -184,6 +184,7 @@ server.json                    MCP Registry manifest
 | Distress index (state × segment slices) | https://determinationdata.com/issuer-distress-index.html |
 | Self-serve trial (reference-tagged) | https://determinationdata.com/oem.html?ref=github_readme#trial |
 | Registry listings | Glama · MCP registry · Smithery (see the Registry section below) |
+| mcprush directory listings | https://mcprush.com/kolwqaj9-cpu/determination-data-cross-registry-risk-desk-mcp · https://mcprush.com/kolwqaj9-cpu/statutory-desk-mcp |
 | Hugging Face datasets | https://huggingface.co/shjkv |
 | Zenodo DOI | 10.5281/zenodo.25285373 · 10.5281/zenodo.25310704 |
 
