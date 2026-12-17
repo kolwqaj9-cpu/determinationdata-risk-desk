@@ -14,12 +14,19 @@ import json
 import urllib.request
 from typing import Any, Iterable
 
-__version__ = "0.2.2"
+__version__ = "0.5.1"
 
 BASE_URL = "https://determinationdata.com"
 SAMPLE_URL = f"{BASE_URL}/sample/determinationdata_sample_1000.csv"
 METHOD_URL = f"{BASE_URL}/briefs/"
 DISPUTE_URL = f"{BASE_URL}/dispute.html"
+
+# Wave-9: 主站 + desk 双活远程 MCP 端点（按序故障切换）
+MCP_ENDPOINTS = [
+    f"{BASE_URL}/api/mcp",
+    "https://desk.determinationdata.com/api/mcp",
+]
+MCP_STANDBY_NOTE = "Primary determinationdata.com/api/mcp; hot standby desk.determinationdata.com/api/mcp (same server, same tools)."
 
 COLUMNS = [
     "norm_name",
@@ -136,8 +143,42 @@ def sample_info() -> dict[str, Any]:
     }
 
 
+def remote_mcp_ping(timeout: float = 12.0) -> dict[str, Any]:
+    """Failover probe: POST JSON-RPC initialize to each MCP endpoint in order.
+
+    Returns {"ok": bool, "endpoint": str, "server": str, "version": str, "tried": [{"endpoint","status","ok"}]}.
+    Stdlib only; no key required (sandbox limits apply per IP/day).
+    """
+    body = json.dumps({"jsonrpc": "2.0", "id": 1, "method": "initialize",
+                       "params": {"protocolVersion": "2025-03-26", "capabilities": {},
+                                  "clientInfo": {"name": "determinationdata-risk-desk", "version": __version__}}}).encode()
+    tried = []
+    for ep in MCP_ENDPOINTS:
+        try:
+            req = urllib.request.Request(ep, data=body, method="POST",
+                                         headers={"Content-Type": "application/json",
+                                                  "Accept": "application/json, text/event-stream",
+                                                  "User-Agent": "determinationdata-risk-desk/" + __version__})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                raw = r.read().decode("utf-8", "replace")
+                txt = raw
+                for line in raw.splitlines():
+                    if line.startswith("data:"):
+                        txt = line[5:].strip(); break
+                j = json.loads(txt)
+                si = (j.get("result") or {}).get("serverInfo") or {}
+                tried.append({"endpoint": ep, "status": r.status, "ok": bool(si)})
+                if si:
+                    return {"ok": True, "endpoint": ep, "server": si.get("name", ""), "version": si.get("version", ""), "tried": tried}
+        except Exception as e:
+            tried.append({"endpoint": ep, "status": 0, "ok": False, "error": type(e).__name__})
+    return {"ok": False, "endpoint": "", "server": "", "version": "", "tried": tried}
+
+
 __all__: Iterable[str] = [
     "BASE_URL",
+    "MCP_ENDPOINTS",
+    "remote_mcp_ping",
     "METHOD_URL",
     "SAMPLE_URL",
     "COLUMNS",

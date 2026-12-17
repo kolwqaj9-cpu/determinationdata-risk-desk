@@ -26,13 +26,13 @@ from pathlib import Path
 from typing import Any
 
 BASE = "https://determinationdata.com"
-__version__ = "0.2.2"
+__version__ = "0.5.1"
 SHARD = BASE + "/blind-index/verify-index/{}.json"
 DISBURSE = BASE + "/v1/disburse/forward"
 SALT = "DDR-PD-2026"
 FLASH_SKU = "FLASH_79"
 DISBURSE_SKU = "DISBURSE_445"
-UA = "determinationdata-risk-desk-cli/0.2.2"
+UA = "determinationdata-risk-desk-cli/0.5.1"
 
 TIER_LABEL = {
     3: "2023 final return on file",
@@ -210,12 +210,18 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--out-dir", default="ddr_cfo", help="where to write cfo_packet.json / cfo_link.txt")
     ap.add_argument("--post", action="store_true", help="have the disbursement desk mint the payable short link")
     ap.add_argument("--json", action="store_true", help="machine-readable output")
+    ap.add_argument("--mcp-ping", action="store_true", help="probe remote MCP endpoints (primary + desk standby) with failover")
     ap.add_argument("--version", action="store_true", help="print the client version and exit")
     args = ap.parse_args(argv)
 
     if args.version:
         print(__version__)
         return 0
+    if args.mcp_ping:
+        from .client import remote_mcp_ping
+        res = remote_mcp_ping()
+        print(json.dumps(res, ensure_ascii=False, indent=None if args.json else 1))
+        return 0 if res.get("ok") else 2
     if args.export_cfo_link:
         if not args.ein:
             ap.error("--export-cfo-link needs --ein")

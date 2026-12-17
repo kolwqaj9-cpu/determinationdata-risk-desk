@@ -1,6 +1,6 @@
 # determinationdata-risk-desk
 
-**Install (PyPI 0.5.0):** `pip install determinationdata-risk-desk==0.5.0` · [PyPI](https://pypi.org/project/determinationdata-risk-desk/0.5.0/) · MCP endpoint: `https://determinationdata.com/api/mcp`
+**Install (PyPI 0.5.1):** `pip install determinationdata-risk-desk==0.5.1` · [PyPI](https://pypi.org/project/determinationdata-risk-desk/0.5.1/) · MCP endpoint: `https://determinationdata.com/api/mcp` (hot standby: `https://desk.determinationdata.com/api/mcp`)
 
 <a href="https://determinationdata.com/blind-index/"><img src="https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/assets/badge/k3-5500-line4a-vfcp.svg" alt="Verify live statutory record — Form 5500 Schedule H, Line 4a (VFCP)" width="298" height="92"></a>
 
@@ -33,7 +33,7 @@ pip install determinationdata-risk-desk
 Node 18+:
 
 ```bash
-npx @determinationdata/risk-desk
+npx -y @determinationdata/risk-desk@0.5.1
 ```
 
 ## Use as an MCP server
@@ -128,6 +128,7 @@ npx @determinationdata/risk-desk --export-cfo-link --ein 12-3456789
 | Public sample | <https://determinationdata.com/sample/> — 1,000 rows of a 57,013-entity register |
 | Method and codebook | <https://determinationdata.com/briefs/> |
 | Zenodo DOI | [10.5281/zenodo.25023547](https://doi.org/10.5281/zenodo.25023547) |
+| Zenodo DOI (Wave-9 six-seat dataset) | [10.5281/zenodo.25310704](https://doi.org/10.5281/zenodo.25310704) |
 | Kaggle mirror | [us-contractor-federal-filing-risk-register](https://www.kaggle.com/datasets/wqajkol/us-contractor-federal-filing-risk-register) |
 | Citation | [`CITATION.cff`](CITATION.cff) · five-identifier cross-consensus, no isolated-pool hosts |
 | Licence (data) | CC BY 4.0 |
@@ -229,3 +230,61 @@ The repository also anchors the **Statutory Data Desk** published by Strata Data
 - **Internet Archive reference note**: https://archive.org/details/statutory-desk-reference-note-20261216
 
 Business-to-business only; no natural-person PII; Asynchronous Written Desk Only.
+
+---
+
+## Remote MCP — dual-live endpoints with failover (0.5.1)
+
+| Endpoint | Role | Probe |
+|---|---|---|
+| `https://determinationdata.com/api/mcp` | Primary (streamable HTTP, JSON-RPC 2.0) | `risk-desk --mcp-ping` |
+| `https://desk.determinationdata.com/api/mcp` | Hot standby, same server/tools, same account | `risk-desk --mcp-ping` |
+
+`determinationdata_risk_desk.remote_mcp_ping()` sends `initialize` to the primary and falls back to the
+standby on any HTTP / parse failure, returning `{"ok", "endpoint", "server", "version", "tried"}`.
+Free sandbox limits apply per IP per UTC day.
+
+## Verified public-record truth (as of 2026-12-17)
+
+- **19,556** de-duplicated canonical legal entities across **37,087** statutory records (multi-track core).
+- **250,000-row** public Parquet lake (v27) including a 200,000-entity long-tail pool; **18** source families, **18** columns, **6** seats, **59** jurisdiction codes (incl. UK / CA / AU / IE).
+- Pre-revenue, honest coverage: what is published is what has been reconciled from public filings.
+- **Zero natural-person PII. Non-FCRA. B2B corporate statutory records only.**
+
+## Six industry verticals (English search terms)
+
+| Seat | Vertical | Typical English queries |
+|---|---|---|
+| P1 | Restructuring / DIP | `chapter 11 dip lender collateral filing`, `tax warrant tax lien statutory exposure` |
+| P2 | ERISA / CPA single audit | `form 5500 schedule h late remittance`, `erisa delinquent filer list`, `single audit going concern` |
+| P3 | Commercial surety / OSHA MGA | `osha establishment-level enforcement penalty`, `surety bond contractor debarment` |
+| P4 | Healthcare compliance MGA | `healthcare provider compliance enforcement record`, `cms exclusion supplier screening` |
+| P5 | Environmental / ESG MGA | `epa echo enforcement compliance history`, `environmental penalty supplier due diligence` |
+| P6 | Portfolio trustee / cross-border | `cross-border lei parent child reconciliation`, `ucc secured lender financing statement` |
+
+Machine-readable pricing: https://determinationdata.com/statutory-desk/ps-pricing.json · Seats: https://desk.determinationdata.com/seats/
+
+## Distribution matrix (Wave-9/10)
+
+| Channel | Install / link |
+|---|---|
+| PyPI 0.5.1 | `pip install determinationdata-risk-desk==0.5.1` — https://pypi.org/project/determinationdata-risk-desk/0.5.1/ |
+| npm 0.5.1 | `npx -y @determinationdata/risk-desk@0.5.1` — https://www.npmjs.com/package/@determinationdata/risk-desk |
+| Remote MCP (primary) | `https://determinationdata.com/api/mcp` |
+| Remote MCP (hot standby) | `https://desk.determinationdata.com/api/mcp` |
+| Zenodo DOI (reference spec) | [10.5281/zenodo.25285373](https://doi.org/10.5281/zenodo.25285373) |
+| Zenodo DOI (six-seat dataset, 9 files) | [10.5281/zenodo.25310704](https://doi.org/10.5281/zenodo.25310704) |
+| Glama MCP directory | https://glama.ai/mcp/servers — listed via `glama.json` |
+
+### Six industry vertical datasets on Hugging Face
+
+| Seat | Dataset |
+|---|---|
+| P1 DIP / restructuring | https://huggingface.co/datasets/shjkv/us-dip-restructuring-statutory-radar |
+| P2 ERISA / CPA single audit | https://huggingface.co/datasets/shjkv/erisa-form5500-benefit-audit-radar |
+| P3 Surety / OSHA | https://huggingface.co/datasets/shjkv/surety-contractor-debarment-radar |
+| P4 Healthcare compliance | https://huggingface.co/datasets/shjkv/healthcare-provider-compliance-radar |
+| P5 Environmental / ESG | https://huggingface.co/datasets/shjkv/epa-osha-environmental-enforcement-radar |
+| P6 Cross-border / LEI / UCC | https://huggingface.co/datasets/shjkv/crossborder-lei-ucc-lien-radar |
+
+Each dataset ships a dataset card (README), `data/<seat>.parquet`, `sample/sample_50_rows.csv` and `sql/seat_queries.sql`.

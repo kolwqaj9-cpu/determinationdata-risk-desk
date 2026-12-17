@@ -1,0 +1,23 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": [
+    "kolwqaj9-cpu"
+  ],
+  "name": "io.github.kolwqaj9-cpu/risk-desk",
+  "title": "Determination Data Risk Desk",
+  "description": "Zero-key MCP server and CLI for US statutory public-record screening: entity lookup, delta alerts, six-seat Statutory Data Desk workpapers, and an offline SHA-256 blind-match lattice. Remote endpoint: https://determinationdata.com/api/mcp",
+  "homepage": "https://determinationdata.com/",
+  "repository": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk",
+  "license": "MIT",
+  "language": "python",
+  "transport": [
+    "stdio",
+    "streamable-http"
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://determinationdata.com/api/mcp"
+    }
+  ]
+}

@@ -2,9 +2,9 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.kolwqaj9-cpu/risk-desk",
   "title": "Determination Data — Cross-Registry Risk Desk",
-  "description": "Zero-key U.S. statutory public-record lookup and offline SHA-256 blind-match lattice; PS-* workpapers across six industry desks; MCP server and local CLI.",
-  "version": "0.3.0",
-  "websiteUrl": "https://determinationdata.com/statutory-desk/",
+  "description": "Zero-key US statutory public-record lookup and offline SHA-256 blind-match lattice; PS-* workpapers across six industry desks; MCP server (stdio + remote streamable HTTP), published on PyPI and npm.",
+  "version": "0.5.1",
+  "websiteUrl": "https://determinationdata.com/developers/oem-api-mcp.html",
   "repository": {
     "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk",
     "source": "github"
@@ -14,7 +14,7 @@
       "registryType": "pypi",
       "registryBaseUrl": "https://pypi.org",
       "identifier": "determinationdata-risk-desk",
-      "version": "0.3.0",
+      "version": "0.5.1",
       "runtimeHint": "python",
       "transport": {
         "type": "stdio"
@@ -29,6 +29,32 @@
           "value": "determinationdata_risk_desk"
         }
       ]
+    },
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@determinationdata/risk-desk",
+      "version": "0.5.1",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://determinationdata.com/api/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://desk.determinationdata.com/api/mcp"
     }
   ]
 }

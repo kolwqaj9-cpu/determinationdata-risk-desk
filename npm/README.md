@@ -56,3 +56,9 @@ Sample sums are not register totals.
 ## Licence
 
 MIT. See `LICENSE`.
+
+## Remote MCP endpoint
+
+- Primary (Streamable HTTP): `https://determinationdata.com/api/mcp`
+- Hot standby: `https://desk.determinationdata.com/api/mcp`
+- Verified public-record truth (2026-12-17): 19,556 de-duplicated legal entities / 37,087 statutory records / 250,000-row public Parquet lake / 18 source families / 18 columns / 6 seats / 59 jurisdiction codes. Zero natural-person PII; non-FCRA.
