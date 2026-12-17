@@ -1,0 +1,15 @@
+# Smithery configuration for determinationdata-risk-desk (0.6.2)
+name: determinationdata-risk-desk
+description: >-
+  Zero-key MCP server & CLI for US statutory public records: 237 listed US issuers mapped to
+  statutory filing events, 60-period point-in-time panel, blind-probe and unlock API.
+  Remote MCP: https://determinationdata.com/api/mcp (standby: https://desk.determinationdata.com/api/mcp).
+version: 0.6.2
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+    additionalProperties: false
+  commandFunction: |-
+    (config) => ({ command: 'npx', args: ['-y', '@determinationdata/risk-desk@0.6.2', 'mcp'] })
