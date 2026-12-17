@@ -1,77 +1,38 @@
 cff-version: 1.2.0
-message: >-
-  Cite the reference note DOI below for the Statutory Data Desk workpaper method and
-  the register DOI for the underlying U.S. federal filing data. The source repository
-  and mirrors carry the same artefact; whichever your venue indexes is the right one
-  to cite.
-title: >-
-  Determination Data — Statutory Data Desk: six-seat federal public-record reconciliation,
-  blind-match lattice and offline SHA-256 verification
-abstract: >-
-  Strata Data LLC (dba Determination Data) publishes entity-level U.S. statutory public
-  records across six industry desks (P1 Turnaround/DIP, P2 ERISA Form 5500, P3 Surety/OSHA-UCC,
-  P4 Healthcare/Audit, P5 Environmental/ESG, P6 Trustee/Equipment Finance) with five PS price
-  tiers, written invoice settlement and delivery within 14 calendar days. The open-source
-  client, MCP server and offline blind-match tooling let a counterparty match on EIN/UEI
-  without transmitting either identifier. Entity-level public records only; no personal data;
-  business-to-business, not a consumer report.
+message: "If you use this software or the six-seat radar datasets, please cite them as below."
 type: software
+title: "Determination Data Risk Desk — zero-key US statutory public-record MCP server, CLI and radar datasets"
+abstract: "Zero-key MCP server, CLI and public-reference datasets over US statutory public records (corporate registry, UCC liens, tax liens, OSHA/EPA enforcement, healthcare compliance, cross-border LEI). Ships remote MCP endpoints, a blind-match SHA-256 lattice and six vertical radar seats. Software is MIT-licensed; derived public tables are CC BY 4.0; no natural-person consumer data."
+version: "0.5.1"
+license: MIT
+repository-code: "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk"
+url: "https://determinationdata.com/"
+homepage: "https://determinationdata.com/developers/oem-api-mcp.html"
+keywords:
+  - mcp
+  - model-context-protocol
+  - public-records
+  - statutory-records
+  - openapi
+  - open-data
+  - compliance
 authors:
   - name: "Strata Data LLC (dba Determination Data)"
-    website: "https://determinationdata.com"
-    affiliation: "Strata Data LLC"
-contact:
-  - name: "Records Desk"
-    email: "records@determinationdata.com"
-    website: "https://determinationdata.com/dispute.html"
-license: MIT
-license-url: "https://opensource.org/license/mit"
-url: "https://determinationdata.com"
-repository-code: "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk"
-repository-artifact: "https://desk.determinationdata.com/"
-doi: 10.5281/zenodo.25023547
-version: "0.3.0"
-date-released: 2026-12-16
-keywords:
-  - statutory data
-  - public records
-  - Form 5500
-  - ERISA
-  - blind match
-  - privacy-preserving record linkage
-  - MCP
-  - counterparty risk
-  - compliance
+    alias: "kolwqaj9-cpu"
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.25023547
-    description: "Register, codebook and lattice build script (Zenodo archive)."
+    value: "10.5281/zenodo.25285373"
+    description: "Cross-Department Statutory Public-Record Reconciliation and Offline SHA-256 Blind Verification — Reference Specification v1.0"
   - type: doi
-    value: 10.5281/zenodo.25285373
-    description: "Reference note v1.0 — Cross-Department Statutory Public-Record Reconciliation and Offline SHA-256 Blind Verification (2026-12-16)."
-  - type: doi
-    value: 10.5281/zenodo.25285372
-    description: "Concept DOI for the reference note."
-  - type: url
-    value: "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk"
-    description: "Source of the zero-key clients, MCP server and blind-match tooling."
-  - type: url
-    value: "https://huggingface.co/datasets/shjkv/statutory-desk-public-reference"
-    description: "Hugging Face mirror of the reference note."
-  - type: url
-    value: "https://archive.org/details/statutory-desk-reference-note-20261216"
-    description: "Internet Archive mirror of the reference note."
-  - type: url
-    value: "https://www.kaggle.com/datasets/wqajkol/us-contractor-federal-filing-risk-register"
-    description: "Kaggle mirror of the 1,000-row public sample."
-  - type: url
-    value: "https://glama.ai/mcp/servers/kolwqaj9-cpu/determinationdata-risk-desk"
-    description: "MCP server directory listing."
-preferred-citation:
-  type: article
-  title: "Cross-Department Statutory Public-Record Reconciliation and Offline SHA-256 Blind Verification — Reference Specification v1.0"
-  authors:
-    - name: "Strata Data LLC (dba Determination Data)"
-  year: 2026
-  doi: 10.5281/zenodo.25285373
-  url: "https://doi.org/10.5281/zenodo.25285373"
+    value: "10.5281/zenodo.25310704"
+    description: "Six-seat statutory radar dataset (9 files)"
+references:
+  - type: software
+    title: "Determination Data Risk Desk on PyPI (0.5.1)"
+    url: "https://pypi.org/project/determinationdata-risk-desk/0.5.1/"
+  - type: software
+    title: "Determination Data Risk Desk on npm (@determinationdata/risk-desk 0.5.1)"
+    url: "https://www.npmjs.com/package/@determinationdata/risk-desk"
+  - type: dataset
+    title: "Determination Data — public reference dataset v26 (Hugging Face)"
+    url: "https://huggingface.co/datasets/shjkv/statutory-desk-public-reference"
