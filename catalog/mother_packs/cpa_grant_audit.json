@@ -1,6 +1,6 @@
 {
   "mother_pack": "CPA_GRANT_AUDIT",
-  "sku_count": 33,
+  "sku_count": 34,
   "skus": [
     {
       "sku_id": "SKU_A02_R4002_CGA",
@@ -93,8 +93,23 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_d3_s1_paca_cbp_x_5500_cliff__gold"
     },
     {
-      "sku_id": "v_wolf_d6_tx_active_sal_x_5500_cliff__gold",
+      "sku_id": "v_wolf_d5_5500_cliff_x_co_ucc_secure__gold",
       "priority": 39,
+      "vertical": "CPA_GRANT_AUDIT",
+      "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
+      "tier": "GOLD",
+      "card_price_usd": 1980,
+      "wire_price_usd": 24000,
+      "wire_memo": "AWX-ORD-V_WOLF_D5_5500_CLIFF_X_CO_UCC_SECURE__",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_d5_5500_cliff_x_co_ucc_secure__gold/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_d5_5500_cliff_x_co_ucc_secure__gold/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_d5_5500_cliff_x_co_ucc_secure__gold/v_wolf_d5_5500_cliff_x_co_ucc_secure__gold.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_wolf_d5_5500_cliff_x_co_ucc_secure__gold",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_d5_5500_cliff_x_co_ucc_secure__gold"
+    },
+    {
+      "sku_id": "v_wolf_d6_tx_active_sal_x_5500_cliff__gold",
+      "priority": 43,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "GOLD",
@@ -109,7 +124,7 @@
     },
     {
       "sku_id": "SKU_A06_R4007_CGA",
-      "priority": 43,
+      "priority": 47,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "VERTICAL_BOX",
@@ -124,7 +139,7 @@
     },
     {
       "sku_id": "SKU_A07_R4008_CGA",
-      "priority": 47,
+      "priority": 51,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "VERTICAL_BOX",
@@ -139,7 +154,7 @@
     },
     {
       "sku_id": "SKU_A13_R4014_CGA",
-      "priority": 51,
+      "priority": 54,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "VERTICAL_BOX",
@@ -154,7 +169,7 @@
     },
     {
       "sku_id": "SKU_A18_R4019_DCF",
-      "priority": 53,
+      "priority": 56,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "VERTICAL_BOX",
@@ -169,7 +184,7 @@
     },
     {
       "sku_id": "SKU_A20_R4021_CGA",
-      "priority": 55,
+      "priority": 57,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "VERTICAL_BOX",
@@ -184,7 +199,7 @@
     },
     {
       "sku_id": "SKU_A26_R4027_CGA",
-      "priority": 56,
+      "priority": 58,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "VERTICAL_BOX",
@@ -199,7 +214,7 @@
     },
     {
       "sku_id": "SKU_A31_R4032_CGA",
-      "priority": 57,
+      "priority": 59,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "VERTICAL_BOX",
@@ -214,7 +229,7 @@
     },
     {
       "sku_id": "SKU_A33_R4034_CGA",
-      "priority": 58,
+      "priority": 60,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "VERTICAL_BOX",
@@ -229,7 +244,7 @@
     },
     {
       "sku_id": "v_fresh_w5_cpa_fac_questioned_5500_990_02__salvage_sku",
-      "priority": 59,
+      "priority": 61,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "SALVAGE",
@@ -244,7 +259,7 @@
     },
     {
       "sku_id": "v_fresh_w5_cpa_fac_questioned_5500_990_s1__salvage_sku",
-      "priority": 60,
+      "priority": 62,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "SALVAGE",
@@ -259,7 +274,7 @@
     },
     {
       "sku_id": "v_fresh_w5_cpa_fac_questioned_5500_990_03__gold",
-      "priority": 61,
+      "priority": 63,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "GOLD",
@@ -274,7 +289,7 @@
     },
     {
       "sku_id": "v_fresh_w5_cpa_fac_questioned_5500_990_01__gold",
-      "priority": 62,
+      "priority": 64,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "GOLD",
@@ -289,7 +304,7 @@
     },
     {
       "sku_id": "v_fresh_w5_cpa_fac_questioned_5500_990_04__salvage_sku",
-      "priority": 63,
+      "priority": 65,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "SALVAGE",
@@ -304,7 +319,7 @@
     },
     {
       "sku_id": "SKU_A10_R4011_DCF",
-      "priority": 64,
+      "priority": 66,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "VERTICAL_BOX",
@@ -319,7 +334,7 @@
     },
     {
       "sku_id": "SKU_A11_R4012_DCF",
-      "priority": 65,
+      "priority": 67,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "VERTICAL_BOX",
@@ -334,7 +349,7 @@
     },
     {
       "sku_id": "SKU_A12_R4013_CGA",
-      "priority": 66,
+      "priority": 68,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "VERTICAL_BOX",
@@ -349,7 +364,7 @@
     },
     {
       "sku_id": "SKU_A19_R4020_DCF",
-      "priority": 67,
+      "priority": 69,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "VERTICAL_BOX",
@@ -364,7 +379,7 @@
     },
     {
       "sku_id": "SKU_A25_R4026_CGA",
-      "priority": 68,
+      "priority": 70,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "VERTICAL_BOX",
@@ -379,7 +394,7 @@
     },
     {
       "sku_id": "SKU_B_NY_R4020_DCF",
-      "priority": 74,
+      "priority": 76,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "MICRO_BOX",
@@ -394,7 +409,7 @@
     },
     {
       "sku_id": "SKU_B_CA_R4008_CGA",
-      "priority": 75,
+      "priority": 77,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "MICRO_BOX",
@@ -409,7 +424,7 @@
     },
     {
       "sku_id": "SKU_B_CA_R4028_CGA",
-      "priority": 76,
+      "priority": 78,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "MICRO_BOX",
@@ -424,7 +439,7 @@
     },
     {
       "sku_id": "SKU_B_CA_R4034_CGA",
-      "priority": 77,
+      "priority": 79,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "MICRO_BOX",
@@ -439,7 +454,7 @@
     },
     {
       "sku_id": "SKU_B_IL_R4028_CGA",
-      "priority": 78,
+      "priority": 80,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "MICRO_BOX",
@@ -454,7 +469,7 @@
     },
     {
       "sku_id": "SKU_B_NJ_R4008_CGA",
-      "priority": 79,
+      "priority": 81,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "MICRO_BOX",
@@ -469,7 +484,7 @@
     },
     {
       "sku_id": "SKU_B_NY_R4002_CGA",
-      "priority": 80,
+      "priority": 82,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "MICRO_BOX",
@@ -484,7 +499,7 @@
     },
     {
       "sku_id": "SKU_B_WA_R4028_CGA",
-      "priority": 81,
+      "priority": 83,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "MICRO_BOX",
