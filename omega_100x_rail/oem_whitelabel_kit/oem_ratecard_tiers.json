@@ -1,0 +1,31 @@
+{
+  "schema": "OMEGA_100X_OEM_WHITELABEL_RATECARD_V1",
+  "licensor": "Strata Data LLC (records@determinationdata.com)",
+  "negotiation_policy": "100% Standardized Written Self-Serve License | Zero Phone/Video Calls | Automated Root-Cert Issuance on Wire Settlement",
+  "tiers": [
+    {
+      "tier_id": "OEM_VERTICAL_SAAS_60K",
+      "annual_fee_usd": 60000,
+      "target_platforms": "Single-Vertical Fleet Management TMS, Surety Portals, Commercial Factoring SaaS, or Audit Workflow SaaS",
+      "downstream_tenant_cap": 10000,
+      "wire_memo_template": "AWX-OEM-VERT60K-<PARTNER_DOMAIN_SHA8>",
+      "deliverables": "Signed Redistribution Root Certificate + Weekly Cloudflare R2 Vertical Parquet/Bloom Mirror"
+    },
+    {
+      "tier_id": "OEM_MULTIVERTICAL_ERP_135K",
+      "annual_fee_usd": 135000,
+      "target_platforms": "Procurement ERP Suites, Supply-Chain Risk Clouds, Core Banking & Treasury Onboarding Platforms",
+      "downstream_tenant_cap": 50000,
+      "wire_memo_template": "AWX-OEM-ERP135K-<PARTNER_DOMAIN_SHA8>",
+      "deliverables": "Signed Multi-Vertical Root Certificate + Daily R2 Incremental Delta Mirror + Local Sidecar Container Spec"
+    },
+    {
+      "tier_id": "OEM_GLOBAL_UNLIMITED_250K",
+      "annual_fee_usd": 250000,
+      "target_platforms": "Global ERP Vendors, Credit/Risk Bureaus, Cloud Marketplaces & Multi-Bank Clearing Platforms",
+      "downstream_tenant_cap": -1,
+      "wire_memo_template": "AWX-OEM-UNLIM250K-<PARTNER_DOMAIN_SHA8>",
+      "deliverables": "Unlimited Global Redistribution Root Certificate + Full 9-Dimension G7/US R2 Delta Mirror + OSEID Full Crosswalk"
+    }
+  ]
+}

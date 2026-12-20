@@ -1,0 +1,181 @@
+{
+  "strict_dual_agency_10m_whales_count": 54,
+  "strict_dual_agency_10m_pure_statutory_usd": 5087024441.66,
+  "broad_green_x_10m_whales_count": 480,
+  "broad_green_x_10m_pure_statutory_usd": 27279454342.9,
+  "annual_exclusive_track_seat_usd": 96000,
+  "wire_memo": "AWX-LIT-WHALE96K",
+  "jurisdiction_breakdown_strict": {
+    "CT": {
+      "entities": 3,
+      "pure_statutory_usd": 800531610.7,
+      "tracks": [
+        "DOJ_CIVIL_SETTLEMENT",
+        "DOL_ERISA_CONTRIB_ARREARS",
+        "FED_CONTRACT_CLAWBACK"
+      ]
+    },
+    "VA": {
+      "entities": 8,
+      "pure_statutory_usd": 765367882.7,
+      "tracks": [
+        "DOJ_CIVIL_SETTLEMENT",
+        "DOL_ERISA_CONTRIB_ARREARS",
+        "FED_CONTRACT_CLAWBACK"
+      ]
+    },
+    "TX": {
+      "entities": 11,
+      "pure_statutory_usd": 733082159.35,
+      "tracks": [
+        "DOJ_CIVIL_SETTLEMENT",
+        "DOL_ERISA_CONTRIB_ARREARS",
+        "FED_CONTRACT_CLAWBACK"
+      ]
+    },
+    "NJ": {
+      "entities": 2,
+      "pure_statutory_usd": 615001537.28,
+      "tracks": [
+        "DOJ_CIVIL_SETTLEMENT",
+        "FED_CONTRACT_CLAWBACK"
+      ]
+    },
+    "OR": {
+      "entities": 1,
+      "pure_statutory_usd": 500000000.0,
+      "tracks": [
+        "DOJ_CIVIL_SETTLEMENT"
+      ]
+    },
+    "CA": {
+      "entities": 1,
+      "pure_statutory_usd": 378129964.71,
+      "tracks": [
+        "FED_CONTRACT_CLAWBACK"
+      ]
+    },
+    "OH": {
+      "entities": 2,
+      "pure_statutory_usd": 256591191.21,
+      "tracks": [
+        "FED_CONTRACT_CLAWBACK"
+      ]
+    },
+    "MO": {
+      "entities": 2,
+      "pure_statutory_usd": 249222266.06,
+      "tracks": [
+        "FED_CONTRACT_CLAWBACK"
+      ]
+    },
+    "MD": {
+      "entities": 3,
+      "pure_statutory_usd": 157426934.94,
+      "tracks": [
+        "DOL_ERISA_CONTRIB_ARREARS",
+        "FED_CONTRACT_CLAWBACK"
+      ]
+    },
+    "DC": {
+      "entities": 3,
+      "pure_statutory_usd": 123204843.18,
+      "tracks": [
+        "DOL_ERISA_CONTRIB_ARREARS",
+        "FED_CONTRACT_CLAWBACK"
+      ]
+    },
+    "UT": {
+      "entities": 1,
+      "pure_statutory_usd": 106523236.0,
+      "tracks": [
+        "DOJ_CIVIL_SETTLEMENT"
+      ]
+    },
+    "KS": {
+      "entities": 1,
+      "pure_statutory_usd": 65561694.8,
+      "tracks": [
+        "FED_CONTRACT_CLAWBACK"
+      ]
+    },
+    "AL": {
+      "entities": 2,
+      "pure_statutory_usd": 59258555.04,
+      "tracks": [
+        "FED_CONTRACT_CLAWBACK"
+      ]
+    },
+    "NY": {
+      "entities": 2,
+      "pure_statutory_usd": 56441089.13,
+      "tracks": [
+        "DOL_ERISA_CONTRIB_ARREARS",
+        "FED_CONTRACT_CLAWBACK"
+      ]
+    },
+    "IL": {
+      "entities": 2,
+      "pure_statutory_usd": 39247424.4,
+      "tracks": [
+        "DOL_ERISA_CONTRIB_ARREARS"
+      ]
+    },
+    "NM": {
+      "entities": 2,
+      "pure_statutory_usd": 37763116.27,
+      "tracks": [
+        "FED_CONTRACT_CLAWBACK"
+      ]
+    },
+    "CO": {
+      "entities": 1,
+      "pure_statutory_usd": 35419316.96,
+      "tracks": [
+        "FED_CONTRACT_CLAWBACK"
+      ]
+    },
+    "WA": {
+      "entities": 2,
+      "pure_statutory_usd": 32612366.73,
+      "tracks": [
+        "FED_CONTRACT_CLAWBACK"
+      ]
+    },
+    "TN": {
+      "entities": 1,
+      "pure_statutory_usd": 21150189.63,
+      "tracks": [
+        "FED_CONTRACT_CLAWBACK"
+      ]
+    },
+    "NC": {
+      "entities": 1,
+      "pure_statutory_usd": 17796834.47,
+      "tracks": [
+        "FED_CONTRACT_CLAWBACK"
+      ]
+    },
+    "MN": {
+      "entities": 1,
+      "pure_statutory_usd": 14311430.0,
+      "tracks": [
+        "DOL_ERISA_CONTRIB_ARREARS"
+      ]
+    },
+    "PA": {
+      "entities": 1,
+      "pure_statutory_usd": 12078649.1,
+      "tracks": [
+        "DOJ_CIVIL_SETTLEMENT"
+      ]
+    },
+    "US": {
+      "entities": 1,
+      "pure_statutory_usd": 10302149.0,
+      "tracks": [
+        "FED_CONTRACT_CLAWBACK"
+      ]
+    }
+  }
+}
