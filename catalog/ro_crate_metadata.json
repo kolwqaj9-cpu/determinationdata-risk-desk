@@ -92,9 +92,9 @@
       "vertical": "CPA_GRANT_AUDIT"
     },
     {
-      "@id": "SKU_A04_R4005_CCG",
+      "@id": "v_wolf_whale_d1_gleif_osha_x_clawback__gold",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A04_R4005_CCG/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d1_gleif_osha_x_clawback__gold/README.md",
       "vertical": "CROSSBORDER_CORP_GOVERNANCE"
     },
     {
@@ -128,15 +128,15 @@
       "vertical": "CPA_GRANT_AUDIT"
     },
     {
-      "@id": "SKU_A09_R4010_CCG",
+      "@id": "v_wolf_whale_d4_clawback_x_faa_jets__gold",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A09_R4010_CCG/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d4_clawback_x_faa_jets__gold/README.md",
       "vertical": "CROSSBORDER_CORP_GOVERNANCE"
     },
     {
-      "@id": "v_fresh_w6_auto_03_s1__salvage_sku",
+      "@id": "v_wolf_whale_d8_contract_cla_x_distress__gold",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_03_s1__salvage_sku/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d8_contract_cla_x_distress__gold/README.md",
       "vertical": "DISTRESSED_CREDIT_UCC"
     },
     {
@@ -164,15 +164,15 @@
       "vertical": "CPA_GRANT_AUDIT"
     },
     {
-      "@id": "v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale",
+      "@id": "v_wolf_whale_d8_p14_sec_defa_x_contract_cla__gold",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d8_p14_sec_defa_x_contract_cla__gold/README.md",
       "vertical": "CROSSBORDER_CORP_GOVERNANCE"
     },
     {
-      "@id": "v_fresh_w6_auto_02_02__salvage_sku",
+      "@id": "v_fresh_w6_auto_03_s1__salvage_sku",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_02_02__salvage_sku/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_03_s1__salvage_sku/README.md",
       "vertical": "DISTRESSED_CREDIT_UCC"
     },
     {
@@ -200,15 +200,15 @@
       "vertical": "CPA_GRANT_AUDIT"
     },
     {
-      "@id": "v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku",
+      "@id": "SKU_A04_R4005_CCG",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A04_R4005_CCG/README.md",
       "vertical": "CROSSBORDER_CORP_GOVERNANCE"
     },
     {
-      "@id": "v_fresh_w6_auto_01_s1__salvage_sku",
+      "@id": "v_fresh_w6_auto_02_02__salvage_sku",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_01_s1__salvage_sku/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_02_02__salvage_sku/README.md",
       "vertical": "DISTRESSED_CREDIT_UCC"
     },
     {
@@ -236,9 +236,15 @@
       "vertical": "CPA_GRANT_AUDIT"
     },
     {
-      "@id": "v_fresh_w6_auto_01_01__gold",
+      "@id": "SKU_A09_R4010_CCG",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_01_01__gold/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A09_R4010_CCG/README.md",
+      "vertical": "CROSSBORDER_CORP_GOVERNANCE"
+    },
+    {
+      "@id": "v_fresh_w6_auto_01_s1__salvage_sku",
+      "@type": "Dataset",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_01_s1__salvage_sku/README.md",
       "vertical": "DISTRESSED_CREDIT_UCC"
     },
     {
@@ -260,9 +266,15 @@
       "vertical": "CPA_GRANT_AUDIT"
     },
     {
-      "@id": "v_fresh_w6_auto_01_03__salvage_sku",
+      "@id": "v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_01_03__salvage_sku/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale/README.md",
+      "vertical": "CROSSBORDER_CORP_GOVERNANCE"
+    },
+    {
+      "@id": "v_fresh_w6_auto_01_01__gold",
+      "@type": "Dataset",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_01_01__gold/README.md",
       "vertical": "DISTRESSED_CREDIT_UCC"
     },
     {
@@ -278,15 +290,21 @@
       "vertical": "MED_ENVIRO_FDA_EPA"
     },
     {
-      "@id": "SKU_A06_R4007_CGA",
+      "@id": "v_wolf_whale_d3_doj_fca_x_fac_risk__gold",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A06_R4007_CGA/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d3_doj_fca_x_fac_risk__gold/README.md",
       "vertical": "CPA_GRANT_AUDIT"
     },
     {
-      "@id": "v_fresh_w6_auto_03_01__gold",
+      "@id": "v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_03_01__gold/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku/README.md",
+      "vertical": "CROSSBORDER_CORP_GOVERNANCE"
+    },
+    {
+      "@id": "v_fresh_w6_auto_01_03__salvage_sku",
+      "@type": "Dataset",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_01_03__salvage_sku/README.md",
       "vertical": "DISTRESSED_CREDIT_UCC"
     },
     {
@@ -302,6 +320,24 @@
       "vertical": "MED_ENVIRO_FDA_EPA"
     },
     {
+      "@id": "SKU_A06_R4007_CGA",
+      "@type": "Dataset",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A06_R4007_CGA/README.md",
+      "vertical": "CPA_GRANT_AUDIT"
+    },
+    {
+      "@id": "v_fresh_w6_auto_03_01__gold",
+      "@type": "Dataset",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_03_01__gold/README.md",
+      "vertical": "DISTRESSED_CREDIT_UCC"
+    },
+    {
+      "@id": "v_fresh_w5_fleetmga_pendcancel_chameleon_03__salvage_sku",
+      "@type": "Dataset",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_fleetmga_pendcancel_chameleon_03__salvage_sku/README.md",
+      "vertical": "FLEET_TRUCKING_MGA"
+    },
+    {
       "@id": "SKU_A07_R4008_CGA",
       "@type": "Dataset",
       "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A07_R4008_CGA/README.md",
@@ -314,9 +350,9 @@
       "vertical": "DISTRESSED_CREDIT_UCC"
     },
     {
-      "@id": "v_fresh_w5_fleetmga_pendcancel_chameleon_03__salvage_sku",
+      "@id": "SKU_A24_R4025_FTM",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_fleetmga_pendcancel_chameleon_03__salvage_sku/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A24_R4025_FTM/README.md",
       "vertical": "FLEET_TRUCKING_MGA"
     },
     {
@@ -324,12 +360,6 @@
       "@type": "Dataset",
       "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A13_R4014_CGA/README.md",
       "vertical": "CPA_GRANT_AUDIT"
-    },
-    {
-      "@id": "SKU_A24_R4025_FTM",
-      "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A24_R4025_FTM/README.md",
-      "vertical": "FLEET_TRUCKING_MGA"
     },
     {
       "@id": "SKU_A18_R4019_DCF",

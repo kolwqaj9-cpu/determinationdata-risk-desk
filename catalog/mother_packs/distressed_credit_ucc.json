@@ -1,6 +1,6 @@
 {
   "mother_pack": "DISTRESSED_CREDIT_UCC",
-  "sku_count": 12,
+  "sku_count": 13,
   "skus": [
     {
       "sku_id": "v_fresh_w6_auto_01_04__ent_full_m2m402",
@@ -48,8 +48,23 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_d8_parent_equity_x_contract_claw__gold"
     },
     {
-      "sku_id": "v_fresh_w6_auto_03_s1__salvage_sku",
+      "sku_id": "v_wolf_whale_d8_contract_cla_x_distress__gold",
       "priority": 23,
+      "vertical": "DISTRESSED_CREDIT_UCC",
+      "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
+      "tier": "WHALE_GOLD",
+      "card_price_usd": 1980,
+      "wire_price_usd": 28000,
+      "wire_memo": "AWX-ORD-V_WOLF_WHALE_D8_CONTRACT_CLA_X_DISTRES",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d8_contract_cla_x_distress__gold/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_whale_d8_contract_cla_x_distress__gold/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_whale_d8_contract_cla_x_distress__gold/v_wolf_whale_d8_contract_cla_x_distress__gold.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_wolf_whale_d8_contract_cla_x_distress__gold",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_whale_d8_contract_cla_x_distress__gold"
+    },
+    {
+      "sku_id": "v_fresh_w6_auto_03_s1__salvage_sku",
+      "priority": 29,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "SALVAGE",
@@ -64,7 +79,7 @@
     },
     {
       "sku_id": "v_fresh_w6_auto_02_02__salvage_sku",
-      "priority": 29,
+      "priority": 35,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "SALVAGE",
@@ -79,7 +94,7 @@
     },
     {
       "sku_id": "v_fresh_w6_auto_01_s1__salvage_sku",
-      "priority": 35,
+      "priority": 41,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "SALVAGE",
@@ -94,7 +109,7 @@
     },
     {
       "sku_id": "v_fresh_w6_auto_01_01__gold",
-      "priority": 40,
+      "priority": 46,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "GOLD",
@@ -109,7 +124,7 @@
     },
     {
       "sku_id": "v_fresh_w6_auto_01_03__salvage_sku",
-      "priority": 44,
+      "priority": 51,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "SALVAGE",
@@ -124,7 +139,7 @@
     },
     {
       "sku_id": "v_fresh_w6_auto_03_01__gold",
-      "priority": 48,
+      "priority": 55,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "GOLD",
@@ -139,7 +154,7 @@
     },
     {
       "sku_id": "v_fresh_w6_auto_01_02__gold",
-      "priority": 52,
+      "priority": 58,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "GOLD",
@@ -154,7 +169,7 @@
     },
     {
       "sku_id": "v_fresh_w6_auto_01_04__mor_top150",
-      "priority": 71,
+      "priority": 76,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "CORE",
@@ -169,7 +184,7 @@
     },
     {
       "sku_id": "v_fresh_w6_auto_01_04__clean_base",
-      "priority": 74,
+      "priority": 79,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "CORE",
