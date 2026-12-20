@@ -4,7 +4,7 @@
   "resourceTypeGeneral": "Dataset",
   "titles": [
     {
-      "title": "Strata Statutory Corporate Compliance Catalog (98 Cartridges)"
+      "title": "Strata Statutory Corporate Compliance Catalog (102 Cartridges)"
     }
   ],
   "relatedIdentifiers": [
@@ -73,7 +73,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_10x_whale_g7_tier2_supplier_vault__gold/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_100x_oseid_open_crosswalk_lite__gold/README.md",
       "relationType": "HasPart"
     },
     {
@@ -97,7 +97,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_10x_whale_gk_exposure_benchmark__gold/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_100x_whale_delta_sharing_rail__gold/README.md",
       "relationType": "HasPart"
     },
     {
@@ -121,7 +121,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_10x_whale_pit01_us_listed_issuers__gold/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_100x_whale_litigation_96k_vault__gold/README.md",
       "relationType": "HasPart"
     },
     {
@@ -145,7 +145,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_10x_whale_pit02_global_heavy_issuers__gold/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_100x_whale_oem_whitelabel_kit__gold/README.md",
       "relationType": "HasPart"
     },
     {
@@ -169,7 +169,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_10x_whale_pit03_fed_defense_pharma__gold/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_10x_whale_g7_tier2_supplier_vault__gold/README.md",
       "relationType": "HasPart"
     },
     {
@@ -189,7 +189,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_d6_k_heavy_osha_x_pa_sales_use__gold/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_10x_whale_gk_exposure_benchmark__gold/README.md",
       "relationType": "HasPart"
     },
     {
@@ -209,7 +209,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_d8_parent_equity_x_contract_claw__gold/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_10x_whale_pit01_us_listed_issuers__gold/README.md",
       "relationType": "HasPart"
     },
     {
@@ -225,7 +225,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d1_parent_equit_x_contract_cla__gold/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_10x_whale_pit02_global_heavy_issuers__gold/README.md",
       "relationType": "HasPart"
     },
     {
@@ -237,7 +237,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d6_pa_sales_use_x_contract_cla__gold/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_10x_whale_pit03_fed_defense_pharma__gold/README.md",
       "relationType": "HasPart"
     },
     {
@@ -249,7 +249,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d8_contract_cla_x_distress__gold/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_d6_k_heavy_osha_x_pa_sales_use__gold/README.md",
       "relationType": "HasPart"
     },
     {
@@ -257,7 +257,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d8_contract_cla_x_high_risk__gold/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_d8_parent_equity_x_contract_claw__gold/README.md",
       "relationType": "HasPart"
     },
     {
@@ -265,7 +265,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d8_wa_contracto_x_contract_cla__gold/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d1_parent_equit_x_contract_cla__gold/README.md",
       "relationType": "HasPart"
     },
     {
@@ -273,7 +273,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_03_s1__salvage_sku/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d6_pa_sales_use_x_contract_cla__gold/README.md",
       "relationType": "HasPart"
     },
     {
@@ -281,7 +281,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_02_02__salvage_sku/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d8_contract_cla_x_distress__gold/README.md",
       "relationType": "HasPart"
     },
     {
@@ -289,7 +289,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_01_s1__salvage_sku/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d8_contract_cla_x_high_risk__gold/README.md",
       "relationType": "HasPart"
     },
     {
@@ -297,7 +297,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_01_01__gold/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d8_wa_contracto_x_contract_cla__gold/README.md",
       "relationType": "HasPart"
     },
     {
@@ -305,7 +305,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_01_03__salvage_sku/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_03_s1__salvage_sku/README.md",
       "relationType": "HasPart"
     },
     {
@@ -313,7 +313,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_03_01__gold/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_02_02__salvage_sku/README.md",
       "relationType": "HasPart"
     },
     {
@@ -321,7 +321,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_01_02__gold/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_01_s1__salvage_sku/README.md",
       "relationType": "HasPart"
     },
     {
@@ -329,7 +329,15 @@
       "relationType": "HasPart"
     },
     {
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_01_01__gold/README.md",
+      "relationType": "HasPart"
+    },
+    {
       "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A10_R4011_DCF/README.md",
+      "relationType": "HasPart"
+    },
+    {
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_01_03__salvage_sku/README.md",
       "relationType": "HasPart"
     },
     {
@@ -337,7 +345,15 @@
       "relationType": "HasPart"
     },
     {
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_03_01__gold/README.md",
+      "relationType": "HasPart"
+    },
+    {
       "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A12_R4013_CGA/README.md",
+      "relationType": "HasPart"
+    },
+    {
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_01_02__gold/README.md",
       "relationType": "HasPart"
     },
     {
