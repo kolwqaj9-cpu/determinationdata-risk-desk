@@ -1,0 +1,9 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Strata Statutory Desk (74+ Cartridges)",
+  "api": {
+    "type": "openapi",
+    "url": "https://determinationdata.com/.well-known/openapi.json"
+  },
+  "cartridges_count": 77
+}

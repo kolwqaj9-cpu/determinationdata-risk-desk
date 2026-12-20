@@ -1,0 +1,66 @@
+{
+  "mother_pack": "CONSTRUCTION_SURETY_WORKCOMP",
+  "sku_count": 4,
+  "skus": [
+    {
+      "sku_id": "SKU_A32_R4033_CSW",
+      "priority": 1,
+      "vertical": "CONSTRUCTION_SURETY_WORKCOMP",
+      "buyer_persona": "Construction Surety Underwriters & Workers-Comp Carriers",
+      "tier": "VERTICAL_BOX",
+      "card_price_usd": 1280,
+      "wire_price_usd": 18000,
+      "wire_memo": "AWX-ORD-SKU_A32_R4033_CSW",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A32_R4033_CSW/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A32_R4033_CSW/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A32_R4033_CSW/SKU_A32_R4033_CSW.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A32_R4033_CSW",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A32_R4033_CSW"
+    },
+    {
+      "sku_id": "SKU_A34_R4035_CSW",
+      "priority": 8,
+      "vertical": "CONSTRUCTION_SURETY_WORKCOMP",
+      "buyer_persona": "Construction Surety Underwriters & Workers-Comp Carriers",
+      "tier": "VERTICAL_BOX",
+      "card_price_usd": 1280,
+      "wire_price_usd": 18000,
+      "wire_memo": "AWX-ORD-SKU_A34_R4035_CSW",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A34_R4035_CSW/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A34_R4035_CSW/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A34_R4035_CSW/SKU_A34_R4035_CSW.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A34_R4035_CSW",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A34_R4035_CSW"
+    },
+    {
+      "sku_id": "SKU_B_CA_R4033_CSW",
+      "priority": 66,
+      "vertical": "CONSTRUCTION_SURETY_WORKCOMP",
+      "buyer_persona": "Construction Surety Underwriters & Workers-Comp Carriers",
+      "tier": "MICRO_BOX",
+      "card_price_usd": 490,
+      "wire_price_usd": 18000,
+      "wire_memo": "AWX-ORD-SKU_B_CA_R4033_CSW",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_B_CA_R4033_CSW/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_B_CA_R4033_CSW/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_B_CA_R4033_CSW/SKU_B_CA_R4033_CSW.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_B_CA_R4033_CSW",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_B_CA_R4033_CSW"
+    },
+    {
+      "sku_id": "SKU_B_NY_R4035_CSW",
+      "priority": 67,
+      "vertical": "CONSTRUCTION_SURETY_WORKCOMP",
+      "buyer_persona": "Construction Surety Underwriters & Workers-Comp Carriers",
+      "tier": "MICRO_BOX",
+      "card_price_usd": 490,
+      "wire_price_usd": 18000,
+      "wire_memo": "AWX-ORD-SKU_B_NY_R4035_CSW",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_B_NY_R4035_CSW/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_B_NY_R4035_CSW/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_B_NY_R4035_CSW/SKU_B_NY_R4035_CSW.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_B_NY_R4035_CSW",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_B_NY_R4035_CSW"
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "profile": "tabular-data-package",
+  "name": "strata-statutory-74-catalog",
+  "resources": [
+    {
+      "name": "sku_a32_r4033_csw",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A32_R4033_CSW/README.md"
+    },
+    {
+      "name": "sku_a02_r4002_cga",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A02_R4002_CGA/README.md"
+    },
+    {
+      "name": "sku_a01_r4001_ccg",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A01_R4001_CCG/README.md"
+    },
+    {
+      "name": "v_fresh_w6_auto_01_04__ent_full_m2m402",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_04__ent_full_m2m402/README.md"
+    },
+    {
+      "name": "v_fresh_w5_fleetmga_pendcancel_chameleon_05__salvage_sku",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_fleetmga_pendcancel_chameleon_05__salvage_sku/README.md"
+    },
+    {
+      "name": "sku_a15_r4016_ehu",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A15_R4016_EHU/README.md"
+    },
+    {
+      "name": "sku_a03_r4003_trl",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A03_R4003_TRL/README.md"
+    },
+    {
+      "name": "sku_a34_r4035_csw",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A34_R4035_CSW/README.md"
+    },
+    {
+      "name": "sku_a27_r4028_cga",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A27_R4028_CGA/README.md"
+    },
+    {
+      "name": "sku_a04_r4005_ccg",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A04_R4005_CCG/README.md"
+    },
+    {
+      "name": "v_fresh_w6_auto_02_01__gold",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_02_01__gold/README.md"
+    },
+    {
+      "name": "sku_a16_r4017_ftm",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A16_R4017_FTM/README.md"
+    },
+    {
+      "name": "sku_a21_r4022_ehu",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A21_R4022_EHU/README.md"
+    },
+    {
+      "name": "sku_a08_r4009_trl",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A08_R4009_TRL/README.md"
+    },
+    {
+      "name": "v_r79_ortho_01_p37_ucc_reg_di_x_5500_cliff__gold",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_r79_ortho_01_p37_ucc_reg_di_x_5500_cliff__gold/README.md"
+    },
+    {
+      "name": "sku_a09_r4010_ccg",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A09_R4010_CCG/README.md"
+    },
+    {
+      "name": "v_fresh_w6_auto_03_s1__salvage_sku",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_03_s1__salvage_sku/README.md"
+    },
+    {
+      "name": "sku_a17_r4018_ftm",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A17_R4018_FTM/README.md"
+    },
+    {
+      "name": "sku_a22_r4023_ehu",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A22_R4023_EHU/README.md"
+    },
+    {
+      "name": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold/README.md"
+    },
+    {
+      "name": "v_r79_ortho_02_5500_cliff_x_lien__gold",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_r79_ortho_02_5500_cliff_x_lien__gold/README.md"
+    },
+    {
+      "name": "v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale/README.md"
+    },
+    {
+      "name": "v_fresh_w6_auto_02_02__salvage_sku",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_02_02__salvage_sku/README.md"
+    },
+    {
+      "name": "sku_a28_r4029_ftm",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A28_R4029_FTM/README.md"
+    },
+    {
+      "name": "sku_a23_r4024_ehu",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A23_R4024_EHU/README.md"
+    },
+    {
+      "name": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku/README.md"
+    },
+    {
+      "name": "v_r79_ortho_03_s1_paca_cbp_x_5500_cliff__gold",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_r79_ortho_03_s1_paca_cbp_x_5500_cliff__gold/README.md"
+    },
+    {
+      "name": "v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku/README.md"
+    },
+    {
+      "name": "v_fresh_w6_auto_01_s1__salvage_sku",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_s1__salvage_sku/README.md"
+    },
+    {
+      "name": "sku_a29_r4030_ftm",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A29_R4030_FTM/README.md"
+    },
+    {
+      "name": "sku_a30_r4031_ehu",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A30_R4031_EHU/README.md"
+    },
+    {
+      "name": "sku_a05_r4006_trl",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A05_R4006_TRL/README.md"
+    },
+    {
+      "name": "sku_a06_r4007_cga",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A06_R4007_CGA/README.md"
+    },
+    {
+      "name": "v_fresh_w6_auto_01_01__gold",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_01__gold/README.md"
+    },
+    {
+      "name": "v_fresh_w5_fleetmga_pendcancel_chameleon_s2__salvage_sku",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_fleetmga_pendcancel_chameleon_s2__salvage_sku/README.md"
+    },
+    {
+      "name": "v_fresh_w5_medenviro_doj_fda_paca_license_01__salvage_sku",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_medenviro_doj_fda_paca_license_01__salvage_sku/README.md"
+    },
+    {
+      "name": "sku_a07_r4008_cga",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A07_R4008_CGA/README.md"
+    },
+    {
+      "name": "v_fresh_w6_auto_01_03__salvage_sku",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_03__salvage_sku/README.md"
+    },
+    {
+      "name": "v_fresh_w5_fleetmga_pendcancel_chameleon_s3__salvage_sku",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_fleetmga_pendcancel_chameleon_s3__salvage_sku/README.md"
+    },
+    {
+      "name": "v_fresh_w5_medenviro_doj_fda_paca_license_s3__salvage_sku",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_medenviro_doj_fda_paca_license_s3__salvage_sku/README.md"
+    },
+    {
+      "name": "sku_a13_r4014_cga",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A13_R4014_CGA/README.md"
+    },
+    {
+      "name": "v_fresh_w6_auto_03_01__gold",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_03_01__gold/README.md"
+    },
+    {
+      "name": "v_fresh_w5_fleetmga_pendcancel_chameleon_02__gold",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_fleetmga_pendcancel_chameleon_02__gold/README.md"
+    },
+    {
+      "name": "v_fresh_w5_medenviro_doj_fda_paca_license_02__gold",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_medenviro_doj_fda_paca_license_02__gold/README.md"
+    },
+    {
+      "name": "sku_a18_r4019_dcf",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A18_R4019_DCF/README.md"
+    },
+    {
+      "name": "v_fresh_w6_auto_01_02__gold",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_02__gold/README.md"
+    },
+    {
+      "name": "v_fresh_w5_fleetmga_pendcancel_chameleon_01__gold",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_fleetmga_pendcancel_chameleon_01__gold/README.md"
+    },
+    {
+      "name": "sku_a14_r4015_ehu",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A14_R4015_EHU/README.md"
+    },
+    {
+      "name": "sku_a20_r4021_cga",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A20_R4021_CGA/README.md"
+    },
+    {
+      "name": "v_fresh_w5_fleetmga_pendcancel_chameleon_03__salvage_sku",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_fleetmga_pendcancel_chameleon_03__salvage_sku/README.md"
+    },
+    {
+      "name": "sku_a26_r4027_cga",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A26_R4027_CGA/README.md"
+    },
+    {
+      "name": "sku_a24_r4025_ftm",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A24_R4025_FTM/README.md"
+    },
+    {
+      "name": "sku_a31_r4032_cga",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A31_R4032_CGA/README.md"
+    },
+    {
+      "name": "sku_a33_r4034_cga",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A33_R4034_CGA/README.md"
+    },
+    {
+      "name": "v_fresh_w5_cpa_fac_questioned_5500_990_02__salvage_sku",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_cpa_fac_questioned_5500_990_02__salvage_sku/README.md"
+    },
+    {
+      "name": "v_fresh_w5_cpa_fac_questioned_5500_990_s1__salvage_sku",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_cpa_fac_questioned_5500_990_s1__salvage_sku/README.md"
+    },
+    {
+      "name": "v_fresh_w5_cpa_fac_questioned_5500_990_03__gold",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_cpa_fac_questioned_5500_990_03__gold/README.md"
+    },
+    {
+      "name": "v_fresh_w5_cpa_fac_questioned_5500_990_01__gold",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_cpa_fac_questioned_5500_990_01__gold/README.md"
+    },
+    {
+      "name": "v_fresh_w5_cpa_fac_questioned_5500_990_04__salvage_sku",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_cpa_fac_questioned_5500_990_04__salvage_sku/README.md"
+    },
+    {
+      "name": "sku_a10_r4011_dcf",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A10_R4011_DCF/README.md"
+    },
+    {
+      "name": "sku_a11_r4012_dcf",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A11_R4012_DCF/README.md"
+    },
+    {
+      "name": "sku_a12_r4013_cga",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A12_R4013_CGA/README.md"
+    },
+    {
+      "name": "sku_a19_r4020_dcf",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A19_R4020_DCF/README.md"
+    },
+    {
+      "name": "sku_a25_r4026_cga",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A25_R4026_CGA/README.md"
+    },
+    {
+      "name": "v_fresh_w6_auto_01_04__mor_top150",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_04__mor_top150/README.md"
+    },
+    {
+      "name": "sku_b_ca_r4033_csw",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_B_CA_R4033_CSW/README.md"
+    },
+    {
+      "name": "sku_b_ny_r4035_csw",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_B_NY_R4035_CSW/README.md"
+    },
+    {
+      "name": "v_fresh_w6_auto_01_04__clean_base",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_04__clean_base/README.md"
+    },
+    {
+      "name": "sku_b_ca_r4001_ccg",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_B_CA_R4001_CCG/README.md"
+    },
+    {
+      "name": "sku_b_ny_r4020_dcf",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_B_NY_R4020_DCF/README.md"
+    },
+    {
+      "name": "sku_b_ca_r4008_cga",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_B_CA_R4008_CGA/README.md"
+    },
+    {
+      "name": "sku_b_ca_r4028_cga",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_B_CA_R4028_CGA/README.md"
+    },
+    {
+      "name": "sku_b_ca_r4034_cga",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_B_CA_R4034_CGA/README.md"
+    },
+    {
+      "name": "sku_b_il_r4028_cga",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_B_IL_R4028_CGA/README.md"
+    },
+    {
+      "name": "sku_b_nj_r4008_cga",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_B_NJ_R4008_CGA/README.md"
+    },
+    {
+      "name": "sku_b_ny_r4002_cga",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_B_NY_R4002_CGA/README.md"
+    },
+    {
+      "name": "sku_b_wa_r4028_cga",
+      "path": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_B_WA_R4028_CGA/README.md"
+    }
+  ]
+}
