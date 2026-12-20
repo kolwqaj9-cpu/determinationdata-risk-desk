@@ -1,7 +1,7 @@
 {
   "schema": "STRATA_OMEGA_UNIFIED_CATALOG_V1",
-  "updated_at_utc": "2026-12-20T10:43:44Z",
-  "total_skus": 77,
+  "updated_at_utc": "2026-12-20T11:52:12Z",
+  "total_skus": 81,
   "compliance": "Commercial Legal Entities Only | Zero Natural-Person PII | Non-FCRA | Async Written Settlement Only",
   "skus": [
     {
@@ -95,19 +95,19 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A15_R4016_EHU"
     },
     {
-      "sku_id": "SKU_A03_R4003_TRL",
+      "sku_id": "v_wolf_d4_ny_warrants_2_x_ny_liquor_quo__gold",
       "priority": 7,
       "vertical": "TAX_RESOLUTION_LAW",
       "buyer_persona": "Commercial Tax Resolution Law Firms & Secured Restructuring Counsel",
-      "tier": "VERTICAL_BOX",
-      "card_price_usd": 1280,
-      "wire_price_usd": 18000,
-      "wire_memo": "AWX-ORD-SKU_A03_R4003_TRL",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A03_R4003_TRL/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A03_R4003_TRL/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A03_R4003_TRL/SKU_A03_R4003_TRL.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A03_R4003_TRL",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A03_R4003_TRL"
+      "tier": "GOLD",
+      "card_price_usd": 1980,
+      "wire_price_usd": 24000,
+      "wire_memo": "AWX-ORD-V_WOLF_D4_NY_WARRANTS_2_X_NY_LIQUOR_QU",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_d4_ny_warrants_2_x_ny_liquor_quo__gold/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_d4_ny_warrants_2_x_ny_liquor_quo__gold/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_d4_ny_warrants_2_x_ny_liquor_quo__gold/v_wolf_d4_ny_warrants_2_x_ny_liquor_quo__gold.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_wolf_d4_ny_warrants_2_x_ny_liquor_quo__gold",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_d4_ny_warrants_2_x_ny_liquor_quo__gold"
     },
     {
       "sku_id": "SKU_A34_R4035_CSW",
@@ -140,19 +140,19 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A27_R4028_CGA"
     },
     {
-      "sku_id": "SKU_A04_R4005_CCG",
+      "sku_id": "v_wolf_d5_operators_x_co_ucc_secure__gold",
       "priority": 10,
       "vertical": "CROSSBORDER_CORP_GOVERNANCE",
       "buyer_persona": "Institutional Event-Driven Quant & Cross-Border M&A Diligence Desks",
-      "tier": "VERTICAL_BOX",
-      "card_price_usd": 1280,
-      "wire_price_usd": 18000,
-      "wire_memo": "AWX-ORD-SKU_A04_R4005_CCG",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A04_R4005_CCG/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A04_R4005_CCG/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A04_R4005_CCG/SKU_A04_R4005_CCG.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A04_R4005_CCG",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A04_R4005_CCG"
+      "tier": "GOLD",
+      "card_price_usd": 1980,
+      "wire_price_usd": 24000,
+      "wire_memo": "AWX-ORD-V_WOLF_D5_OPERATORS_X_CO_UCC_SECURE__G",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_d5_operators_x_co_ucc_secure__gold/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_d5_operators_x_co_ucc_secure__gold/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_d5_operators_x_co_ucc_secure__gold/v_wolf_d5_operators_x_co_ucc_secure__gold.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_wolf_d5_operators_x_co_ucc_secure__gold",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_d5_operators_x_co_ucc_secure__gold"
     },
     {
       "sku_id": "v_fresh_w6_auto_02_01__gold",
@@ -200,19 +200,19 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A21_R4022_EHU"
     },
     {
-      "sku_id": "SKU_A08_R4009_TRL",
+      "sku_id": "SKU_A03_R4003_TRL",
       "priority": 14,
       "vertical": "TAX_RESOLUTION_LAW",
       "buyer_persona": "Commercial Tax Resolution Law Firms & Secured Restructuring Counsel",
       "tier": "VERTICAL_BOX",
       "card_price_usd": 1280,
       "wire_price_usd": 18000,
-      "wire_memo": "AWX-ORD-SKU_A08_R4009_TRL",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A08_R4009_TRL/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A08_R4009_TRL/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A08_R4009_TRL/SKU_A08_R4009_TRL.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A08_R4009_TRL",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A08_R4009_TRL"
+      "wire_memo": "AWX-ORD-SKU_A03_R4003_TRL",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A03_R4003_TRL/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A03_R4003_TRL/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A03_R4003_TRL/SKU_A03_R4003_TRL.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A03_R4003_TRL",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A03_R4003_TRL"
     },
     {
       "sku_id": "v_r79_ortho_01_p37_ucc_reg_di_x_5500_cliff__gold",
@@ -230,19 +230,19 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=v_r79_ortho_01_p37_ucc_reg_di_x_5500_cliff__gold"
     },
     {
-      "sku_id": "SKU_A09_R4010_CCG",
+      "sku_id": "SKU_A04_R4005_CCG",
       "priority": 16,
       "vertical": "CROSSBORDER_CORP_GOVERNANCE",
       "buyer_persona": "Institutional Event-Driven Quant & Cross-Border M&A Diligence Desks",
       "tier": "VERTICAL_BOX",
       "card_price_usd": 1280,
       "wire_price_usd": 18000,
-      "wire_memo": "AWX-ORD-SKU_A09_R4010_CCG",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A09_R4010_CCG/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A09_R4010_CCG/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A09_R4010_CCG/SKU_A09_R4010_CCG.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A09_R4010_CCG",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A09_R4010_CCG"
+      "wire_memo": "AWX-ORD-SKU_A04_R4005_CCG",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A04_R4005_CCG/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A04_R4005_CCG/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A04_R4005_CCG/SKU_A04_R4005_CCG.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A04_R4005_CCG",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A04_R4005_CCG"
     },
     {
       "sku_id": "v_fresh_w6_auto_03_s1__salvage_sku",
@@ -290,19 +290,19 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A22_R4023_EHU"
     },
     {
-      "sku_id": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold",
+      "sku_id": "SKU_A08_R4009_TRL",
       "priority": 20,
       "vertical": "TAX_RESOLUTION_LAW",
       "buyer_persona": "Commercial Tax Resolution Law Firms & Secured Restructuring Counsel",
-      "tier": "GOLD",
-      "card_price_usd": 1980,
-      "wire_price_usd": 24000,
-      "wire_memo": "AWX-ORD-V_FRESH_W5_TAXLAW_CORP_TAX_WARRANT_UCC",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold"
+      "tier": "VERTICAL_BOX",
+      "card_price_usd": 1280,
+      "wire_price_usd": 18000,
+      "wire_memo": "AWX-ORD-SKU_A08_R4009_TRL",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A08_R4009_TRL/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A08_R4009_TRL/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A08_R4009_TRL/SKU_A08_R4009_TRL.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A08_R4009_TRL",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A08_R4009_TRL"
     },
     {
       "sku_id": "v_r79_ortho_02_5500_cliff_x_lien__gold",
@@ -320,19 +320,19 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=v_r79_ortho_02_5500_cliff_x_lien__gold"
     },
     {
-      "sku_id": "v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale",
+      "sku_id": "SKU_A09_R4010_CCG",
       "priority": 22,
       "vertical": "CROSSBORDER_CORP_GOVERNANCE",
       "buyer_persona": "Institutional Event-Driven Quant & Cross-Border M&A Diligence Desks",
-      "tier": "GOLD",
-      "card_price_usd": 1980,
-      "wire_price_usd": 24000,
-      "wire_memo": "AWX-ORD-V_FRESH_W5_CROSSBORDER_GLEIF_SEC_CLAWB",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale/v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale"
+      "tier": "VERTICAL_BOX",
+      "card_price_usd": 1280,
+      "wire_price_usd": 18000,
+      "wire_memo": "AWX-ORD-SKU_A09_R4010_CCG",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A09_R4010_CCG/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A09_R4010_CCG/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A09_R4010_CCG/SKU_A09_R4010_CCG.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A09_R4010_CCG",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A09_R4010_CCG"
     },
     {
       "sku_id": "v_fresh_w6_auto_02_02__salvage_sku",
@@ -380,19 +380,19 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A23_R4024_EHU"
     },
     {
-      "sku_id": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku",
+      "sku_id": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold",
       "priority": 26,
       "vertical": "TAX_RESOLUTION_LAW",
       "buyer_persona": "Commercial Tax Resolution Law Firms & Secured Restructuring Counsel",
-      "tier": "SALVAGE",
-      "card_price_usd": 1280,
+      "tier": "GOLD",
+      "card_price_usd": 1980,
       "wire_price_usd": 24000,
       "wire_memo": "AWX-ORD-V_FRESH_W5_TAXLAW_CORP_TAX_WARRANT_UCC",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku"
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold"
     },
     {
       "sku_id": "v_r79_ortho_03_s1_paca_cbp_x_5500_cliff__gold",
@@ -410,19 +410,19 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=v_r79_ortho_03_s1_paca_cbp_x_5500_cliff__gold"
     },
     {
-      "sku_id": "v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku",
+      "sku_id": "v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale",
       "priority": 28,
       "vertical": "CROSSBORDER_CORP_GOVERNANCE",
       "buyer_persona": "Institutional Event-Driven Quant & Cross-Border M&A Diligence Desks",
-      "tier": "SALVAGE",
-      "card_price_usd": 1280,
+      "tier": "GOLD",
+      "card_price_usd": 1980,
       "wire_price_usd": 24000,
       "wire_memo": "AWX-ORD-V_FRESH_W5_CROSSBORDER_GLEIF_SEC_CLAWB",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku/v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku"
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale/v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale"
     },
     {
       "sku_id": "v_fresh_w6_auto_01_s1__salvage_sku",
@@ -470,38 +470,53 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A30_R4031_EHU"
     },
     {
-      "sku_id": "SKU_A05_R4006_TRL",
+      "sku_id": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku",
       "priority": 32,
       "vertical": "TAX_RESOLUTION_LAW",
       "buyer_persona": "Commercial Tax Resolution Law Firms & Secured Restructuring Counsel",
-      "tier": "VERTICAL_BOX",
-      "card_price_usd": 680,
-      "wire_price_usd": 18000,
-      "wire_memo": "AWX-ORD-SKU_A05_R4006_TRL",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A05_R4006_TRL/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A05_R4006_TRL/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A05_R4006_TRL/SKU_A05_R4006_TRL.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A05_R4006_TRL",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A05_R4006_TRL"
+      "tier": "SALVAGE",
+      "card_price_usd": 1280,
+      "wire_price_usd": 24000,
+      "wire_memo": "AWX-ORD-V_FRESH_W5_TAXLAW_CORP_TAX_WARRANT_UCC",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku"
     },
     {
-      "sku_id": "SKU_A06_R4007_CGA",
+      "sku_id": "v_wolf_d3_s1_paca_cbp_x_5500_cliff__gold",
       "priority": 33,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
-      "tier": "VERTICAL_BOX",
+      "tier": "GOLD",
+      "card_price_usd": 1980,
+      "wire_price_usd": 24000,
+      "wire_memo": "AWX-ORD-V_WOLF_D3_S1_PACA_CBP_X_5500_CLIFF__GO",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_d3_s1_paca_cbp_x_5500_cliff__gold/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_d3_s1_paca_cbp_x_5500_cliff__gold/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_d3_s1_paca_cbp_x_5500_cliff__gold/v_wolf_d3_s1_paca_cbp_x_5500_cliff__gold.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_wolf_d3_s1_paca_cbp_x_5500_cliff__gold",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_d3_s1_paca_cbp_x_5500_cliff__gold"
+    },
+    {
+      "sku_id": "v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku",
+      "priority": 34,
+      "vertical": "CROSSBORDER_CORP_GOVERNANCE",
+      "buyer_persona": "Institutional Event-Driven Quant & Cross-Border M&A Diligence Desks",
+      "tier": "SALVAGE",
       "card_price_usd": 1280,
-      "wire_price_usd": 18000,
-      "wire_memo": "AWX-ORD-SKU_A06_R4007_CGA",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A06_R4007_CGA/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A06_R4007_CGA/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A06_R4007_CGA/SKU_A06_R4007_CGA.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A06_R4007_CGA",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A06_R4007_CGA"
+      "wire_price_usd": 24000,
+      "wire_memo": "AWX-ORD-V_FRESH_W5_CROSSBORDER_GLEIF_SEC_CLAWB",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku/v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku"
     },
     {
       "sku_id": "v_fresh_w6_auto_01_01__gold",
-      "priority": 34,
+      "priority": 35,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "GOLD",
@@ -516,7 +531,7 @@
     },
     {
       "sku_id": "v_fresh_w5_fleetmga_pendcancel_chameleon_s2__salvage_sku",
-      "priority": 35,
+      "priority": 36,
       "vertical": "FLEET_TRUCKING_MGA",
       "buyer_persona": "Commercial Auto MGA Underwriters & 3PL Carrier Risk Desks",
       "tier": "SALVAGE",
@@ -531,7 +546,7 @@
     },
     {
       "sku_id": "v_fresh_w5_medenviro_doj_fda_paca_license_01__salvage_sku",
-      "priority": 36,
+      "priority": 37,
       "vertical": "MED_ENVIRO_FDA_EPA",
       "buyer_persona": "Healthcare/Life-Sciences Compliance & Environmental Liability Underwriters",
       "tier": "SALVAGE",
@@ -545,23 +560,38 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w5_medenviro_doj_fda_paca_license_01__salvage_sku"
     },
     {
-      "sku_id": "SKU_A07_R4008_CGA",
-      "priority": 37,
+      "sku_id": "SKU_A05_R4006_TRL",
+      "priority": 38,
+      "vertical": "TAX_RESOLUTION_LAW",
+      "buyer_persona": "Commercial Tax Resolution Law Firms & Secured Restructuring Counsel",
+      "tier": "VERTICAL_BOX",
+      "card_price_usd": 680,
+      "wire_price_usd": 18000,
+      "wire_memo": "AWX-ORD-SKU_A05_R4006_TRL",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A05_R4006_TRL/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A05_R4006_TRL/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A05_R4006_TRL/SKU_A05_R4006_TRL.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A05_R4006_TRL",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A05_R4006_TRL"
+    },
+    {
+      "sku_id": "v_wolf_d6_tx_active_sal_x_5500_cliff__gold",
+      "priority": 39,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
-      "tier": "VERTICAL_BOX",
-      "card_price_usd": 1280,
-      "wire_price_usd": 18000,
-      "wire_memo": "AWX-ORD-SKU_A07_R4008_CGA",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A07_R4008_CGA/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A07_R4008_CGA/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A07_R4008_CGA/SKU_A07_R4008_CGA.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A07_R4008_CGA",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A07_R4008_CGA"
+      "tier": "GOLD",
+      "card_price_usd": 1980,
+      "wire_price_usd": 24000,
+      "wire_memo": "AWX-ORD-V_WOLF_D6_TX_ACTIVE_SAL_X_5500_CLIFF__",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_d6_tx_active_sal_x_5500_cliff__gold/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_d6_tx_active_sal_x_5500_cliff__gold/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_d6_tx_active_sal_x_5500_cliff__gold/v_wolf_d6_tx_active_sal_x_5500_cliff__gold.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_wolf_d6_tx_active_sal_x_5500_cliff__gold",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_d6_tx_active_sal_x_5500_cliff__gold"
     },
     {
       "sku_id": "v_fresh_w6_auto_01_03__salvage_sku",
-      "priority": 38,
+      "priority": 40,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "SALVAGE",
@@ -576,7 +606,7 @@
     },
     {
       "sku_id": "v_fresh_w5_fleetmga_pendcancel_chameleon_s3__salvage_sku",
-      "priority": 39,
+      "priority": 41,
       "vertical": "FLEET_TRUCKING_MGA",
       "buyer_persona": "Commercial Auto MGA Underwriters & 3PL Carrier Risk Desks",
       "tier": "SALVAGE",
@@ -591,7 +621,7 @@
     },
     {
       "sku_id": "v_fresh_w5_medenviro_doj_fda_paca_license_s3__salvage_sku",
-      "priority": 40,
+      "priority": 42,
       "vertical": "MED_ENVIRO_FDA_EPA",
       "buyer_persona": "Healthcare/Life-Sciences Compliance & Environmental Liability Underwriters",
       "tier": "SALVAGE",
@@ -605,23 +635,23 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w5_medenviro_doj_fda_paca_license_s3__salvage_sku"
     },
     {
-      "sku_id": "SKU_A13_R4014_CGA",
-      "priority": 41,
+      "sku_id": "SKU_A06_R4007_CGA",
+      "priority": 43,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "VERTICAL_BOX",
       "card_price_usd": 1280,
       "wire_price_usd": 18000,
-      "wire_memo": "AWX-ORD-SKU_A13_R4014_CGA",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A13_R4014_CGA/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A13_R4014_CGA/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A13_R4014_CGA/SKU_A13_R4014_CGA.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A13_R4014_CGA",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A13_R4014_CGA"
+      "wire_memo": "AWX-ORD-SKU_A06_R4007_CGA",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A06_R4007_CGA/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A06_R4007_CGA/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A06_R4007_CGA/SKU_A06_R4007_CGA.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A06_R4007_CGA",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A06_R4007_CGA"
     },
     {
       "sku_id": "v_fresh_w6_auto_03_01__gold",
-      "priority": 42,
+      "priority": 44,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "GOLD",
@@ -636,7 +666,7 @@
     },
     {
       "sku_id": "v_fresh_w5_fleetmga_pendcancel_chameleon_02__gold",
-      "priority": 43,
+      "priority": 45,
       "vertical": "FLEET_TRUCKING_MGA",
       "buyer_persona": "Commercial Auto MGA Underwriters & 3PL Carrier Risk Desks",
       "tier": "GOLD",
@@ -651,7 +681,7 @@
     },
     {
       "sku_id": "v_fresh_w5_medenviro_doj_fda_paca_license_02__gold",
-      "priority": 44,
+      "priority": 46,
       "vertical": "MED_ENVIRO_FDA_EPA",
       "buyer_persona": "Healthcare/Life-Sciences Compliance & Environmental Liability Underwriters",
       "tier": "GOLD",
@@ -665,23 +695,23 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w5_medenviro_doj_fda_paca_license_02__gold"
     },
     {
-      "sku_id": "SKU_A18_R4019_DCF",
-      "priority": 45,
+      "sku_id": "SKU_A07_R4008_CGA",
+      "priority": 47,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "VERTICAL_BOX",
       "card_price_usd": 1280,
       "wire_price_usd": 18000,
-      "wire_memo": "AWX-ORD-SKU_A18_R4019_DCF",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A18_R4019_DCF/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A18_R4019_DCF/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A18_R4019_DCF/SKU_A18_R4019_DCF.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A18_R4019_DCF",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A18_R4019_DCF"
+      "wire_memo": "AWX-ORD-SKU_A07_R4008_CGA",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A07_R4008_CGA/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A07_R4008_CGA/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A07_R4008_CGA/SKU_A07_R4008_CGA.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A07_R4008_CGA",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A07_R4008_CGA"
     },
     {
       "sku_id": "v_fresh_w6_auto_01_02__gold",
-      "priority": 46,
+      "priority": 48,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "GOLD",
@@ -696,7 +726,7 @@
     },
     {
       "sku_id": "v_fresh_w5_fleetmga_pendcancel_chameleon_01__gold",
-      "priority": 47,
+      "priority": 49,
       "vertical": "FLEET_TRUCKING_MGA",
       "buyer_persona": "Commercial Auto MGA Underwriters & 3PL Carrier Risk Desks",
       "tier": "GOLD",
@@ -711,7 +741,7 @@
     },
     {
       "sku_id": "SKU_A14_R4015_EHU",
-      "priority": 48,
+      "priority": 50,
       "vertical": "MED_ENVIRO_FDA_EPA",
       "buyer_persona": "Healthcare/Life-Sciences Compliance & Environmental Liability Underwriters",
       "tier": "VERTICAL_BOX",
@@ -725,23 +755,23 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A14_R4015_EHU"
     },
     {
-      "sku_id": "SKU_A20_R4021_CGA",
-      "priority": 49,
+      "sku_id": "SKU_A13_R4014_CGA",
+      "priority": 51,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "VERTICAL_BOX",
       "card_price_usd": 1280,
       "wire_price_usd": 18000,
-      "wire_memo": "AWX-ORD-SKU_A20_R4021_CGA",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A20_R4021_CGA/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A20_R4021_CGA/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A20_R4021_CGA/SKU_A20_R4021_CGA.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A20_R4021_CGA",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A20_R4021_CGA"
+      "wire_memo": "AWX-ORD-SKU_A13_R4014_CGA",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A13_R4014_CGA/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A13_R4014_CGA/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A13_R4014_CGA/SKU_A13_R4014_CGA.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A13_R4014_CGA",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A13_R4014_CGA"
     },
     {
       "sku_id": "v_fresh_w5_fleetmga_pendcancel_chameleon_03__salvage_sku",
-      "priority": 50,
+      "priority": 52,
       "vertical": "FLEET_TRUCKING_MGA",
       "buyer_persona": "Commercial Auto MGA Underwriters & 3PL Carrier Risk Desks",
       "tier": "SALVAGE",
@@ -755,23 +785,23 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w5_fleetmga_pendcancel_chameleon_03__salvage_sku"
     },
     {
-      "sku_id": "SKU_A26_R4027_CGA",
-      "priority": 51,
+      "sku_id": "SKU_A18_R4019_DCF",
+      "priority": 53,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "VERTICAL_BOX",
       "card_price_usd": 1280,
       "wire_price_usd": 18000,
-      "wire_memo": "AWX-ORD-SKU_A26_R4027_CGA",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A26_R4027_CGA/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A26_R4027_CGA/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A26_R4027_CGA/SKU_A26_R4027_CGA.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A26_R4027_CGA",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A26_R4027_CGA"
+      "wire_memo": "AWX-ORD-SKU_A18_R4019_DCF",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A18_R4019_DCF/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A18_R4019_DCF/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A18_R4019_DCF/SKU_A18_R4019_DCF.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A18_R4019_DCF",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A18_R4019_DCF"
     },
     {
       "sku_id": "SKU_A24_R4025_FTM",
-      "priority": 52,
+      "priority": 54,
       "vertical": "FLEET_TRUCKING_MGA",
       "buyer_persona": "Commercial Auto MGA Underwriters & 3PL Carrier Risk Desks",
       "tier": "VERTICAL_BOX",
@@ -785,8 +815,38 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A24_R4025_FTM"
     },
     {
+      "sku_id": "SKU_A20_R4021_CGA",
+      "priority": 55,
+      "vertical": "CPA_GRANT_AUDIT",
+      "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
+      "tier": "VERTICAL_BOX",
+      "card_price_usd": 1280,
+      "wire_price_usd": 18000,
+      "wire_memo": "AWX-ORD-SKU_A20_R4021_CGA",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A20_R4021_CGA/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A20_R4021_CGA/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A20_R4021_CGA/SKU_A20_R4021_CGA.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A20_R4021_CGA",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A20_R4021_CGA"
+    },
+    {
+      "sku_id": "SKU_A26_R4027_CGA",
+      "priority": 56,
+      "vertical": "CPA_GRANT_AUDIT",
+      "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
+      "tier": "VERTICAL_BOX",
+      "card_price_usd": 1280,
+      "wire_price_usd": 18000,
+      "wire_memo": "AWX-ORD-SKU_A26_R4027_CGA",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A26_R4027_CGA/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A26_R4027_CGA/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A26_R4027_CGA/SKU_A26_R4027_CGA.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A26_R4027_CGA",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A26_R4027_CGA"
+    },
+    {
       "sku_id": "SKU_A31_R4032_CGA",
-      "priority": 53,
+      "priority": 57,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "VERTICAL_BOX",
@@ -801,7 +861,7 @@
     },
     {
       "sku_id": "SKU_A33_R4034_CGA",
-      "priority": 54,
+      "priority": 58,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "VERTICAL_BOX",
@@ -816,7 +876,7 @@
     },
     {
       "sku_id": "v_fresh_w5_cpa_fac_questioned_5500_990_02__salvage_sku",
-      "priority": 55,
+      "priority": 59,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "SALVAGE",
@@ -831,7 +891,7 @@
     },
     {
       "sku_id": "v_fresh_w5_cpa_fac_questioned_5500_990_s1__salvage_sku",
-      "priority": 56,
+      "priority": 60,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "SALVAGE",
@@ -846,7 +906,7 @@
     },
     {
       "sku_id": "v_fresh_w5_cpa_fac_questioned_5500_990_03__gold",
-      "priority": 57,
+      "priority": 61,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "GOLD",
@@ -861,7 +921,7 @@
     },
     {
       "sku_id": "v_fresh_w5_cpa_fac_questioned_5500_990_01__gold",
-      "priority": 58,
+      "priority": 62,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "GOLD",
@@ -876,7 +936,7 @@
     },
     {
       "sku_id": "v_fresh_w5_cpa_fac_questioned_5500_990_04__salvage_sku",
-      "priority": 59,
+      "priority": 63,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "SALVAGE",
@@ -891,7 +951,7 @@
     },
     {
       "sku_id": "SKU_A10_R4011_DCF",
-      "priority": 60,
+      "priority": 64,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "VERTICAL_BOX",
@@ -906,7 +966,7 @@
     },
     {
       "sku_id": "SKU_A11_R4012_DCF",
-      "priority": 61,
+      "priority": 65,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "VERTICAL_BOX",
@@ -921,7 +981,7 @@
     },
     {
       "sku_id": "SKU_A12_R4013_CGA",
-      "priority": 62,
+      "priority": 66,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "VERTICAL_BOX",
@@ -936,7 +996,7 @@
     },
     {
       "sku_id": "SKU_A19_R4020_DCF",
-      "priority": 63,
+      "priority": 67,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "VERTICAL_BOX",
@@ -951,7 +1011,7 @@
     },
     {
       "sku_id": "SKU_A25_R4026_CGA",
-      "priority": 64,
+      "priority": 68,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "VERTICAL_BOX",
@@ -966,7 +1026,7 @@
     },
     {
       "sku_id": "v_fresh_w6_auto_01_04__mor_top150",
-      "priority": 65,
+      "priority": 69,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "CORE",
@@ -981,7 +1041,7 @@
     },
     {
       "sku_id": "SKU_B_CA_R4033_CSW",
-      "priority": 66,
+      "priority": 70,
       "vertical": "CONSTRUCTION_SURETY_WORKCOMP",
       "buyer_persona": "Construction Surety Underwriters & Workers-Comp Carriers",
       "tier": "MICRO_BOX",
@@ -996,7 +1056,7 @@
     },
     {
       "sku_id": "SKU_B_NY_R4035_CSW",
-      "priority": 67,
+      "priority": 71,
       "vertical": "CONSTRUCTION_SURETY_WORKCOMP",
       "buyer_persona": "Construction Surety Underwriters & Workers-Comp Carriers",
       "tier": "MICRO_BOX",
@@ -1011,7 +1071,7 @@
     },
     {
       "sku_id": "v_fresh_w6_auto_01_04__clean_base",
-      "priority": 68,
+      "priority": 72,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "CORE",
@@ -1026,7 +1086,7 @@
     },
     {
       "sku_id": "SKU_B_CA_R4001_CCG",
-      "priority": 69,
+      "priority": 73,
       "vertical": "CROSSBORDER_CORP_GOVERNANCE",
       "buyer_persona": "Institutional Event-Driven Quant & Cross-Border M&A Diligence Desks",
       "tier": "MICRO_BOX",
@@ -1041,7 +1101,7 @@
     },
     {
       "sku_id": "SKU_B_NY_R4020_DCF",
-      "priority": 70,
+      "priority": 74,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "MICRO_BOX",
@@ -1056,7 +1116,7 @@
     },
     {
       "sku_id": "SKU_B_CA_R4008_CGA",
-      "priority": 71,
+      "priority": 75,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "MICRO_BOX",
@@ -1071,7 +1131,7 @@
     },
     {
       "sku_id": "SKU_B_CA_R4028_CGA",
-      "priority": 72,
+      "priority": 76,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "MICRO_BOX",
@@ -1086,7 +1146,7 @@
     },
     {
       "sku_id": "SKU_B_CA_R4034_CGA",
-      "priority": 73,
+      "priority": 77,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "MICRO_BOX",
@@ -1101,7 +1161,7 @@
     },
     {
       "sku_id": "SKU_B_IL_R4028_CGA",
-      "priority": 74,
+      "priority": 78,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "MICRO_BOX",
@@ -1116,7 +1176,7 @@
     },
     {
       "sku_id": "SKU_B_NJ_R4008_CGA",
-      "priority": 75,
+      "priority": 79,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "MICRO_BOX",
@@ -1131,7 +1191,7 @@
     },
     {
       "sku_id": "SKU_B_NY_R4002_CGA",
-      "priority": 76,
+      "priority": 80,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "MICRO_BOX",
@@ -1146,7 +1206,7 @@
     },
     {
       "sku_id": "SKU_B_WA_R4028_CGA",
-      "priority": 77,
+      "priority": 81,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "MICRO_BOX",

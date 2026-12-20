@@ -38,9 +38,9 @@
       "vertical": "MED_ENVIRO_FDA_EPA"
     },
     {
-      "@id": "SKU_A03_R4003_TRL",
+      "@id": "v_wolf_d4_ny_warrants_2_x_ny_liquor_quo__gold",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A03_R4003_TRL/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_d4_ny_warrants_2_x_ny_liquor_quo__gold/README.md",
       "vertical": "TAX_RESOLUTION_LAW"
     },
     {
@@ -56,9 +56,9 @@
       "vertical": "CPA_GRANT_AUDIT"
     },
     {
-      "@id": "SKU_A04_R4005_CCG",
+      "@id": "v_wolf_d5_operators_x_co_ucc_secure__gold",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A04_R4005_CCG/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_d5_operators_x_co_ucc_secure__gold/README.md",
       "vertical": "CROSSBORDER_CORP_GOVERNANCE"
     },
     {
@@ -80,9 +80,9 @@
       "vertical": "MED_ENVIRO_FDA_EPA"
     },
     {
-      "@id": "SKU_A08_R4009_TRL",
+      "@id": "SKU_A03_R4003_TRL",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A08_R4009_TRL/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A03_R4003_TRL/README.md",
       "vertical": "TAX_RESOLUTION_LAW"
     },
     {
@@ -92,9 +92,9 @@
       "vertical": "CPA_GRANT_AUDIT"
     },
     {
-      "@id": "SKU_A09_R4010_CCG",
+      "@id": "SKU_A04_R4005_CCG",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A09_R4010_CCG/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A04_R4005_CCG/README.md",
       "vertical": "CROSSBORDER_CORP_GOVERNANCE"
     },
     {
@@ -116,9 +116,9 @@
       "vertical": "MED_ENVIRO_FDA_EPA"
     },
     {
-      "@id": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold",
+      "@id": "SKU_A08_R4009_TRL",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A08_R4009_TRL/README.md",
       "vertical": "TAX_RESOLUTION_LAW"
     },
     {
@@ -128,9 +128,9 @@
       "vertical": "CPA_GRANT_AUDIT"
     },
     {
-      "@id": "v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale",
+      "@id": "SKU_A09_R4010_CCG",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A09_R4010_CCG/README.md",
       "vertical": "CROSSBORDER_CORP_GOVERNANCE"
     },
     {
@@ -152,9 +152,9 @@
       "vertical": "MED_ENVIRO_FDA_EPA"
     },
     {
-      "@id": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku",
+      "@id": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold/README.md",
       "vertical": "TAX_RESOLUTION_LAW"
     },
     {
@@ -164,9 +164,9 @@
       "vertical": "CPA_GRANT_AUDIT"
     },
     {
-      "@id": "v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku",
+      "@id": "v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale/README.md",
       "vertical": "CROSSBORDER_CORP_GOVERNANCE"
     },
     {
@@ -188,16 +188,22 @@
       "vertical": "MED_ENVIRO_FDA_EPA"
     },
     {
-      "@id": "SKU_A05_R4006_TRL",
+      "@id": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A05_R4006_TRL/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku/README.md",
       "vertical": "TAX_RESOLUTION_LAW"
     },
     {
-      "@id": "SKU_A06_R4007_CGA",
+      "@id": "v_wolf_d3_s1_paca_cbp_x_5500_cliff__gold",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A06_R4007_CGA/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_d3_s1_paca_cbp_x_5500_cliff__gold/README.md",
       "vertical": "CPA_GRANT_AUDIT"
+    },
+    {
+      "@id": "v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku",
+      "@type": "Dataset",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku/README.md",
+      "vertical": "CROSSBORDER_CORP_GOVERNANCE"
     },
     {
       "@id": "v_fresh_w6_auto_01_01__gold",
@@ -218,9 +224,15 @@
       "vertical": "MED_ENVIRO_FDA_EPA"
     },
     {
-      "@id": "SKU_A07_R4008_CGA",
+      "@id": "SKU_A05_R4006_TRL",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A07_R4008_CGA/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A05_R4006_TRL/README.md",
+      "vertical": "TAX_RESOLUTION_LAW"
+    },
+    {
+      "@id": "v_wolf_d6_tx_active_sal_x_5500_cliff__gold",
+      "@type": "Dataset",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_d6_tx_active_sal_x_5500_cliff__gold/README.md",
       "vertical": "CPA_GRANT_AUDIT"
     },
     {
@@ -242,9 +254,9 @@
       "vertical": "MED_ENVIRO_FDA_EPA"
     },
     {
-      "@id": "SKU_A13_R4014_CGA",
+      "@id": "SKU_A06_R4007_CGA",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A13_R4014_CGA/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A06_R4007_CGA/README.md",
       "vertical": "CPA_GRANT_AUDIT"
     },
     {
@@ -266,9 +278,9 @@
       "vertical": "MED_ENVIRO_FDA_EPA"
     },
     {
-      "@id": "SKU_A18_R4019_DCF",
+      "@id": "SKU_A07_R4008_CGA",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A18_R4019_DCF/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A07_R4008_CGA/README.md",
       "vertical": "CPA_GRANT_AUDIT"
     },
     {
@@ -290,9 +302,9 @@
       "vertical": "MED_ENVIRO_FDA_EPA"
     },
     {
-      "@id": "SKU_A20_R4021_CGA",
+      "@id": "SKU_A13_R4014_CGA",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A20_R4021_CGA/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A13_R4014_CGA/README.md",
       "vertical": "CPA_GRANT_AUDIT"
     },
     {
@@ -302,9 +314,9 @@
       "vertical": "FLEET_TRUCKING_MGA"
     },
     {
-      "@id": "SKU_A26_R4027_CGA",
+      "@id": "SKU_A18_R4019_DCF",
       "@type": "Dataset",
-      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A26_R4027_CGA/README.md",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A18_R4019_DCF/README.md",
       "vertical": "CPA_GRANT_AUDIT"
     },
     {
@@ -312,6 +324,18 @@
       "@type": "Dataset",
       "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A24_R4025_FTM/README.md",
       "vertical": "FLEET_TRUCKING_MGA"
+    },
+    {
+      "@id": "SKU_A20_R4021_CGA",
+      "@type": "Dataset",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A20_R4021_CGA/README.md",
+      "vertical": "CPA_GRANT_AUDIT"
+    },
+    {
+      "@id": "SKU_A26_R4027_CGA",
+      "@type": "Dataset",
+      "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A26_R4027_CGA/README.md",
+      "vertical": "CPA_GRANT_AUDIT"
     },
     {
       "@id": "SKU_A31_R4032_CGA",

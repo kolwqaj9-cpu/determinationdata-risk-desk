@@ -34,8 +34,8 @@
     },
     {
       "@type": "dcat:Dataset",
-      "identifier": "SKU_A03_R4003_TRL",
-      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A03_R4003_TRL/README.md"
+      "identifier": "v_wolf_d4_ny_warrants_2_x_ny_liquor_quo__gold",
+      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_d4_ny_warrants_2_x_ny_liquor_quo__gold/README.md"
     },
     {
       "@type": "dcat:Dataset",
@@ -49,8 +49,8 @@
     },
     {
       "@type": "dcat:Dataset",
-      "identifier": "SKU_A04_R4005_CCG",
-      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A04_R4005_CCG/README.md"
+      "identifier": "v_wolf_d5_operators_x_co_ucc_secure__gold",
+      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_d5_operators_x_co_ucc_secure__gold/README.md"
     },
     {
       "@type": "dcat:Dataset",
@@ -69,8 +69,8 @@
     },
     {
       "@type": "dcat:Dataset",
-      "identifier": "SKU_A08_R4009_TRL",
-      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A08_R4009_TRL/README.md"
+      "identifier": "SKU_A03_R4003_TRL",
+      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A03_R4003_TRL/README.md"
     },
     {
       "@type": "dcat:Dataset",
@@ -79,8 +79,8 @@
     },
     {
       "@type": "dcat:Dataset",
-      "identifier": "SKU_A09_R4010_CCG",
-      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A09_R4010_CCG/README.md"
+      "identifier": "SKU_A04_R4005_CCG",
+      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A04_R4005_CCG/README.md"
     },
     {
       "@type": "dcat:Dataset",
@@ -99,8 +99,8 @@
     },
     {
       "@type": "dcat:Dataset",
-      "identifier": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold",
-      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold/README.md"
+      "identifier": "SKU_A08_R4009_TRL",
+      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A08_R4009_TRL/README.md"
     },
     {
       "@type": "dcat:Dataset",
@@ -109,8 +109,8 @@
     },
     {
       "@type": "dcat:Dataset",
-      "identifier": "v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale",
-      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale/README.md"
+      "identifier": "SKU_A09_R4010_CCG",
+      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A09_R4010_CCG/README.md"
     },
     {
       "@type": "dcat:Dataset",
@@ -129,8 +129,8 @@
     },
     {
       "@type": "dcat:Dataset",
-      "identifier": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku",
-      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku/README.md"
+      "identifier": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold",
+      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold/README.md"
     },
     {
       "@type": "dcat:Dataset",
@@ -139,8 +139,8 @@
     },
     {
       "@type": "dcat:Dataset",
-      "identifier": "v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku",
-      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku/README.md"
+      "identifier": "v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale",
+      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale/README.md"
     },
     {
       "@type": "dcat:Dataset",
@@ -159,13 +159,18 @@
     },
     {
       "@type": "dcat:Dataset",
-      "identifier": "SKU_A05_R4006_TRL",
-      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A05_R4006_TRL/README.md"
+      "identifier": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku",
+      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku/README.md"
     },
     {
       "@type": "dcat:Dataset",
-      "identifier": "SKU_A06_R4007_CGA",
-      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A06_R4007_CGA/README.md"
+      "identifier": "v_wolf_d3_s1_paca_cbp_x_5500_cliff__gold",
+      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_d3_s1_paca_cbp_x_5500_cliff__gold/README.md"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku",
+      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku/README.md"
     },
     {
       "@type": "dcat:Dataset",
@@ -184,8 +189,13 @@
     },
     {
       "@type": "dcat:Dataset",
-      "identifier": "SKU_A07_R4008_CGA",
-      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A07_R4008_CGA/README.md"
+      "identifier": "SKU_A05_R4006_TRL",
+      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A05_R4006_TRL/README.md"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "v_wolf_d6_tx_active_sal_x_5500_cliff__gold",
+      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_d6_tx_active_sal_x_5500_cliff__gold/README.md"
     },
     {
       "@type": "dcat:Dataset",
@@ -204,8 +214,8 @@
     },
     {
       "@type": "dcat:Dataset",
-      "identifier": "SKU_A13_R4014_CGA",
-      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A13_R4014_CGA/README.md"
+      "identifier": "SKU_A06_R4007_CGA",
+      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A06_R4007_CGA/README.md"
     },
     {
       "@type": "dcat:Dataset",
@@ -224,8 +234,8 @@
     },
     {
       "@type": "dcat:Dataset",
-      "identifier": "SKU_A18_R4019_DCF",
-      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A18_R4019_DCF/README.md"
+      "identifier": "SKU_A07_R4008_CGA",
+      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A07_R4008_CGA/README.md"
     },
     {
       "@type": "dcat:Dataset",
@@ -244,8 +254,8 @@
     },
     {
       "@type": "dcat:Dataset",
-      "identifier": "SKU_A20_R4021_CGA",
-      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A20_R4021_CGA/README.md"
+      "identifier": "SKU_A13_R4014_CGA",
+      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A13_R4014_CGA/README.md"
     },
     {
       "@type": "dcat:Dataset",
@@ -254,13 +264,23 @@
     },
     {
       "@type": "dcat:Dataset",
-      "identifier": "SKU_A26_R4027_CGA",
-      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A26_R4027_CGA/README.md"
+      "identifier": "SKU_A18_R4019_DCF",
+      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A18_R4019_DCF/README.md"
     },
     {
       "@type": "dcat:Dataset",
       "identifier": "SKU_A24_R4025_FTM",
       "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A24_R4025_FTM/README.md"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "SKU_A20_R4021_CGA",
+      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A20_R4021_CGA/README.md"
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "SKU_A26_R4027_CGA",
+      "landingPage": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A26_R4027_CGA/README.md"
     },
     {
       "@type": "dcat:Dataset",

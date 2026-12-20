@@ -1,10 +1,25 @@
 {
   "mother_pack": "TAX_RESOLUTION_LAW",
-  "sku_count": 5,
+  "sku_count": 6,
   "skus": [
     {
-      "sku_id": "SKU_A03_R4003_TRL",
+      "sku_id": "v_wolf_d4_ny_warrants_2_x_ny_liquor_quo__gold",
       "priority": 7,
+      "vertical": "TAX_RESOLUTION_LAW",
+      "buyer_persona": "Commercial Tax Resolution Law Firms & Secured Restructuring Counsel",
+      "tier": "GOLD",
+      "card_price_usd": 1980,
+      "wire_price_usd": 24000,
+      "wire_memo": "AWX-ORD-V_WOLF_D4_NY_WARRANTS_2_X_NY_LIQUOR_QU",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_d4_ny_warrants_2_x_ny_liquor_quo__gold/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_d4_ny_warrants_2_x_ny_liquor_quo__gold/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_d4_ny_warrants_2_x_ny_liquor_quo__gold/v_wolf_d4_ny_warrants_2_x_ny_liquor_quo__gold.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_wolf_d4_ny_warrants_2_x_ny_liquor_quo__gold",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_d4_ny_warrants_2_x_ny_liquor_quo__gold"
+    },
+    {
+      "sku_id": "SKU_A03_R4003_TRL",
+      "priority": 14,
       "vertical": "TAX_RESOLUTION_LAW",
       "buyer_persona": "Commercial Tax Resolution Law Firms & Secured Restructuring Counsel",
       "tier": "VERTICAL_BOX",
@@ -19,7 +34,7 @@
     },
     {
       "sku_id": "SKU_A08_R4009_TRL",
-      "priority": 14,
+      "priority": 20,
       "vertical": "TAX_RESOLUTION_LAW",
       "buyer_persona": "Commercial Tax Resolution Law Firms & Secured Restructuring Counsel",
       "tier": "VERTICAL_BOX",
@@ -34,7 +49,7 @@
     },
     {
       "sku_id": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold",
-      "priority": 20,
+      "priority": 26,
       "vertical": "TAX_RESOLUTION_LAW",
       "buyer_persona": "Commercial Tax Resolution Law Firms & Secured Restructuring Counsel",
       "tier": "GOLD",
@@ -49,7 +64,7 @@
     },
     {
       "sku_id": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku",
-      "priority": 26,
+      "priority": 32,
       "vertical": "TAX_RESOLUTION_LAW",
       "buyer_persona": "Commercial Tax Resolution Law Firms & Secured Restructuring Counsel",
       "tier": "SALVAGE",
@@ -64,7 +79,7 @@
     },
     {
       "sku_id": "SKU_A05_R4006_TRL",
-      "priority": 32,
+      "priority": 38,
       "vertical": "TAX_RESOLUTION_LAW",
       "buyer_persona": "Commercial Tax Resolution Law Firms & Secured Restructuring Counsel",
       "tier": "VERTICAL_BOX",

@@ -1,6 +1,6 @@
 {
   "mother_pack": "CROSSBORDER_CORP_GOVERNANCE",
-  "sku_count": 6,
+  "sku_count": 7,
   "skus": [
     {
       "sku_id": "SKU_A01_R4001_CCG",
@@ -18,8 +18,23 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A01_R4001_CCG"
     },
     {
-      "sku_id": "SKU_A04_R4005_CCG",
+      "sku_id": "v_wolf_d5_operators_x_co_ucc_secure__gold",
       "priority": 10,
+      "vertical": "CROSSBORDER_CORP_GOVERNANCE",
+      "buyer_persona": "Institutional Event-Driven Quant & Cross-Border M&A Diligence Desks",
+      "tier": "GOLD",
+      "card_price_usd": 1980,
+      "wire_price_usd": 24000,
+      "wire_memo": "AWX-ORD-V_WOLF_D5_OPERATORS_X_CO_UCC_SECURE__G",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_d5_operators_x_co_ucc_secure__gold/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_d5_operators_x_co_ucc_secure__gold/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_d5_operators_x_co_ucc_secure__gold/v_wolf_d5_operators_x_co_ucc_secure__gold.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_wolf_d5_operators_x_co_ucc_secure__gold",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_d5_operators_x_co_ucc_secure__gold"
+    },
+    {
+      "sku_id": "SKU_A04_R4005_CCG",
+      "priority": 16,
       "vertical": "CROSSBORDER_CORP_GOVERNANCE",
       "buyer_persona": "Institutional Event-Driven Quant & Cross-Border M&A Diligence Desks",
       "tier": "VERTICAL_BOX",
@@ -34,7 +49,7 @@
     },
     {
       "sku_id": "SKU_A09_R4010_CCG",
-      "priority": 16,
+      "priority": 22,
       "vertical": "CROSSBORDER_CORP_GOVERNANCE",
       "buyer_persona": "Institutional Event-Driven Quant & Cross-Border M&A Diligence Desks",
       "tier": "VERTICAL_BOX",
@@ -49,7 +64,7 @@
     },
     {
       "sku_id": "v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale",
-      "priority": 22,
+      "priority": 28,
       "vertical": "CROSSBORDER_CORP_GOVERNANCE",
       "buyer_persona": "Institutional Event-Driven Quant & Cross-Border M&A Diligence Desks",
       "tier": "GOLD",
@@ -64,7 +79,7 @@
     },
     {
       "sku_id": "v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku",
-      "priority": 28,
+      "priority": 34,
       "vertical": "CROSSBORDER_CORP_GOVERNANCE",
       "buyer_persona": "Institutional Event-Driven Quant & Cross-Border M&A Diligence Desks",
       "tier": "SALVAGE",
@@ -79,7 +94,7 @@
     },
     {
       "sku_id": "SKU_B_CA_R4001_CCG",
-      "priority": 69,
+      "priority": 73,
       "vertical": "CROSSBORDER_CORP_GOVERNANCE",
       "buyer_persona": "Institutional Event-Driven Quant & Cross-Border M&A Diligence Desks",
       "tier": "MICRO_BOX",
