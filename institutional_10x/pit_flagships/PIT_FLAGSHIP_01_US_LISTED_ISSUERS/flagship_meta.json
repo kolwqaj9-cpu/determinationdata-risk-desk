@@ -1,0 +1,14 @@
+{
+  "flagship_id": "PIT_FLAGSHIP_01_US_LISTED_ISSUERS",
+  "hook_sku_id": "v_10x_whale_pit01_us_listed_issuers__gold",
+  "title": "North American NYSE & Nasdaq Listed Parent Subsidiary Statutory Contagion PIT Panel",
+  "annual_seat_usd": 48000,
+  "enterprise_multi_pod_usd": 96000,
+  "wire_memo": "AWX-ORD-PIT_FLAGSHIP_01_US_LISTED_IS",
+  "bridged_issuers_count": 131,
+  "pit_event_rows": 169,
+  "total_pure_statutory_usd": 1566789725.9,
+  "median_event_usd": 17170.0,
+  "pit_lookahead_violations": 0,
+  "lag_cutoff_date": "2026-09-13"
+}

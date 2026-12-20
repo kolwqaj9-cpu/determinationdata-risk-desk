@@ -1,40 +1,56 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
-  "name": "io.github.kolwqaj9-cpu/determinationdata-risk-desk",
-  "title": "Determination Data — Cross-Registry Risk Desk",
-  "description": "Zero-key MCP server & CLI for US statutory public records: 237 listed US issuers mapped to statutory filing events, 60-period point-in-time panel, blind-probe and unlock API. Remote MCP: https://determinationdata.com/api/mcp (standby: https://desk.determinationdata.com/api/mcp).",
-  "version": "0.6.2",
-  "websiteUrl": "https://determinationdata.com/",
-  "repository": {
-    "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk",
-    "source": "github"
+  "$schema": "https://determinationdata.com/schemas/mcp-manifest-v1.json",
+  "name": "determination-data-statutory-desk",
+  "title": "Determination Data \u2014 Zero-Upload Bloom & HTTP-402 Metered Statutory Desk",
+  "version": "2.4.0",
+  "protocol": "mcp",
+  "transport": "streamable-http",
+  "url": "https://determinationdata.com/api/mcp",
+  "pypi_package": "determinationdata-statutory-desk",
+  "m2m_prepaid_tiers_usd": {
+    "monthly": 2500,
+    "quarterly": 7500,
+    "annual": 25000
   },
-  "packages": [
+  "tools": [
     {
-      "registryType": "npm",
-      "identifier": "@determinationdata/risk-desk",
-      "version": "0.6.2",
-      "transport": {
-        "type": "stdio"
+      "name": "local_bloom_blind_probe",
+      "description": "Millisecond local OMGBLM57 blind probe (0 bytes of entity IDs uploaded). When HIT=True, returns HTTP-402 prepaid API quota tiers ($2,500/mo, $7,500/qtr, $25,000/yr).",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "tokens": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "tokens"
+        ]
       }
     },
     {
-      "registryType": "pypi",
-      "identifier": "determinationdata-risk-desk",
-      "version": "0.6.2",
-      "transport": {
-        "type": "stdio"
+      "name": "unlock_statutory_evidence",
+      "description": "Consume 1 prepaid st_live_ M2M credit to pull cross-department pure statutory penalty/clawback JSON and lagged Parquet slice; returns HTTP 402 self-serve top-up JSON if depleted.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "api_key": {
+            "type": "string"
+          },
+          "sku_id": {
+            "type": "string"
+          },
+          "entity_hash": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "entity_hash"
+        ]
       }
-    }
-  ],
-  "remotes": [
-    {
-      "type": "streamable-http",
-      "url": "https://determinationdata.com/api/mcp"
-    },
-    {
-      "type": "streamable-http",
-      "url": "https://desk.determinationdata.com/api/mcp"
     }
   ]
 }

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "determinationdata-statutory-desk"
+version = "2.4.0"
+description = "Zero-upload OMGBLM57 local corporate statutory blind-probe SDK & HTTP-402 metered AI-Agent evidence client"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Strata Data LLC", email = "records@determinationdata.com"}]
+keywords = ["statutory-compliance", "bloom-filter", "mcp", "m2m-402", "due-diligence", "point-in-time"]
+
+[project.scripts]
+statutory-desk = "determinationdata_statutory_desk.client:cli_main"
+statutory-desk-mcp = "determinationdata_statutory_desk.mcp_stdio_server:run_stdio"
