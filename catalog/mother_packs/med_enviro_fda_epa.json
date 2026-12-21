@@ -1,6 +1,6 @@
 {
   "mother_pack": "MED_ENVIRO_FDA_EPA",
-  "sku_count": 13,
+  "sku_count": 14,
   "skus": [
     {
       "sku_id": "v_r3_ai_power_grid_phantom_megawatts__gold",
@@ -78,8 +78,23 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w5_medenviro_doj_fda_paca_license_02__gold"
     },
     {
-      "sku_id": "v_fresh_w5_medenviro_doj_fda_paca_license_01__salvage_sku",
+      "sku_id": "v_wolf_d3_k_heavy_osha_x_s1_paca_cbp__gold",
       "priority": 37,
+      "vertical": "MED_ENVIRO_FDA_EPA",
+      "buyer_persona": "Healthcare/Life-Sciences Compliance, Energy Grid & Environmental Liability Underwriters",
+      "tier": "GOLD",
+      "card_price_usd": 1980,
+      "wire_price_usd": 24000,
+      "wire_memo": "AWX-ORD-V_WOLF_D3_K_HEAVY_OSHA_X_S1_PACA_CBP__",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_d3_k_heavy_osha_x_s1_paca_cbp__gold/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_d3_k_heavy_osha_x_s1_paca_cbp__gold/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_d3_k_heavy_osha_x_s1_paca_cbp__gold/v_wolf_d3_k_heavy_osha_x_s1_paca_cbp__gold.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_wolf_d3_k_heavy_osha_x_s1_paca_cbp__gold",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_d3_k_heavy_osha_x_s1_paca_cbp__gold"
+    },
+    {
+      "sku_id": "v_fresh_w5_medenviro_doj_fda_paca_license_01__salvage_sku",
+      "priority": 43,
       "vertical": "MED_ENVIRO_FDA_EPA",
       "buyer_persona": "Healthcare/Life-Sciences Compliance, Energy Grid & Environmental Liability Underwriters",
       "tier": "SALVAGE",
@@ -94,7 +109,7 @@
     },
     {
       "sku_id": "v_fresh_w5_medenviro_doj_fda_paca_license_s3__salvage_sku",
-      "priority": 43,
+      "priority": 49,
       "vertical": "MED_ENVIRO_FDA_EPA",
       "buyer_persona": "Healthcare/Life-Sciences Compliance, Energy Grid & Environmental Liability Underwriters",
       "tier": "SALVAGE",
@@ -109,7 +124,7 @@
     },
     {
       "sku_id": "SKU_A15_R4016_EHU",
-      "priority": 49,
+      "priority": 55,
       "vertical": "MED_ENVIRO_FDA_EPA",
       "buyer_persona": "Healthcare/Life-Sciences Compliance, Energy Grid & Environmental Liability Underwriters",
       "tier": "VERTICAL_BOX",
@@ -124,7 +139,7 @@
     },
     {
       "sku_id": "SKU_A21_R4022_EHU",
-      "priority": 55,
+      "priority": 61,
       "vertical": "MED_ENVIRO_FDA_EPA",
       "buyer_persona": "Healthcare/Life-Sciences Compliance, Energy Grid & Environmental Liability Underwriters",
       "tier": "VERTICAL_BOX",
@@ -139,7 +154,7 @@
     },
     {
       "sku_id": "SKU_A22_R4023_EHU",
-      "priority": 61,
+      "priority": 66,
       "vertical": "MED_ENVIRO_FDA_EPA",
       "buyer_persona": "Healthcare/Life-Sciences Compliance, Energy Grid & Environmental Liability Underwriters",
       "tier": "VERTICAL_BOX",
@@ -154,7 +169,7 @@
     },
     {
       "sku_id": "SKU_A23_R4024_EHU",
-      "priority": 66,
+      "priority": 71,
       "vertical": "MED_ENVIRO_FDA_EPA",
       "buyer_persona": "Healthcare/Life-Sciences Compliance, Energy Grid & Environmental Liability Underwriters",
       "tier": "VERTICAL_BOX",
@@ -169,7 +184,7 @@
     },
     {
       "sku_id": "SKU_A30_R4031_EHU",
-      "priority": 71,
+      "priority": 76,
       "vertical": "MED_ENVIRO_FDA_EPA",
       "buyer_persona": "Healthcare/Life-Sciences Compliance, Energy Grid & Environmental Liability Underwriters",
       "tier": "VERTICAL_BOX",
@@ -184,7 +199,7 @@
     },
     {
       "sku_id": "SKU_A14_R4015_EHU",
-      "priority": 76,
+      "priority": 81,
       "vertical": "MED_ENVIRO_FDA_EPA",
       "buyer_persona": "Healthcare/Life-Sciences Compliance, Energy Grid & Environmental Liability Underwriters",
       "tier": "VERTICAL_BOX",

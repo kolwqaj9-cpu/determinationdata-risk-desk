@@ -4,7 +4,7 @@
   "resourceTypeGeneral": "Dataset",
   "titles": [
     {
-      "title": "Strata Statutory Corporate Compliance Catalog (143 Cartridges)"
+      "title": "Strata Statutory Corporate Compliance Catalog (144 Cartridges)"
     }
   ],
   "relatedIdentifiers": [
@@ -153,7 +153,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_medenviro_doj_fda_paca_license_01__salvage_sku/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_d3_k_heavy_osha_x_s1_paca_cbp__gold/README.md",
       "relationType": "HasPart"
     },
     {
@@ -177,7 +177,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_medenviro_doj_fda_paca_license_s3__salvage_sku/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_medenviro_doj_fda_paca_license_01__salvage_sku/README.md",
       "relationType": "HasPart"
     },
     {
@@ -201,7 +201,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A15_R4016_EHU/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_medenviro_doj_fda_paca_license_s3__salvage_sku/README.md",
       "relationType": "HasPart"
     },
     {
@@ -225,7 +225,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A21_R4022_EHU/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A15_R4016_EHU/README.md",
       "relationType": "HasPart"
     },
     {
@@ -249,7 +249,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A22_R4023_EHU/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A21_R4022_EHU/README.md",
       "relationType": "HasPart"
     },
     {
@@ -269,7 +269,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A23_R4024_EHU/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A22_R4023_EHU/README.md",
       "relationType": "HasPart"
     },
     {
@@ -289,7 +289,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A30_R4031_EHU/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A23_R4024_EHU/README.md",
       "relationType": "HasPart"
     },
     {
@@ -309,7 +309,7 @@
       "relationType": "HasPart"
     },
     {
-      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A14_R4015_EHU/README.md",
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A30_R4031_EHU/README.md",
       "relationType": "HasPart"
     },
     {
@@ -326,6 +326,10 @@
     },
     {
       "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A29_R4030_FTM/README.md",
+      "relationType": "HasPart"
+    },
+    {
+      "relatedIdentifier": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/SKU_A14_R4015_EHU/README.md",
       "relationType": "HasPart"
     },
     {
