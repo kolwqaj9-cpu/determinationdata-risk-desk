@@ -1,6 +1,6 @@
 {
   "mother_pack": "DISTRESSED_CREDIT_UCC",
-  "sku_count": 27,
+  "sku_count": 30,
   "skus": [
     {
       "sku_id": "v_fresh_w6_auto_01_04__ent_full_m2m402",
@@ -184,7 +184,7 @@
     },
     {
       "sku_id": "v_wolf_d8_parent_equity_x_contract_claw__gold",
-      "priority": 63,
+      "priority": 64,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "GOLD",
@@ -198,8 +198,53 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_d8_parent_equity_x_contract_claw__gold"
     },
     {
+      "sku_id": "v_wolf_op1_bid_protest_10day_sniper__gold",
+      "priority": 66,
+      "vertical": "DISTRESSED_CREDIT_UCC",
+      "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
+      "tier": "GOLD",
+      "card_price_usd": 4800,
+      "wire_price_usd": 48000,
+      "wire_memo": "AWX-ORD-V_WOLF_OP1_BID_PROTEST_10DAY_SNIPER__G",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_op1_bid_protest_10day_sniper__gold/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_op1_bid_protest_10day_sniper__gold/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_op1_bid_protest_10day_sniper__gold/v_wolf_op1_bid_protest_10day_sniper__gold.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_wolf_op1_bid_protest_10day_sniper__gold",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_op1_bid_protest_10day_sniper__gold"
+    },
+    {
+      "sku_id": "v_wolf_op3_cmbs_muni_spatial_distress__gold",
+      "priority": 68,
+      "vertical": "DISTRESSED_CREDIT_UCC",
+      "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
+      "tier": "GOLD",
+      "card_price_usd": 2980,
+      "wire_price_usd": 36000,
+      "wire_memo": "AWX-ORD-V_WOLF_OP3_CMBS_MUNI_SPATIAL_DISTRESS_",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_op3_cmbs_muni_spatial_distress__gold/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_op3_cmbs_muni_spatial_distress__gold/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_op3_cmbs_muni_spatial_distress__gold/v_wolf_op3_cmbs_muni_spatial_distress__gold.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_wolf_op3_cmbs_muni_spatial_distress__gold",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_op3_cmbs_muni_spatial_distress__gold"
+    },
+    {
+      "sku_id": "v_wolf_op4_t0_state_delta_covenant_oracle__gold",
+      "priority": 70,
+      "vertical": "DISTRESSED_CREDIT_UCC",
+      "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
+      "tier": "GOLD",
+      "card_price_usd": 2500,
+      "wire_price_usd": 48000,
+      "wire_memo": "AWX-ORD-V_WOLF_OP4_T0_STATE_DELTA_COVENANT_ORA",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_op4_t0_state_delta_covenant_oracle__gold/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_op4_t0_state_delta_covenant_oracle__gold/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_op4_t0_state_delta_covenant_oracle__gold/v_wolf_op4_t0_state_delta_covenant_oracle__gold.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_wolf_op4_t0_state_delta_covenant_oracle__gold",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_op4_t0_state_delta_covenant_oracle__gold"
+    },
+    {
       "sku_id": "v_wolf_whale_d1_parent_equit_x_contract_cla__gold",
-      "priority": 65,
+      "priority": 72,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "WHALE_GOLD",
@@ -214,7 +259,7 @@
     },
     {
       "sku_id": "v_wolf_whale_d6_pa_sales_use_x_contract_cla__gold",
-      "priority": 67,
+      "priority": 74,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "WHALE_GOLD",
@@ -229,7 +274,7 @@
     },
     {
       "sku_id": "v_wolf_whale_d8_contract_cla_x_distress__gold",
-      "priority": 69,
+      "priority": 76,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "WHALE_GOLD",
@@ -244,7 +289,7 @@
     },
     {
       "sku_id": "v_wolf_whale_d8_contract_cla_x_high_risk__gold",
-      "priority": 71,
+      "priority": 78,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "WHALE_GOLD",
@@ -259,7 +304,7 @@
     },
     {
       "sku_id": "v_wolf_whale_d8_wa_contracto_x_contract_cla__gold",
-      "priority": 73,
+      "priority": 80,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "WHALE_GOLD",
@@ -274,7 +319,7 @@
     },
     {
       "sku_id": "v_fresh_w6_auto_03_s1__salvage_sku",
-      "priority": 75,
+      "priority": 82,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "SALVAGE",
@@ -289,7 +334,7 @@
     },
     {
       "sku_id": "v_fresh_w6_auto_02_02__salvage_sku",
-      "priority": 77,
+      "priority": 84,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "SALVAGE",
@@ -304,7 +349,7 @@
     },
     {
       "sku_id": "v_fresh_w6_auto_01_s1__salvage_sku",
-      "priority": 79,
+      "priority": 86,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "SALVAGE",
@@ -319,7 +364,7 @@
     },
     {
       "sku_id": "v_fresh_w6_auto_01_01__gold",
-      "priority": 81,
+      "priority": 88,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "GOLD",
@@ -334,7 +379,7 @@
     },
     {
       "sku_id": "v_fresh_w6_auto_01_03__salvage_sku",
-      "priority": 83,
+      "priority": 90,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "SALVAGE",
@@ -349,7 +394,7 @@
     },
     {
       "sku_id": "v_fresh_w6_auto_03_01__gold",
-      "priority": 85,
+      "priority": 92,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "GOLD",
@@ -364,7 +409,7 @@
     },
     {
       "sku_id": "v_fresh_w6_auto_01_02__gold",
-      "priority": 87,
+      "priority": 93,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "GOLD",
@@ -379,7 +424,7 @@
     },
     {
       "sku_id": "v_fresh_w6_auto_01_04__mor_top150",
-      "priority": 90,
+      "priority": 94,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "CORE",
@@ -394,7 +439,7 @@
     },
     {
       "sku_id": "v_fresh_w6_auto_01_04__clean_base",
-      "priority": 94,
+      "priority": 98,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "CORE",

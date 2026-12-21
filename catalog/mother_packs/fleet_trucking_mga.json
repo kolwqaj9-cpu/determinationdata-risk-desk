@@ -1,6 +1,6 @@
 {
   "mother_pack": "FLEET_TRUCKING_MGA",
-  "sku_count": 11,
+  "sku_count": 12,
   "skus": [
     {
       "sku_id": "v_fresh_w5_fleetmga_pendcancel_chameleon_05__salvage_sku",
@@ -18,8 +18,23 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w5_fleetmga_pendcancel_chameleon_05__salvage_sku"
     },
     {
-      "sku_id": "SKU_A16_R4017_FTM",
+      "sku_id": "v_wolf_op2_phoenix_chameleon_2hop__gold",
       "priority": 12,
+      "vertical": "FLEET_TRUCKING_MGA",
+      "buyer_persona": "Commercial Auto MGA Underwriters & 3PL Carrier Risk Desks",
+      "tier": "GOLD",
+      "card_price_usd": 2980,
+      "wire_price_usd": 36000,
+      "wire_memo": "AWX-ORD-V_WOLF_OP2_PHOENIX_CHAMELEON_2HOP__GOL",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_op2_phoenix_chameleon_2hop__gold/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_op2_phoenix_chameleon_2hop__gold/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_op2_phoenix_chameleon_2hop__gold/v_wolf_op2_phoenix_chameleon_2hop__gold.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_wolf_op2_phoenix_chameleon_2hop__gold",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_op2_phoenix_chameleon_2hop__gold"
+    },
+    {
+      "sku_id": "SKU_A16_R4017_FTM",
+      "priority": 18,
       "vertical": "FLEET_TRUCKING_MGA",
       "buyer_persona": "Commercial Auto MGA Underwriters & 3PL Carrier Risk Desks",
       "tier": "VERTICAL_BOX",
@@ -34,7 +49,7 @@
     },
     {
       "sku_id": "SKU_A17_R4018_FTM",
-      "priority": 18,
+      "priority": 24,
       "vertical": "FLEET_TRUCKING_MGA",
       "buyer_persona": "Commercial Auto MGA Underwriters & 3PL Carrier Risk Desks",
       "tier": "VERTICAL_BOX",
@@ -49,7 +64,7 @@
     },
     {
       "sku_id": "SKU_A28_R4029_FTM",
-      "priority": 24,
+      "priority": 30,
       "vertical": "FLEET_TRUCKING_MGA",
       "buyer_persona": "Commercial Auto MGA Underwriters & 3PL Carrier Risk Desks",
       "tier": "VERTICAL_BOX",
@@ -64,7 +79,7 @@
     },
     {
       "sku_id": "SKU_A29_R4030_FTM",
-      "priority": 30,
+      "priority": 36,
       "vertical": "FLEET_TRUCKING_MGA",
       "buyer_persona": "Commercial Auto MGA Underwriters & 3PL Carrier Risk Desks",
       "tier": "VERTICAL_BOX",
@@ -79,7 +94,7 @@
     },
     {
       "sku_id": "v_fresh_w5_fleetmga_pendcancel_chameleon_s2__salvage_sku",
-      "priority": 36,
+      "priority": 42,
       "vertical": "FLEET_TRUCKING_MGA",
       "buyer_persona": "Commercial Auto MGA Underwriters & 3PL Carrier Risk Desks",
       "tier": "SALVAGE",
@@ -94,7 +109,7 @@
     },
     {
       "sku_id": "v_fresh_w5_fleetmga_pendcancel_chameleon_s3__salvage_sku",
-      "priority": 42,
+      "priority": 47,
       "vertical": "FLEET_TRUCKING_MGA",
       "buyer_persona": "Commercial Auto MGA Underwriters & 3PL Carrier Risk Desks",
       "tier": "SALVAGE",
@@ -109,7 +124,7 @@
     },
     {
       "sku_id": "v_fresh_w5_fleetmga_pendcancel_chameleon_02__gold",
-      "priority": 47,
+      "priority": 52,
       "vertical": "FLEET_TRUCKING_MGA",
       "buyer_persona": "Commercial Auto MGA Underwriters & 3PL Carrier Risk Desks",
       "tier": "GOLD",
@@ -124,7 +139,7 @@
     },
     {
       "sku_id": "v_fresh_w5_fleetmga_pendcancel_chameleon_01__gold",
-      "priority": 52,
+      "priority": 56,
       "vertical": "FLEET_TRUCKING_MGA",
       "buyer_persona": "Commercial Auto MGA Underwriters & 3PL Carrier Risk Desks",
       "tier": "GOLD",
@@ -139,7 +154,7 @@
     },
     {
       "sku_id": "v_fresh_w5_fleetmga_pendcancel_chameleon_03__salvage_sku",
-      "priority": 56,
+      "priority": 59,
       "vertical": "FLEET_TRUCKING_MGA",
       "buyer_persona": "Commercial Auto MGA Underwriters & 3PL Carrier Risk Desks",
       "tier": "SALVAGE",
@@ -154,7 +169,7 @@
     },
     {
       "sku_id": "SKU_A24_R4025_FTM",
-      "priority": 59,
+      "priority": 62,
       "vertical": "FLEET_TRUCKING_MGA",
       "buyer_persona": "Commercial Auto MGA Underwriters & 3PL Carrier Risk Desks",
       "tier": "VERTICAL_BOX",
