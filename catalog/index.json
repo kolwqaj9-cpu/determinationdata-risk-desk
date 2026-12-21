@@ -1,7 +1,7 @@
 {
   "schema": "STRATA_OMEGA_UNIFIED_CATALOG_V1",
-  "updated_at_utc": "2026-12-21T22:12:32Z",
-  "total_skus": 146,
+  "updated_at_utc": "2026-12-21T22:40:52Z",
+  "total_skus": 147,
   "compliance": "Commercial Legal Entities Only | Zero Natural-Person PII | Non-FCRA | Async Written Settlement Only",
   "skus": [
     {
@@ -1550,19 +1550,19 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A20_R4021_CGA"
     },
     {
-      "sku_id": "v_wolf_whale_d1_parent_equit_x_contract_cla__gold",
+      "sku_id": "v_wb_v22_d12_918da3__gold",
       "priority": 104,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
-      "tier": "WHALE_GOLD",
+      "tier": "GOLD",
       "card_price_usd": 1980,
       "wire_price_usd": 28000,
-      "wire_memo": "AWX-ORD-V_WOLF_WHALE_D1_PARENT_EQUIT_X_CONTRAC",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d1_parent_equit_x_contract_cla__gold/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_whale_d1_parent_equit_x_contract_cla__gold/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_whale_d1_parent_equit_x_contract_cla__gold/v_wolf_whale_d1_parent_equit_x_contract_cla__gold.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_wolf_whale_d1_parent_equit_x_contract_cla__gold",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_whale_d1_parent_equit_x_contract_cla__gold"
+      "wire_memo": "AWX-ORD-V_WB_V22_D12_918DA3__GOLD",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wb_v22_d12_918da3__gold/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wb_v22_d12_918da3__gold/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wb_v22_d12_918da3__gold/v_wb_v22_d12_918da3__gold.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_wb_v22_d12_918da3__gold",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wb_v22_d12_918da3__gold"
     },
     {
       "sku_id": "SKU_A26_R4027_CGA",
@@ -1580,19 +1580,19 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A26_R4027_CGA"
     },
     {
-      "sku_id": "v_wolf_whale_d6_pa_sales_use_x_contract_cla__gold",
+      "sku_id": "v_wolf_whale_d1_parent_equit_x_contract_cla__gold",
       "priority": 106,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "WHALE_GOLD",
       "card_price_usd": 1980,
       "wire_price_usd": 28000,
-      "wire_memo": "AWX-ORD-V_WOLF_WHALE_D6_PA_SALES_USE_X_CONTRAC",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d6_pa_sales_use_x_contract_cla__gold/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_whale_d6_pa_sales_use_x_contract_cla__gold/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_whale_d6_pa_sales_use_x_contract_cla__gold/v_wolf_whale_d6_pa_sales_use_x_contract_cla__gold.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_wolf_whale_d6_pa_sales_use_x_contract_cla__gold",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_whale_d6_pa_sales_use_x_contract_cla__gold"
+      "wire_memo": "AWX-ORD-V_WOLF_WHALE_D1_PARENT_EQUIT_X_CONTRAC",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d1_parent_equit_x_contract_cla__gold/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_whale_d1_parent_equit_x_contract_cla__gold/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_whale_d1_parent_equit_x_contract_cla__gold/v_wolf_whale_d1_parent_equit_x_contract_cla__gold.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_wolf_whale_d1_parent_equit_x_contract_cla__gold",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_whale_d1_parent_equit_x_contract_cla__gold"
     },
     {
       "sku_id": "SKU_A31_R4032_CGA",
@@ -1610,19 +1610,19 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A31_R4032_CGA"
     },
     {
-      "sku_id": "v_wolf_whale_d8_contract_cla_x_distress__gold",
+      "sku_id": "v_wolf_whale_d6_pa_sales_use_x_contract_cla__gold",
       "priority": 108,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "WHALE_GOLD",
       "card_price_usd": 1980,
       "wire_price_usd": 28000,
-      "wire_memo": "AWX-ORD-V_WOLF_WHALE_D8_CONTRACT_CLA_X_DISTRES",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d8_contract_cla_x_distress__gold/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_whale_d8_contract_cla_x_distress__gold/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_whale_d8_contract_cla_x_distress__gold/v_wolf_whale_d8_contract_cla_x_distress__gold.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_wolf_whale_d8_contract_cla_x_distress__gold",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_whale_d8_contract_cla_x_distress__gold"
+      "wire_memo": "AWX-ORD-V_WOLF_WHALE_D6_PA_SALES_USE_X_CONTRAC",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d6_pa_sales_use_x_contract_cla__gold/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_whale_d6_pa_sales_use_x_contract_cla__gold/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_whale_d6_pa_sales_use_x_contract_cla__gold/v_wolf_whale_d6_pa_sales_use_x_contract_cla__gold.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_wolf_whale_d6_pa_sales_use_x_contract_cla__gold",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_whale_d6_pa_sales_use_x_contract_cla__gold"
     },
     {
       "sku_id": "SKU_A33_R4034_CGA",
@@ -1640,19 +1640,19 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A33_R4034_CGA"
     },
     {
-      "sku_id": "v_wolf_whale_d8_contract_cla_x_high_risk__gold",
+      "sku_id": "v_wolf_whale_d8_contract_cla_x_distress__gold",
       "priority": 110,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "WHALE_GOLD",
       "card_price_usd": 1980,
       "wire_price_usd": 28000,
-      "wire_memo": "AWX-ORD-V_WOLF_WHALE_D8_CONTRACT_CLA_X_HIGH_RI",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d8_contract_cla_x_high_risk__gold/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_whale_d8_contract_cla_x_high_risk__gold/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_whale_d8_contract_cla_x_high_risk__gold/v_wolf_whale_d8_contract_cla_x_high_risk__gold.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_wolf_whale_d8_contract_cla_x_high_risk__gold",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_whale_d8_contract_cla_x_high_risk__gold"
+      "wire_memo": "AWX-ORD-V_WOLF_WHALE_D8_CONTRACT_CLA_X_DISTRES",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d8_contract_cla_x_distress__gold/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_whale_d8_contract_cla_x_distress__gold/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_whale_d8_contract_cla_x_distress__gold/v_wolf_whale_d8_contract_cla_x_distress__gold.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_wolf_whale_d8_contract_cla_x_distress__gold",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_whale_d8_contract_cla_x_distress__gold"
     },
     {
       "sku_id": "SKU_A10_R4011_DCF",
@@ -1670,19 +1670,19 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A10_R4011_DCF"
     },
     {
-      "sku_id": "v_wolf_whale_d8_wa_contracto_x_contract_cla__gold",
+      "sku_id": "v_wolf_whale_d8_contract_cla_x_high_risk__gold",
       "priority": 112,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "WHALE_GOLD",
       "card_price_usd": 1980,
       "wire_price_usd": 28000,
-      "wire_memo": "AWX-ORD-V_WOLF_WHALE_D8_WA_CONTRACTO_X_CONTRAC",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d8_wa_contracto_x_contract_cla__gold/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_whale_d8_wa_contracto_x_contract_cla__gold/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_whale_d8_wa_contracto_x_contract_cla__gold/v_wolf_whale_d8_wa_contracto_x_contract_cla__gold.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_wolf_whale_d8_wa_contracto_x_contract_cla__gold",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_whale_d8_wa_contracto_x_contract_cla__gold"
+      "wire_memo": "AWX-ORD-V_WOLF_WHALE_D8_CONTRACT_CLA_X_HIGH_RI",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d8_contract_cla_x_high_risk__gold/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_whale_d8_contract_cla_x_high_risk__gold/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_whale_d8_contract_cla_x_high_risk__gold/v_wolf_whale_d8_contract_cla_x_high_risk__gold.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_wolf_whale_d8_contract_cla_x_high_risk__gold",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_whale_d8_contract_cla_x_high_risk__gold"
     },
     {
       "sku_id": "SKU_A11_R4012_DCF",
@@ -1700,19 +1700,19 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A11_R4012_DCF"
     },
     {
-      "sku_id": "v_fresh_w6_auto_01_01__gold",
+      "sku_id": "v_wolf_whale_d8_wa_contracto_x_contract_cla__gold",
       "priority": 114,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
-      "tier": "GOLD",
+      "tier": "WHALE_GOLD",
       "card_price_usd": 1980,
-      "wire_price_usd": 24000,
-      "wire_memo": "AWX-ORD-V_FRESH_W6_AUTO_01_01__GOLD",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_01_01__gold/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_01__gold/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_01__gold/v_fresh_w6_auto_01_01__gold.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_fresh_w6_auto_01_01__gold",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w6_auto_01_01__gold"
+      "wire_price_usd": 28000,
+      "wire_memo": "AWX-ORD-V_WOLF_WHALE_D8_WA_CONTRACTO_X_CONTRAC",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_wolf_whale_d8_wa_contracto_x_contract_cla__gold/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_whale_d8_wa_contracto_x_contract_cla__gold/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_wolf_whale_d8_wa_contracto_x_contract_cla__gold/v_wolf_whale_d8_wa_contracto_x_contract_cla__gold.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_wolf_whale_d8_wa_contracto_x_contract_cla__gold",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_whale_d8_wa_contracto_x_contract_cla__gold"
     },
     {
       "sku_id": "SKU_A12_R4013_CGA",
@@ -1730,19 +1730,19 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A12_R4013_CGA"
     },
     {
-      "sku_id": "v_fresh_w6_auto_01_02__gold",
+      "sku_id": "v_fresh_w6_auto_01_01__gold",
       "priority": 116,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "GOLD",
       "card_price_usd": 1980,
       "wire_price_usd": 24000,
-      "wire_memo": "AWX-ORD-V_FRESH_W6_AUTO_01_02__GOLD",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_01_02__gold/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_02__gold/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_02__gold/v_fresh_w6_auto_01_02__gold.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_fresh_w6_auto_01_02__gold",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w6_auto_01_02__gold"
+      "wire_memo": "AWX-ORD-V_FRESH_W6_AUTO_01_01__GOLD",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_01_01__gold/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_01__gold/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_01__gold/v_fresh_w6_auto_01_01__gold.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_fresh_w6_auto_01_01__gold",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w6_auto_01_01__gold"
     },
     {
       "sku_id": "SKU_A19_R4020_DCF",
@@ -1760,19 +1760,19 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A19_R4020_DCF"
     },
     {
-      "sku_id": "v_fresh_w6_auto_01_04__clean_base",
+      "sku_id": "v_fresh_w6_auto_01_02__gold",
       "priority": 118,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
-      "tier": "CORE",
+      "tier": "GOLD",
       "card_price_usd": 1980,
       "wire_price_usd": 24000,
-      "wire_memo": "AWX-ORD-V_FRESH_W6_AUTO_01_04__CLEAN_BASE",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_01_04__clean_base/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_04__clean_base/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_04__clean_base/v_fresh_w6_auto_01_04__clean_base.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_fresh_w6_auto_01_04__clean_base",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w6_auto_01_04__clean_base"
+      "wire_memo": "AWX-ORD-V_FRESH_W6_AUTO_01_02__GOLD",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_01_02__gold/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_02__gold/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_02__gold/v_fresh_w6_auto_01_02__gold.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_fresh_w6_auto_01_02__gold",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w6_auto_01_02__gold"
     },
     {
       "sku_id": "SKU_A25_R4026_CGA",
@@ -1790,8 +1790,23 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A25_R4026_CGA"
     },
     {
-      "sku_id": "v_fresh_w6_auto_02_01__gold",
+      "sku_id": "v_fresh_w6_auto_01_04__clean_base",
       "priority": 120,
+      "vertical": "DISTRESSED_CREDIT_UCC",
+      "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
+      "tier": "CORE",
+      "card_price_usd": 1980,
+      "wire_price_usd": 24000,
+      "wire_memo": "AWX-ORD-V_FRESH_W6_AUTO_01_04__CLEAN_BASE",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_01_04__clean_base/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_04__clean_base/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_04__clean_base/v_fresh_w6_auto_01_04__clean_base.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_fresh_w6_auto_01_04__clean_base",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w6_auto_01_04__clean_base"
+    },
+    {
+      "sku_id": "v_fresh_w6_auto_02_01__gold",
+      "priority": 121,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "GOLD",
@@ -1806,7 +1821,7 @@
     },
     {
       "sku_id": "v_fresh_w6_auto_03_01__gold",
-      "priority": 121,
+      "priority": 122,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "GOLD",
@@ -1821,7 +1836,7 @@
     },
     {
       "sku_id": "v_wolf_d1_k_heavy_osha_x_parent_equit__gold",
-      "priority": 122,
+      "priority": 123,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "GOLD",
@@ -1836,7 +1851,7 @@
     },
     {
       "sku_id": "v_wolf_d2_s2_pending_c_x_sba_loans__gold",
-      "priority": 123,
+      "priority": 124,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "GOLD",
@@ -1851,7 +1866,7 @@
     },
     {
       "sku_id": "v_wolf_d6_k_heavy_osha_x_pa_sales_use__gold",
-      "priority": 124,
+      "priority": 125,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "GOLD",
@@ -1866,7 +1881,7 @@
     },
     {
       "sku_id": "v_wolf_d6_pa_sales_use_x_operators__gold",
-      "priority": 125,
+      "priority": 126,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "GOLD",
@@ -1881,7 +1896,7 @@
     },
     {
       "sku_id": "v_wolf_d8_parent_equity_x_contract_claw__gold",
-      "priority": 126,
+      "priority": 127,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "GOLD",
@@ -1896,7 +1911,7 @@
     },
     {
       "sku_id": "v_wolf_d8_wa_contracto_x_msha_pen__gold",
-      "priority": 127,
+      "priority": 128,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "GOLD",
@@ -1911,7 +1926,7 @@
     },
     {
       "sku_id": "v_wolf_op5b_gc_subsidiary_far_self_hygiene__gold",
-      "priority": 128,
+      "priority": 129,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "GOLD",
@@ -1926,7 +1941,7 @@
     },
     {
       "sku_id": "v_fresh_w6_auto_01_03__salvage_sku",
-      "priority": 129,
+      "priority": 130,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "SALVAGE",
@@ -1941,7 +1956,7 @@
     },
     {
       "sku_id": "v_fresh_w6_auto_01_s1__salvage_sku",
-      "priority": 130,
+      "priority": 131,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "SALVAGE",
@@ -1956,7 +1971,7 @@
     },
     {
       "sku_id": "v_fresh_w6_auto_02_02__salvage_sku",
-      "priority": 131,
+      "priority": 132,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "SALVAGE",
@@ -1971,7 +1986,7 @@
     },
     {
       "sku_id": "v_fresh_w6_auto_03_s1__salvage_sku",
-      "priority": 132,
+      "priority": 133,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "SALVAGE",
@@ -1986,7 +2001,7 @@
     },
     {
       "sku_id": "v_100x_oseid_open_crosswalk_lite__gold",
-      "priority": 133,
+      "priority": 134,
       "vertical": "DISTRESSED_CREDIT_UCC",
       "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
       "tier": "GOLD",
@@ -2001,7 +2016,7 @@
     },
     {
       "sku_id": "SKU_B_CA_R4033_CSW",
-      "priority": 134,
+      "priority": 135,
       "vertical": "CONSTRUCTION_SURETY_WORKCOMP",
       "buyer_persona": "Construction Surety Underwriters & Workers-Comp Carriers",
       "tier": "MICRO_BOX",
@@ -2016,7 +2031,7 @@
     },
     {
       "sku_id": "SKU_B_NY_R4035_CSW",
-      "priority": 135,
+      "priority": 136,
       "vertical": "CONSTRUCTION_SURETY_WORKCOMP",
       "buyer_persona": "Construction Surety Underwriters & Workers-Comp Carriers",
       "tier": "MICRO_BOX",
@@ -2031,7 +2046,7 @@
     },
     {
       "sku_id": "SKU_B_CA_R4001_CCG",
-      "priority": 136,
+      "priority": 137,
       "vertical": "CROSSBORDER_CORP_GOVERNANCE",
       "buyer_persona": "Institutional Event-Driven Quant, Macro & Cross-Border M&A Diligence Desks",
       "tier": "MICRO_BOX",
@@ -2045,38 +2060,8 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_B_CA_R4001_CCG"
     },
     {
-      "sku_id": "v_fresh_w6_auto_01_04__ent_full_m2m402",
-      "priority": 137,
-      "vertical": "DISTRESSED_CREDIT_UCC",
-      "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
-      "tier": "CORE",
-      "card_price_usd": 1980,
-      "wire_price_usd": 24000,
-      "wire_memo": "AWX-ORD-V_FRESH_W6_AUTO_01_04__ENT_FULL_M2M402",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_01_04__ent_full_m2m402/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_04__ent_full_m2m402/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_04__ent_full_m2m402/v_fresh_w6_auto_01_04__ent_full_m2m402.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_fresh_w6_auto_01_04__ent_full_m2m402",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w6_auto_01_04__ent_full_m2m402"
-    },
-    {
-      "sku_id": "v_fresh_w6_auto_01_04__mor_top150",
-      "priority": 138,
-      "vertical": "DISTRESSED_CREDIT_UCC",
-      "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
-      "tier": "CORE",
-      "card_price_usd": 1980,
-      "wire_price_usd": 24000,
-      "wire_memo": "AWX-ORD-V_FRESH_W6_AUTO_01_04__MOR_TOP150",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_01_04__mor_top150/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_04__mor_top150/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_04__mor_top150/v_fresh_w6_auto_01_04__mor_top150.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_fresh_w6_auto_01_04__mor_top150",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w6_auto_01_04__mor_top150"
-    },
-    {
       "sku_id": "SKU_B_NY_R4020_DCF",
-      "priority": 139,
+      "priority": 138,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "MICRO_BOX",
@@ -2091,7 +2076,7 @@
     },
     {
       "sku_id": "SKU_B_CA_R4008_CGA",
-      "priority": 140,
+      "priority": 139,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "MICRO_BOX",
@@ -2106,7 +2091,7 @@
     },
     {
       "sku_id": "SKU_B_CA_R4028_CGA",
-      "priority": 141,
+      "priority": 140,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "MICRO_BOX",
@@ -2121,7 +2106,7 @@
     },
     {
       "sku_id": "SKU_B_CA_R4034_CGA",
-      "priority": 142,
+      "priority": 141,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "MICRO_BOX",
@@ -2136,7 +2121,7 @@
     },
     {
       "sku_id": "SKU_B_IL_R4028_CGA",
-      "priority": 143,
+      "priority": 142,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "MICRO_BOX",
@@ -2151,7 +2136,7 @@
     },
     {
       "sku_id": "SKU_B_NJ_R4008_CGA",
-      "priority": 144,
+      "priority": 143,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "MICRO_BOX",
@@ -2166,7 +2151,7 @@
     },
     {
       "sku_id": "SKU_B_NY_R4002_CGA",
-      "priority": 145,
+      "priority": 144,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "MICRO_BOX",
@@ -2181,7 +2166,7 @@
     },
     {
       "sku_id": "SKU_B_WA_R4028_CGA",
-      "priority": 146,
+      "priority": 145,
       "vertical": "CPA_GRANT_AUDIT",
       "buyer_persona": "Audit & Employee Benefit Plan Fiduciary Compliance Teams",
       "tier": "MICRO_BOX",
@@ -2193,6 +2178,36 @@
       "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_B_WA_R4028_CGA/SKU_B_WA_R4028_CGA.bloom",
       "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_B_WA_R4028_CGA",
       "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_B_WA_R4028_CGA"
+    },
+    {
+      "sku_id": "v_fresh_w6_auto_01_04__ent_full_m2m402",
+      "priority": 146,
+      "vertical": "DISTRESSED_CREDIT_UCC",
+      "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
+      "tier": "CORE",
+      "card_price_usd": 1980,
+      "wire_price_usd": 24000,
+      "wire_memo": "AWX-ORD-V_FRESH_W6_AUTO_01_04__ENT_FULL_M2M402",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_01_04__ent_full_m2m402/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_04__ent_full_m2m402/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_04__ent_full_m2m402/v_fresh_w6_auto_01_04__ent_full_m2m402.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_fresh_w6_auto_01_04__ent_full_m2m402",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w6_auto_01_04__ent_full_m2m402"
+    },
+    {
+      "sku_id": "v_fresh_w6_auto_01_04__mor_top150",
+      "priority": 147,
+      "vertical": "DISTRESSED_CREDIT_UCC",
+      "buyer_persona": "Special Situations Credit, Factoring & Commercial Recovery Desks",
+      "tier": "CORE",
+      "card_price_usd": 1980,
+      "wire_price_usd": 24000,
+      "wire_memo": "AWX-ORD-V_FRESH_W6_AUTO_01_04__MOR_TOP150",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w6_auto_01_04__mor_top150/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_04__mor_top150/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w6_auto_01_04__mor_top150/v_fresh_w6_auto_01_04__mor_top150.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_fresh_w6_auto_01_04__mor_top150",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w6_auto_01_04__mor_top150"
     }
   ]
 }
