@@ -18,8 +18,23 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=v_q2_muni_bond_county_taxbase_erosion__gold"
     },
     {
-      "sku_id": "v_wolf_d4_ny_warrants_2_x_ny_liquor_quo__gold",
+      "sku_id": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold",
       "priority": 14,
+      "vertical": "TAX_RESOLUTION_LAW",
+      "buyer_persona": "Commercial Tax Resolution Law Firms & Secured Restructuring Counsel",
+      "tier": "GOLD",
+      "card_price_usd": 1980,
+      "wire_price_usd": 24000,
+      "wire_memo": "AWX-ORD-V_FRESH_W5_TAXLAW_CORP_TAX_WARRANT_UCC",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold"
+    },
+    {
+      "sku_id": "v_wolf_d4_ny_warrants_2_x_ny_liquor_quo__gold",
+      "priority": 20,
       "vertical": "TAX_RESOLUTION_LAW",
       "buyer_persona": "Commercial Tax Resolution Law Firms & Secured Restructuring Counsel",
       "tier": "GOLD",
@@ -34,7 +49,7 @@
     },
     {
       "sku_id": "v_wolf_d4_ny_warrants_x_ny_liquor_qu__gold",
-      "priority": 20,
+      "priority": 26,
       "vertical": "TAX_RESOLUTION_LAW",
       "buyer_persona": "Commercial Tax Resolution Law Firms & Secured Restructuring Counsel",
       "tier": "GOLD",
@@ -48,8 +63,23 @@
       "checkout_portal": "https://determinationdata.com/oem.html?sku=v_wolf_d4_ny_warrants_x_ny_liquor_qu__gold"
     },
     {
+      "sku_id": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku",
+      "priority": 32,
+      "vertical": "TAX_RESOLUTION_LAW",
+      "buyer_persona": "Commercial Tax Resolution Law Firms & Secured Restructuring Counsel",
+      "tier": "SALVAGE",
+      "card_price_usd": 1280,
+      "wire_price_usd": 24000,
+      "wire_memo": "AWX-ORD-V_FRESH_W5_TAXLAW_CORP_TAX_WARRANT_UCC",
+      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku/README.md",
+      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku/README.md",
+      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku.bloom",
+      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku",
+      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku"
+    },
+    {
       "sku_id": "SKU_A03_R4003_TRL",
-      "priority": 26,
+      "priority": 38,
       "vertical": "TAX_RESOLUTION_LAW",
       "buyer_persona": "Commercial Tax Resolution Law Firms & Secured Restructuring Counsel",
       "tier": "VERTICAL_BOX",
@@ -64,7 +94,7 @@
     },
     {
       "sku_id": "SKU_A08_R4009_TRL",
-      "priority": 32,
+      "priority": 44,
       "vertical": "TAX_RESOLUTION_LAW",
       "buyer_persona": "Commercial Tax Resolution Law Firms & Secured Restructuring Counsel",
       "tier": "VERTICAL_BOX",
@@ -76,36 +106,6 @@
       "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/SKU_A08_R4009_TRL/SKU_A08_R4009_TRL.bloom",
       "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=SKU_A08_R4009_TRL",
       "checkout_portal": "https://determinationdata.com/oem.html?sku=SKU_A08_R4009_TRL"
-    },
-    {
-      "sku_id": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold",
-      "priority": 38,
-      "vertical": "TAX_RESOLUTION_LAW",
-      "buyer_persona": "Commercial Tax Resolution Law Firms & Secured Restructuring Counsel",
-      "tier": "GOLD",
-      "card_price_usd": 1980,
-      "wire_price_usd": 24000,
-      "wire_memo": "AWX-ORD-V_FRESH_W5_TAXLAW_CORP_TAX_WARRANT_UCC",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold"
-    },
-    {
-      "sku_id": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku",
-      "priority": 44,
-      "vertical": "TAX_RESOLUTION_LAW",
-      "buyer_persona": "Commercial Tax Resolution Law Firms & Secured Restructuring Counsel",
-      "tier": "SALVAGE",
-      "card_price_usd": 1280,
-      "wire_price_usd": 24000,
-      "wire_memo": "AWX-ORD-V_FRESH_W5_TAXLAW_CORP_TAX_WARRANT_UCC",
-      "readme_url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku/README.md",
-      "raw_readme_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku/README.md",
-      "bloom_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/skus/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku.bloom",
-      "verify_portal": "https://determinationdata.com/vintage-audit.html?sku=v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku",
-      "checkout_portal": "https://determinationdata.com/oem.html?sku=v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku"
     },
     {
       "sku_id": "SKU_A05_R4006_TRL",

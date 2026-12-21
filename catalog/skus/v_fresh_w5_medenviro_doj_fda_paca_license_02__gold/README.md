@@ -1,6 +1,6 @@
 # v_fresh_w5_medenviro_doj_fda_paca_license_02__gold — US Statutory Cross-Registry Corporate Compliance Cartridge
 
-- **Target Institutional Desk**: Healthcare/Life-Sciences Compliance & Environmental Liability Underwriters
+- **Target Institutional Desk**: Healthcare/Life-Sciences Compliance, Energy Grid & Environmental Liability Underwriters
 - **Vertical Track**: `MED_ENVIRO_FDA_EPA` | **Tier**: `GOLD`
 - **Compliance Perimeter**: 100% Commercial Legal Entities Only (Non-FCRA, Physical Zero Natural-Person PII, Zero 9-digit Security Identifiers)
 - **Sample Lag Gate**: Historical sample frozen prior to `2026-09-16` (>=95-day lag, sensitive identifiers masked `***`)
