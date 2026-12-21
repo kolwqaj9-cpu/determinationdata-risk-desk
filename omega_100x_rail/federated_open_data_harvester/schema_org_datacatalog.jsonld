@@ -1,0 +1,728 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DataCatalog",
+  "name": "Determination Data Statutory Clearinghouse",
+  "url": "https://determinationdata.com",
+  "dataset": [
+    {
+      "@type": "Dataset",
+      "name": "SKU_A32_R4033_CSW",
+      "identifier": "SKU_A32_R4033_CSW",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A32_R4033_CSW",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A02_R4002_CGA",
+      "identifier": "SKU_A02_R4002_CGA",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A02_R4002_CGA",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A01_R4001_CCG",
+      "identifier": "SKU_A01_R4001_CCG",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A01_R4001_CCG",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w6_auto_01_04__ent_full_m2m402",
+      "identifier": "v_fresh_w6_auto_01_04__ent_full_m2m402",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w6_auto_01_04__ent_full_m2m402",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w5_fleetmga_pendcancel_chameleon_05__salvage_sku",
+      "identifier": "v_fresh_w5_fleetmga_pendcancel_chameleon_05__salvage_sku",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_fleetmga_pendcancel_chameleon_05__salvage_sku",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A15_R4016_EHU",
+      "identifier": "SKU_A15_R4016_EHU",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A15_R4016_EHU",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A03_R4003_TRL",
+      "identifier": "SKU_A03_R4003_TRL",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A03_R4003_TRL",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A34_R4035_CSW",
+      "identifier": "SKU_A34_R4035_CSW",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A34_R4035_CSW",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A27_R4028_CGA",
+      "identifier": "SKU_A27_R4028_CGA",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A27_R4028_CGA",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A04_R4005_CCG",
+      "identifier": "SKU_A04_R4005_CCG",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A04_R4005_CCG",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w6_auto_02_01__gold",
+      "identifier": "v_fresh_w6_auto_02_01__gold",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w6_auto_02_01__gold",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A16_R4017_FTM",
+      "identifier": "SKU_A16_R4017_FTM",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A16_R4017_FTM",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A21_R4022_EHU",
+      "identifier": "SKU_A21_R4022_EHU",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A21_R4022_EHU",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A08_R4009_TRL",
+      "identifier": "SKU_A08_R4009_TRL",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A08_R4009_TRL",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A06_R4007_CGA",
+      "identifier": "SKU_A06_R4007_CGA",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A06_R4007_CGA",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A09_R4010_CCG",
+      "identifier": "SKU_A09_R4010_CCG",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A09_R4010_CCG",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w6_auto_03_s1__salvage_sku",
+      "identifier": "v_fresh_w6_auto_03_s1__salvage_sku",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w6_auto_03_s1__salvage_sku",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A17_R4018_FTM",
+      "identifier": "SKU_A17_R4018_FTM",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A17_R4018_FTM",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A22_R4023_EHU",
+      "identifier": "SKU_A22_R4023_EHU",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A22_R4023_EHU",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold",
+      "identifier": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A07_R4008_CGA",
+      "identifier": "SKU_A07_R4008_CGA",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A07_R4008_CGA",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale",
+      "identifier": "v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w6_auto_02_02__salvage_sku",
+      "identifier": "v_fresh_w6_auto_02_02__salvage_sku",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w6_auto_02_02__salvage_sku",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A28_R4029_FTM",
+      "identifier": "SKU_A28_R4029_FTM",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A28_R4029_FTM",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A23_R4024_EHU",
+      "identifier": "SKU_A23_R4024_EHU",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A23_R4024_EHU",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku",
+      "identifier": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A13_R4014_CGA",
+      "identifier": "SKU_A13_R4014_CGA",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A13_R4014_CGA",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku",
+      "identifier": "v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w6_auto_01_s1__salvage_sku",
+      "identifier": "v_fresh_w6_auto_01_s1__salvage_sku",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w6_auto_01_s1__salvage_sku",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A29_R4030_FTM",
+      "identifier": "SKU_A29_R4030_FTM",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A29_R4030_FTM",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A30_R4031_EHU",
+      "identifier": "SKU_A30_R4031_EHU",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A30_R4031_EHU",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A05_R4006_TRL",
+      "identifier": "SKU_A05_R4006_TRL",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A05_R4006_TRL",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A18_R4019_DCF",
+      "identifier": "SKU_A18_R4019_DCF",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A18_R4019_DCF",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w6_auto_01_01__gold",
+      "identifier": "v_fresh_w6_auto_01_01__gold",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w6_auto_01_01__gold",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w5_fleetmga_pendcancel_chameleon_s2__salvage_sku",
+      "identifier": "v_fresh_w5_fleetmga_pendcancel_chameleon_s2__salvage_sku",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_fleetmga_pendcancel_chameleon_s2__salvage_sku",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w5_medenviro_doj_fda_paca_license_01__salvage_sku",
+      "identifier": "v_fresh_w5_medenviro_doj_fda_paca_license_01__salvage_sku",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_medenviro_doj_fda_paca_license_01__salvage_sku",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A20_R4021_CGA",
+      "identifier": "SKU_A20_R4021_CGA",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A20_R4021_CGA",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w6_auto_01_03__salvage_sku",
+      "identifier": "v_fresh_w6_auto_01_03__salvage_sku",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w6_auto_01_03__salvage_sku",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w5_fleetmga_pendcancel_chameleon_s3__salvage_sku",
+      "identifier": "v_fresh_w5_fleetmga_pendcancel_chameleon_s3__salvage_sku",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_fleetmga_pendcancel_chameleon_s3__salvage_sku",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w5_medenviro_doj_fda_paca_license_s3__salvage_sku",
+      "identifier": "v_fresh_w5_medenviro_doj_fda_paca_license_s3__salvage_sku",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_medenviro_doj_fda_paca_license_s3__salvage_sku",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A26_R4027_CGA",
+      "identifier": "SKU_A26_R4027_CGA",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A26_R4027_CGA",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w6_auto_03_01__gold",
+      "identifier": "v_fresh_w6_auto_03_01__gold",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w6_auto_03_01__gold",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w5_fleetmga_pendcancel_chameleon_02__gold",
+      "identifier": "v_fresh_w5_fleetmga_pendcancel_chameleon_02__gold",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_fleetmga_pendcancel_chameleon_02__gold",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w5_medenviro_doj_fda_paca_license_02__gold",
+      "identifier": "v_fresh_w5_medenviro_doj_fda_paca_license_02__gold",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_medenviro_doj_fda_paca_license_02__gold",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A31_R4032_CGA",
+      "identifier": "SKU_A31_R4032_CGA",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A31_R4032_CGA",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w6_auto_01_02__gold",
+      "identifier": "v_fresh_w6_auto_01_02__gold",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w6_auto_01_02__gold",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w5_fleetmga_pendcancel_chameleon_01__gold",
+      "identifier": "v_fresh_w5_fleetmga_pendcancel_chameleon_01__gold",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_fleetmga_pendcancel_chameleon_01__gold",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A14_R4015_EHU",
+      "identifier": "SKU_A14_R4015_EHU",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A14_R4015_EHU",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A33_R4034_CGA",
+      "identifier": "SKU_A33_R4034_CGA",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A33_R4034_CGA",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w5_fleetmga_pendcancel_chameleon_03__salvage_sku",
+      "identifier": "v_fresh_w5_fleetmga_pendcancel_chameleon_03__salvage_sku",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_fleetmga_pendcancel_chameleon_03__salvage_sku",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w5_cpa_fac_questioned_5500_990_02__salvage_sku",
+      "identifier": "v_fresh_w5_cpa_fac_questioned_5500_990_02__salvage_sku",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_cpa_fac_questioned_5500_990_02__salvage_sku",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A24_R4025_FTM",
+      "identifier": "SKU_A24_R4025_FTM",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A24_R4025_FTM",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w5_cpa_fac_questioned_5500_990_s1__salvage_sku",
+      "identifier": "v_fresh_w5_cpa_fac_questioned_5500_990_s1__salvage_sku",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_cpa_fac_questioned_5500_990_s1__salvage_sku",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w5_cpa_fac_questioned_5500_990_03__gold",
+      "identifier": "v_fresh_w5_cpa_fac_questioned_5500_990_03__gold",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_cpa_fac_questioned_5500_990_03__gold",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w5_cpa_fac_questioned_5500_990_01__gold",
+      "identifier": "v_fresh_w5_cpa_fac_questioned_5500_990_01__gold",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_cpa_fac_questioned_5500_990_01__gold",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "v_fresh_w5_cpa_fac_questioned_5500_990_04__salvage_sku",
+      "identifier": "v_fresh_w5_cpa_fac_questioned_5500_990_04__salvage_sku",
+      "url": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_cpa_fac_questioned_5500_990_04__salvage_sku",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A10_R4011_DCF",
+      "identifier": "SKU_A10_R4011_DCF",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A10_R4011_DCF",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A11_R4012_DCF",
+      "identifier": "SKU_A11_R4012_DCF",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A11_R4012_DCF",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A12_R4013_CGA",
+      "identifier": "SKU_A12_R4013_CGA",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A12_R4013_CGA",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "name": "SKU_A19_R4020_DCF",
+      "identifier": "SKU_A19_R4020_DCF",
+      "url": "https://determinationdata.com/checkout/mor?sku=SKU_A19_R4020_DCF",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@type": "Organization",
+        "name": "Strata Data LLC",
+        "url": "https://determinationdata.com"
+      }
+    }
+  ]
+}

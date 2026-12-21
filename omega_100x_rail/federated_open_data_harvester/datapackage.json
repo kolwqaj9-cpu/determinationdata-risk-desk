@@ -1,0 +1,1251 @@
+{
+  "profile": "tabular-data-package",
+  "name": "strata-omega-global-statutory-clearinghouse-catalog",
+  "title": "Strata Data LLC \u2014 Global Commercial Corporate Statutory Risk & OSEID Clearinghouse Catalog",
+  "homepage": "https://determinationdata.com",
+  "total_resources": 138,
+  "resources": [
+    {
+      "name": "sku_a32_r4033_csw",
+      "title": "SKU_A32_R4033_CSW",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A32_R4033_CSW",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A32_R4033_CSW"
+    },
+    {
+      "name": "sku_a02_r4002_cga",
+      "title": "SKU_A02_R4002_CGA",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A02_R4002_CGA",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1788.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A02_R4002_CGA"
+    },
+    {
+      "name": "sku_a01_r4001_ccg",
+      "title": "SKU_A01_R4001_CCG",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A01_R4001_CCG",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1788.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A01_R4001_CCG"
+    },
+    {
+      "name": "v_fresh_w6_auto_01_04-ent_full_m2m402",
+      "title": "v_fresh_w6_auto_01_04__ent_full_m2m402",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w6_auto_01_04__ent_full_m2m402",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w6_auto_01_04__ent_full_m2m402"
+    },
+    {
+      "name": "v_fresh_w5_fleetmga_pendcancel_chameleon_05-salvage_sku",
+      "title": "v_fresh_w5_fleetmga_pendcancel_chameleon_05__salvage_sku",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w5_fleetmga_pendcancel_chameleon_05__salvage_sku",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_fleetmga_pendcancel_chameleon_05__salvage_sku"
+    },
+    {
+      "name": "sku_a15_r4016_ehu",
+      "title": "SKU_A15_R4016_EHU",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A15_R4016_EHU",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A15_R4016_EHU"
+    },
+    {
+      "name": "sku_a03_r4003_trl",
+      "title": "SKU_A03_R4003_TRL",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A03_R4003_TRL",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A03_R4003_TRL"
+    },
+    {
+      "name": "sku_a34_r4035_csw",
+      "title": "SKU_A34_R4035_CSW",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A34_R4035_CSW",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A34_R4035_CSW"
+    },
+    {
+      "name": "sku_a27_r4028_cga",
+      "title": "SKU_A27_R4028_CGA",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A27_R4028_CGA",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1788.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A27_R4028_CGA"
+    },
+    {
+      "name": "sku_a04_r4005_ccg",
+      "title": "SKU_A04_R4005_CCG",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A04_R4005_CCG",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A04_R4005_CCG"
+    },
+    {
+      "name": "v_fresh_w6_auto_02_01-gold",
+      "title": "v_fresh_w6_auto_02_01__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w6_auto_02_01__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w6_auto_02_01__gold"
+    },
+    {
+      "name": "sku_a16_r4017_ftm",
+      "title": "SKU_A16_R4017_FTM",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A16_R4017_FTM",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A16_R4017_FTM"
+    },
+    {
+      "name": "sku_a21_r4022_ehu",
+      "title": "SKU_A21_R4022_EHU",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A21_R4022_EHU",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A21_R4022_EHU"
+    },
+    {
+      "name": "sku_a08_r4009_trl",
+      "title": "SKU_A08_R4009_TRL",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A08_R4009_TRL",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A08_R4009_TRL"
+    },
+    {
+      "name": "sku_a06_r4007_cga",
+      "title": "SKU_A06_R4007_CGA",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A06_R4007_CGA",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A06_R4007_CGA"
+    },
+    {
+      "name": "sku_a09_r4010_ccg",
+      "title": "SKU_A09_R4010_CCG",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A09_R4010_CCG",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A09_R4010_CCG"
+    },
+    {
+      "name": "v_fresh_w6_auto_03_s1-salvage_sku",
+      "title": "v_fresh_w6_auto_03_s1__salvage_sku",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w6_auto_03_s1__salvage_sku",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w6_auto_03_s1__salvage_sku"
+    },
+    {
+      "name": "sku_a17_r4018_ftm",
+      "title": "SKU_A17_R4018_FTM",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A17_R4018_FTM",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A17_R4018_FTM"
+    },
+    {
+      "name": "sku_a22_r4023_ehu",
+      "title": "SKU_A22_R4023_EHU",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A22_R4023_EHU",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A22_R4023_EHU"
+    },
+    {
+      "name": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01-gold",
+      "title": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_taxlaw_corp_tax_warrant_ucc_01__gold"
+    },
+    {
+      "name": "sku_a07_r4008_cga",
+      "title": "SKU_A07_R4008_CGA",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A07_R4008_CGA",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A07_R4008_CGA"
+    },
+    {
+      "name": "v_fresh_w5_crossborder_gleif_sec_clawback_01-gold_whale",
+      "title": "v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_crossborder_gleif_sec_clawback_01__gold_whale"
+    },
+    {
+      "name": "v_fresh_w6_auto_02_02-salvage_sku",
+      "title": "v_fresh_w6_auto_02_02__salvage_sku",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w6_auto_02_02__salvage_sku",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w6_auto_02_02__salvage_sku"
+    },
+    {
+      "name": "sku_a28_r4029_ftm",
+      "title": "SKU_A28_R4029_FTM",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A28_R4029_FTM",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A28_R4029_FTM"
+    },
+    {
+      "name": "sku_a23_r4024_ehu",
+      "title": "SKU_A23_R4024_EHU",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A23_R4024_EHU",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A23_R4024_EHU"
+    },
+    {
+      "name": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03-salvage_sku",
+      "title": "v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_taxlaw_corp_tax_warrant_ucc_03__salvage_sku"
+    },
+    {
+      "name": "sku_a13_r4014_cga",
+      "title": "SKU_A13_R4014_CGA",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A13_R4014_CGA",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A13_R4014_CGA"
+    },
+    {
+      "name": "v_fresh_w5_crossborder_gleif_sec_clawback_s1-salvage_sku",
+      "title": "v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_crossborder_gleif_sec_clawback_s1__salvage_sku"
+    },
+    {
+      "name": "v_fresh_w6_auto_01_s1-salvage_sku",
+      "title": "v_fresh_w6_auto_01_s1__salvage_sku",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w6_auto_01_s1__salvage_sku",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w6_auto_01_s1__salvage_sku"
+    },
+    {
+      "name": "sku_a29_r4030_ftm",
+      "title": "SKU_A29_R4030_FTM",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A29_R4030_FTM",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A29_R4030_FTM"
+    },
+    {
+      "name": "sku_a30_r4031_ehu",
+      "title": "SKU_A30_R4031_EHU",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A30_R4031_EHU",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A30_R4031_EHU"
+    },
+    {
+      "name": "sku_a05_r4006_trl",
+      "title": "SKU_A05_R4006_TRL",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A05_R4006_TRL",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 680.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A05_R4006_TRL"
+    },
+    {
+      "name": "sku_a18_r4019_dcf",
+      "title": "SKU_A18_R4019_DCF",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A18_R4019_DCF",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A18_R4019_DCF"
+    },
+    {
+      "name": "v_fresh_w6_auto_01_01-gold",
+      "title": "v_fresh_w6_auto_01_01__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w6_auto_01_01__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w6_auto_01_01__gold"
+    },
+    {
+      "name": "v_fresh_w5_fleetmga_pendcancel_chameleon_s2-salvage_sku",
+      "title": "v_fresh_w5_fleetmga_pendcancel_chameleon_s2__salvage_sku",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w5_fleetmga_pendcancel_chameleon_s2__salvage_sku",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_fleetmga_pendcancel_chameleon_s2__salvage_sku"
+    },
+    {
+      "name": "v_fresh_w5_medenviro_doj_fda_paca_license_01-salvage_sku",
+      "title": "v_fresh_w5_medenviro_doj_fda_paca_license_01__salvage_sku",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w5_medenviro_doj_fda_paca_license_01__salvage_sku",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_medenviro_doj_fda_paca_license_01__salvage_sku"
+    },
+    {
+      "name": "sku_a20_r4021_cga",
+      "title": "SKU_A20_R4021_CGA",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A20_R4021_CGA",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A20_R4021_CGA"
+    },
+    {
+      "name": "v_fresh_w6_auto_01_03-salvage_sku",
+      "title": "v_fresh_w6_auto_01_03__salvage_sku",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w6_auto_01_03__salvage_sku",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w6_auto_01_03__salvage_sku"
+    },
+    {
+      "name": "v_fresh_w5_fleetmga_pendcancel_chameleon_s3-salvage_sku",
+      "title": "v_fresh_w5_fleetmga_pendcancel_chameleon_s3__salvage_sku",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w5_fleetmga_pendcancel_chameleon_s3__salvage_sku",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_fleetmga_pendcancel_chameleon_s3__salvage_sku"
+    },
+    {
+      "name": "v_fresh_w5_medenviro_doj_fda_paca_license_s3-salvage_sku",
+      "title": "v_fresh_w5_medenviro_doj_fda_paca_license_s3__salvage_sku",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w5_medenviro_doj_fda_paca_license_s3__salvage_sku",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_medenviro_doj_fda_paca_license_s3__salvage_sku"
+    },
+    {
+      "name": "sku_a26_r4027_cga",
+      "title": "SKU_A26_R4027_CGA",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A26_R4027_CGA",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A26_R4027_CGA"
+    },
+    {
+      "name": "v_fresh_w6_auto_03_01-gold",
+      "title": "v_fresh_w6_auto_03_01__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w6_auto_03_01__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w6_auto_03_01__gold"
+    },
+    {
+      "name": "v_fresh_w5_fleetmga_pendcancel_chameleon_02-gold",
+      "title": "v_fresh_w5_fleetmga_pendcancel_chameleon_02__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w5_fleetmga_pendcancel_chameleon_02__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_fleetmga_pendcancel_chameleon_02__gold"
+    },
+    {
+      "name": "v_fresh_w5_medenviro_doj_fda_paca_license_02-gold",
+      "title": "v_fresh_w5_medenviro_doj_fda_paca_license_02__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w5_medenviro_doj_fda_paca_license_02__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_medenviro_doj_fda_paca_license_02__gold"
+    },
+    {
+      "name": "sku_a31_r4032_cga",
+      "title": "SKU_A31_R4032_CGA",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A31_R4032_CGA",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A31_R4032_CGA"
+    },
+    {
+      "name": "v_fresh_w6_auto_01_02-gold",
+      "title": "v_fresh_w6_auto_01_02__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w6_auto_01_02__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w6_auto_01_02__gold"
+    },
+    {
+      "name": "v_fresh_w5_fleetmga_pendcancel_chameleon_01-gold",
+      "title": "v_fresh_w5_fleetmga_pendcancel_chameleon_01__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w5_fleetmga_pendcancel_chameleon_01__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_fleetmga_pendcancel_chameleon_01__gold"
+    },
+    {
+      "name": "sku_a14_r4015_ehu",
+      "title": "SKU_A14_R4015_EHU",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A14_R4015_EHU",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 880.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A14_R4015_EHU"
+    },
+    {
+      "name": "sku_a33_r4034_cga",
+      "title": "SKU_A33_R4034_CGA",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A33_R4034_CGA",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A33_R4034_CGA"
+    },
+    {
+      "name": "v_fresh_w5_fleetmga_pendcancel_chameleon_03-salvage_sku",
+      "title": "v_fresh_w5_fleetmga_pendcancel_chameleon_03__salvage_sku",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w5_fleetmga_pendcancel_chameleon_03__salvage_sku",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_fleetmga_pendcancel_chameleon_03__salvage_sku"
+    },
+    {
+      "name": "v_fresh_w5_cpa_fac_questioned_5500_990_02-salvage_sku",
+      "title": "v_fresh_w5_cpa_fac_questioned_5500_990_02__salvage_sku",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w5_cpa_fac_questioned_5500_990_02__salvage_sku",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_cpa_fac_questioned_5500_990_02__salvage_sku"
+    },
+    {
+      "name": "sku_a24_r4025_ftm",
+      "title": "SKU_A24_R4025_FTM",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A24_R4025_FTM",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 880.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A24_R4025_FTM"
+    },
+    {
+      "name": "v_fresh_w5_cpa_fac_questioned_5500_990_s1-salvage_sku",
+      "title": "v_fresh_w5_cpa_fac_questioned_5500_990_s1__salvage_sku",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w5_cpa_fac_questioned_5500_990_s1__salvage_sku",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_cpa_fac_questioned_5500_990_s1__salvage_sku"
+    },
+    {
+      "name": "v_fresh_w5_cpa_fac_questioned_5500_990_03-gold",
+      "title": "v_fresh_w5_cpa_fac_questioned_5500_990_03__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w5_cpa_fac_questioned_5500_990_03__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_cpa_fac_questioned_5500_990_03__gold"
+    },
+    {
+      "name": "v_fresh_w5_cpa_fac_questioned_5500_990_01-gold",
+      "title": "v_fresh_w5_cpa_fac_questioned_5500_990_01__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w5_cpa_fac_questioned_5500_990_01__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_cpa_fac_questioned_5500_990_01__gold"
+    },
+    {
+      "name": "v_fresh_w5_cpa_fac_questioned_5500_990_04-salvage_sku",
+      "title": "v_fresh_w5_cpa_fac_questioned_5500_990_04__salvage_sku",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w5_cpa_fac_questioned_5500_990_04__salvage_sku",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1280.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w5_cpa_fac_questioned_5500_990_04__salvage_sku"
+    },
+    {
+      "name": "sku_a10_r4011_dcf",
+      "title": "SKU_A10_R4011_DCF",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A10_R4011_DCF",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 880.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A10_R4011_DCF"
+    },
+    {
+      "name": "sku_a11_r4012_dcf",
+      "title": "SKU_A11_R4012_DCF",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A11_R4012_DCF",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 880.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A11_R4012_DCF"
+    },
+    {
+      "name": "sku_a12_r4013_cga",
+      "title": "SKU_A12_R4013_CGA",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A12_R4013_CGA",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 880.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A12_R4013_CGA"
+    },
+    {
+      "name": "sku_a19_r4020_dcf",
+      "title": "SKU_A19_R4020_DCF",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A19_R4020_DCF",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 880.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A19_R4020_DCF"
+    },
+    {
+      "name": "sku_a25_r4026_cga",
+      "title": "SKU_A25_R4026_CGA",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_A25_R4026_CGA",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 880.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_A25_R4026_CGA"
+    },
+    {
+      "name": "v_fresh_w6_auto_01_04-mor_top150",
+      "title": "v_fresh_w6_auto_01_04__mor_top150",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w6_auto_01_04__mor_top150",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w6_auto_01_04__mor_top150"
+    },
+    {
+      "name": "sku_b_ca_r4033_csw",
+      "title": "SKU_B_CA_R4033_CSW",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_B_CA_R4033_CSW",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 490.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_B_CA_R4033_CSW"
+    },
+    {
+      "name": "sku_b_ny_r4035_csw",
+      "title": "SKU_B_NY_R4035_CSW",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_B_NY_R4035_CSW",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 490.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_B_NY_R4035_CSW"
+    },
+    {
+      "name": "v_fresh_w6_auto_01_04-clean_base",
+      "title": "v_fresh_w6_auto_01_04__clean_base",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_fresh_w6_auto_01_04__clean_base",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_fresh_w6_auto_01_04__clean_base"
+    },
+    {
+      "name": "sku_b_ca_r4001_ccg",
+      "title": "SKU_B_CA_R4001_CCG",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_B_CA_R4001_CCG",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 980.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_B_CA_R4001_CCG"
+    },
+    {
+      "name": "sku_b_ny_r4020_dcf",
+      "title": "SKU_B_NY_R4020_DCF",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_B_NY_R4020_DCF",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 880.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_B_NY_R4020_DCF"
+    },
+    {
+      "name": "sku_b_ca_r4008_cga",
+      "title": "SKU_B_CA_R4008_CGA",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_B_CA_R4008_CGA",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 680.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_B_CA_R4008_CGA"
+    },
+    {
+      "name": "sku_b_ca_r4028_cga",
+      "title": "SKU_B_CA_R4028_CGA",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_B_CA_R4028_CGA",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 680.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_B_CA_R4028_CGA"
+    },
+    {
+      "name": "sku_b_ca_r4034_cga",
+      "title": "SKU_B_CA_R4034_CGA",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_B_CA_R4034_CGA",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 680.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_B_CA_R4034_CGA"
+    },
+    {
+      "name": "sku_b_il_r4028_cga",
+      "title": "SKU_B_IL_R4028_CGA",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_B_IL_R4028_CGA",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 680.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_B_IL_R4028_CGA"
+    },
+    {
+      "name": "sku_b_nj_r4008_cga",
+      "title": "SKU_B_NJ_R4008_CGA",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_B_NJ_R4008_CGA",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 490.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_B_NJ_R4008_CGA"
+    },
+    {
+      "name": "sku_b_ny_r4002_cga",
+      "title": "SKU_B_NY_R4002_CGA",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_B_NY_R4002_CGA",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 490.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_B_NY_R4002_CGA"
+    },
+    {
+      "name": "sku_b_wa_r4028_cga",
+      "title": "SKU_B_WA_R4028_CGA",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/SKU_B_WA_R4028_CGA",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 490.0,
+      "annual_wire_usd": 18000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=SKU_B_WA_R4028_CGA"
+    },
+    {
+      "name": "v_r79_ortho_01_p37_ucc_reg_di_x_5500_cliff-gold",
+      "title": "v_r79_ortho_01_p37_ucc_reg_di_x_5500_cliff__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_r79_ortho_01_p37_ucc_reg_di_x_5500_cliff__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_r79_ortho_01_p37_ucc_reg_di_x_5500_cliff__gold"
+    },
+    {
+      "name": "v_r79_ortho_02_5500_cliff_x_lien-gold",
+      "title": "v_r79_ortho_02_5500_cliff_x_lien__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_r79_ortho_02_5500_cliff_x_lien__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_r79_ortho_02_5500_cliff_x_lien__gold"
+    },
+    {
+      "name": "v_r79_ortho_03_s1_paca_cbp_x_5500_cliff-gold",
+      "title": "v_r79_ortho_03_s1_paca_cbp_x_5500_cliff__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_r79_ortho_03_s1_paca_cbp_x_5500_cliff__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_r79_ortho_03_s1_paca_cbp_x_5500_cliff__gold"
+    },
+    {
+      "name": "v_wolf_d4_ny_warrants_2_x_ny_liquor_quo-gold",
+      "title": "v_wolf_d4_ny_warrants_2_x_ny_liquor_quo__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d4_ny_warrants_2_x_ny_liquor_quo__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_d4_ny_warrants_2_x_ny_liquor_quo__gold"
+    },
+    {
+      "name": "v_wolf_d5_operators_x_co_ucc_secure-gold",
+      "title": "v_wolf_d5_operators_x_co_ucc_secure__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d5_operators_x_co_ucc_secure__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_d5_operators_x_co_ucc_secure__gold"
+    },
+    {
+      "name": "v_wolf_d3_s1_paca_cbp_x_5500_cliff-gold",
+      "title": "v_wolf_d3_s1_paca_cbp_x_5500_cliff__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d3_s1_paca_cbp_x_5500_cliff__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_d3_s1_paca_cbp_x_5500_cliff__gold"
+    },
+    {
+      "name": "v_wolf_d6_tx_active_sal_x_5500_cliff-gold",
+      "title": "v_wolf_d6_tx_active_sal_x_5500_cliff__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d6_tx_active_sal_x_5500_cliff__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_d6_tx_active_sal_x_5500_cliff__gold"
+    },
+    {
+      "name": "v_wolf_d8_parent_equity_x_contract_claw-gold",
+      "title": "v_wolf_d8_parent_equity_x_contract_claw__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d8_parent_equity_x_contract_claw__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_d8_parent_equity_x_contract_claw__gold"
+    },
+    {
+      "name": "v_wolf_d5_5500_cliff_x_co_ucc_secure-gold",
+      "title": "v_wolf_d5_5500_cliff_x_co_ucc_secure__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d5_5500_cliff_x_co_ucc_secure__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_d5_5500_cliff_x_co_ucc_secure__gold"
+    },
+    {
+      "name": "v_wolf_whale_d1_gleif_osha_x_clawback-gold",
+      "title": "v_wolf_whale_d1_gleif_osha_x_clawback__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_whale_d1_gleif_osha_x_clawback__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 28000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_whale_d1_gleif_osha_x_clawback__gold"
+    },
+    {
+      "name": "v_wolf_whale_d4_clawback_x_faa_jets-gold",
+      "title": "v_wolf_whale_d4_clawback_x_faa_jets__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_whale_d4_clawback_x_faa_jets__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 28000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_whale_d4_clawback_x_faa_jets__gold"
+    },
+    {
+      "name": "v_wolf_whale_d8_contract_cla_x_distress-gold",
+      "title": "v_wolf_whale_d8_contract_cla_x_distress__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_whale_d8_contract_cla_x_distress__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 28000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_whale_d8_contract_cla_x_distress__gold"
+    },
+    {
+      "name": "v_wolf_whale_d8_p14_sec_defa_x_contract_cla-gold",
+      "title": "v_wolf_whale_d8_p14_sec_defa_x_contract_cla__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_whale_d8_p14_sec_defa_x_contract_cla__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 28000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_whale_d8_p14_sec_defa_x_contract_cla__gold"
+    },
+    {
+      "name": "v_wolf_whale_d3_doj_fca_x_fac_risk-gold",
+      "title": "v_wolf_whale_d3_doj_fca_x_fac_risk__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_whale_d3_doj_fca_x_fac_risk__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 28000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_whale_d3_doj_fca_x_fac_risk__gold"
+    },
+    {
+      "name": "v_wolf_d6_k_heavy_osha_x_pa_sales_use-gold",
+      "title": "v_wolf_d6_k_heavy_osha_x_pa_sales_use__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d6_k_heavy_osha_x_pa_sales_use__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_d6_k_heavy_osha_x_pa_sales_use__gold"
+    },
+    {
+      "name": "v_wolf_whale_d1_parent_equit_x_contract_cla-gold",
+      "title": "v_wolf_whale_d1_parent_equit_x_contract_cla__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_whale_d1_parent_equit_x_contract_cla__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 28000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_whale_d1_parent_equit_x_contract_cla__gold"
+    },
+    {
+      "name": "v_wolf_whale_d6_pa_sales_use_x_contract_cla-gold",
+      "title": "v_wolf_whale_d6_pa_sales_use_x_contract_cla__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_whale_d6_pa_sales_use_x_contract_cla__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 28000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_whale_d6_pa_sales_use_x_contract_cla__gold"
+    },
+    {
+      "name": "v_wolf_whale_d8_contract_cla_x_high_risk-gold",
+      "title": "v_wolf_whale_d8_contract_cla_x_high_risk__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_whale_d8_contract_cla_x_high_risk__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 28000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_whale_d8_contract_cla_x_high_risk__gold"
+    },
+    {
+      "name": "v_wolf_whale_d8_wa_contracto_x_contract_cla-gold",
+      "title": "v_wolf_whale_d8_wa_contracto_x_contract_cla__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_whale_d8_wa_contracto_x_contract_cla__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 28000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_whale_d8_wa_contracto_x_contract_cla__gold"
+    },
+    {
+      "name": "v_10x_whale_gk_exposure_benchmark-gold",
+      "title": "v_10x_whale_gk_exposure_benchmark__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_10x_whale_gk_exposure_benchmark__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 4800.0,
+      "annual_wire_usd": 28000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_10x_whale_gk_exposure_benchmark__gold"
+    },
+    {
+      "name": "v_10x_whale_pit01_us_listed_issuers-gold",
+      "title": "v_10x_whale_pit01_us_listed_issuers__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_10x_whale_pit01_us_listed_issuers__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 48000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_10x_whale_pit01_us_listed_issuers__gold"
+    },
+    {
+      "name": "v_10x_whale_pit02_global_heavy_issuers-gold",
+      "title": "v_10x_whale_pit02_global_heavy_issuers__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_10x_whale_pit02_global_heavy_issuers__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 48000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_10x_whale_pit02_global_heavy_issuers__gold"
+    },
+    {
+      "name": "v_10x_whale_pit03_fed_defense_pharma-gold",
+      "title": "v_10x_whale_pit03_fed_defense_pharma__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_10x_whale_pit03_fed_defense_pharma__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 48000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_10x_whale_pit03_fed_defense_pharma__gold"
+    },
+    {
+      "name": "v_10x_whale_g7_tier2_supplier_vault-gold",
+      "title": "v_10x_whale_g7_tier2_supplier_vault__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_10x_whale_g7_tier2_supplier_vault__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 36000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_10x_whale_g7_tier2_supplier_vault__gold"
+    },
+    {
+      "name": "v_100x_oseid_open_crosswalk_lite-gold",
+      "title": "v_100x_oseid_open_crosswalk_lite__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_100x_oseid_open_crosswalk_lite__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 680.0,
+      "annual_wire_usd": 25000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_100x_oseid_open_crosswalk_lite__gold"
+    },
+    {
+      "name": "v_100x_whale_delta_sharing_rail-gold",
+      "title": "v_100x_whale_delta_sharing_rail__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_100x_whale_delta_sharing_rail__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 2500.0,
+      "annual_wire_usd": 120000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_100x_whale_delta_sharing_rail__gold"
+    },
+    {
+      "name": "v_100x_whale_litigation_96k_vault-gold",
+      "title": "v_100x_whale_litigation_96k_vault__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_100x_whale_litigation_96k_vault__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 4800.0,
+      "annual_wire_usd": 96000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_100x_whale_litigation_96k_vault__gold"
+    },
+    {
+      "name": "v_100x_whale_oem_whitelabel_kit-gold",
+      "title": "v_100x_whale_oem_whitelabel_kit__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_100x_whale_oem_whitelabel_kit__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 2500.0,
+      "annual_wire_usd": 60000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_100x_whale_oem_whitelabel_kit__gold"
+    },
+    {
+      "name": "v_wolf_op2_phoenix_chameleon_2hop-gold",
+      "title": "v_wolf_op2_phoenix_chameleon_2hop__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_op2_phoenix_chameleon_2hop__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 2980.0,
+      "annual_wire_usd": 36000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_op2_phoenix_chameleon_2hop__gold"
+    },
+    {
+      "name": "v_wolf_op1_bid_protest_10day_sniper-gold",
+      "title": "v_wolf_op1_bid_protest_10day_sniper__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_op1_bid_protest_10day_sniper__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 4800.0,
+      "annual_wire_usd": 48000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_op1_bid_protest_10day_sniper__gold"
+    },
+    {
+      "name": "v_wolf_op3_cmbs_muni_spatial_distress-gold",
+      "title": "v_wolf_op3_cmbs_muni_spatial_distress__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_op3_cmbs_muni_spatial_distress__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 2980.0,
+      "annual_wire_usd": 36000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_op3_cmbs_muni_spatial_distress__gold"
+    },
+    {
+      "name": "v_wolf_op4_t0_state_delta_covenant_oracle-gold",
+      "title": "v_wolf_op4_t0_state_delta_covenant_oracle__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_op4_t0_state_delta_covenant_oracle__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 2500.0,
+      "annual_wire_usd": 48000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_op4_t0_state_delta_covenant_oracle__gold"
+    },
+    {
+      "name": "v_wolf_d7_k_heavy_osha_x_s2_chameleon-gold",
+      "title": "v_wolf_d7_k_heavy_osha_x_s2_chameleon__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d7_k_heavy_osha_x_s2_chameleon__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_d7_k_heavy_osha_x_s2_chameleon__gold"
+    },
+    {
+      "name": "v_wolf_d4_ny_warrants_x_ny_liquor_qu-gold",
+      "title": "v_wolf_d4_ny_warrants_x_ny_liquor_qu__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d4_ny_warrants_x_ny_liquor_qu__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_d4_ny_warrants_x_ny_liquor_qu__gold"
+    },
+    {
+      "name": "v_wolf_d7_s2_chameleon_x_sba_loans-gold",
+      "title": "v_wolf_d7_s2_chameleon_x_sba_loans__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d7_s2_chameleon_x_sba_loans__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_d7_s2_chameleon_x_sba_loans__gold"
+    },
+    {
+      "name": "v_wolf_whale_d5_operators_x_co_ucc_secur-gold",
+      "title": "v_wolf_whale_d5_operators_x_co_ucc_secur__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_whale_d5_operators_x_co_ucc_secur__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 28000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_whale_d5_operators_x_co_ucc_secur__gold"
+    },
+    {
+      "name": "v_wolf_d2_k_heavy_osha_x_5500_cliff-gold",
+      "title": "v_wolf_d2_k_heavy_osha_x_5500_cliff__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d2_k_heavy_osha_x_5500_cliff__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_d2_k_heavy_osha_x_5500_cliff__gold"
+    },
+    {
+      "name": "v_wolf_d5_5500_cliff_x_co_ucc_secur-gold",
+      "title": "v_wolf_d5_5500_cliff_x_co_ucc_secur__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d5_5500_cliff_x_co_ucc_secur__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_d5_5500_cliff_x_co_ucc_secur__gold"
+    },
+    {
+      "name": "v_wolf_b2b2b_ai_rag_groundtruth_shield-gold",
+      "title": "v_wolf_b2b2b_ai_rag_groundtruth_shield__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_b2b2b_ai_rag_groundtruth_shield__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 4800.0,
+      "annual_wire_usd": 120000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_b2b2b_ai_rag_groundtruth_shield__gold"
+    },
+    {
+      "name": "v_wolf_d6_pa_sales_use_x_operators-gold",
+      "title": "v_wolf_d6_pa_sales_use_x_operators__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d6_pa_sales_use_x_operators__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_d6_pa_sales_use_x_operators__gold"
+    },
+    {
+      "name": "v_wolf_d8_wa_contracto_x_msha_pen-gold",
+      "title": "v_wolf_d8_wa_contracto_x_msha_pen__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d8_wa_contracto_x_msha_pen__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_d8_wa_contracto_x_msha_pen__gold"
+    },
+    {
+      "name": "v_wolf_op5a_distressed_hard_asset_ma-gold",
+      "title": "v_wolf_op5a_distressed_hard_asset_ma__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_op5a_distressed_hard_asset_ma__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 3600.0,
+      "annual_wire_usd": 36000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_op5a_distressed_hard_asset_ma__gold"
+    },
+    {
+      "name": "v_wolf_op5b_gc_subsidiary_far_self_hygiene-gold",
+      "title": "v_wolf_op5b_gc_subsidiary_far_self_hygiene__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_op5b_gc_subsidiary_far_self_hygiene__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_op5b_gc_subsidiary_far_self_hygiene__gold"
+    },
+    {
+      "name": "v_wolf_wb13_sec_crossdefault_dark_trigger-gold",
+      "title": "v_wolf_wb13_sec_crossdefault_dark_trigger__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_wb13_sec_crossdefault_dark_trigger__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 4800.0,
+      "annual_wire_usd": 60000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_wb13_sec_crossdefault_dark_trigger__gold"
+    },
+    {
+      "name": "v_wolf_wb14_multitrack_supply_power_dark_graph-gold",
+      "title": "v_wolf_wb14_multitrack_supply_power_dark_graph__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_wb14_multitrack_supply_power_dark_graph__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 3600.0,
+      "annual_wire_usd": 48000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_wb14_multitrack_supply_power_dark_graph__gold"
+    },
+    {
+      "name": "v_wolf_wb15_preforged_20k_legal_dossiers-gold",
+      "title": "v_wolf_wb15_preforged_20k_legal_dossiers__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_wb15_preforged_20k_legal_dossiers__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 2980.0,
+      "annual_wire_usd": 60000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_wb15_preforged_20k_legal_dossiers__gold"
+    },
+    {
+      "name": "v_q2_muni_bond_county_taxbase_erosion-gold",
+      "title": "v_q2_muni_bond_county_taxbase_erosion__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_q2_muni_bond_county_taxbase_erosion__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 3600.0,
+      "annual_wire_usd": 48000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_q2_muni_bond_county_taxbase_erosion__gold"
+    },
+    {
+      "name": "v_q1_safe_harbor_audit_receipt_rail-gold",
+      "title": "v_q1_safe_harbor_audit_receipt_rail__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_q1_safe_harbor_audit_receipt_rail__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 2500.0,
+      "annual_wire_usd": 48000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_q1_safe_harbor_audit_receipt_rail__gold"
+    },
+    {
+      "name": "v_q1_cloud_marketplace_committed_spend_rail-gold",
+      "title": "v_q1_cloud_marketplace_committed_spend_rail__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_q1_cloud_marketplace_committed_spend_rail__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 2500.0,
+      "annual_wire_usd": 120000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_q1_cloud_marketplace_committed_spend_rail__gold"
+    },
+    {
+      "name": "v_q1_eu_jp_mx_csddd_nearshore_contagion-gold",
+      "title": "v_q1_eu_jp_mx_csddd_nearshore_contagion__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_q1_eu_jp_mx_csddd_nearshore_contagion__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 3600.0,
+      "annual_wire_usd": 48000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_q1_eu_jp_mx_csddd_nearshore_contagion__gold"
+    },
+    {
+      "name": "v_q1_positive_capex_zero_violation_whitelist-gold",
+      "title": "v_q1_positive_capex_zero_violation_whitelist__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_q1_positive_capex_zero_violation_whitelist__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 2980.0,
+      "annual_wire_usd": 36000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_q1_positive_capex_zero_violation_whitelist__gold"
+    },
+    {
+      "name": "v_q2_private_credit_covenant_escrow_oracle-gold",
+      "title": "v_q2_private_credit_covenant_escrow_oracle__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_q2_private_credit_covenant_escrow_oracle__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 3600.0,
+      "annual_wire_usd": 60000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_q2_private_credit_covenant_escrow_oracle__gold"
+    },
+    {
+      "name": "v_q2_smart_money_scrutiny_meta_index-gold",
+      "title": "v_q2_smart_money_scrutiny_meta_index__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_q2_smart_money_scrutiny_meta_index__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 4800.0,
+      "annual_wire_usd": 48000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_q2_smart_money_scrutiny_meta_index__gold"
+    },
+    {
+      "name": "v_r1_sec_adv_pe_manager_statutory_bleed-gold",
+      "title": "v_r1_sec_adv_pe_manager_statutory_bleed__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_r1_sec_adv_pe_manager_statutory_bleed__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 3600.0,
+      "annual_wire_usd": 36000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_r1_sec_adv_pe_manager_statutory_bleed__gold"
+    },
+    {
+      "name": "v_r1_lobbying_desperation_statutory_panic-gold",
+      "title": "v_r1_lobbying_desperation_statutory_panic__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_r1_lobbying_desperation_statutory_panic__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 4800.0,
+      "annual_wire_usd": 48000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_r1_lobbying_desperation_statutory_panic__gold"
+    },
+    {
+      "name": "v_r1_sec_formd_private_fundraising_redflags-gold",
+      "title": "v_r1_sec_formd_private_fundraising_redflags__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_r1_sec_formd_private_fundraising_redflags__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 3600.0,
+      "annual_wire_usd": 48000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_r1_sec_formd_private_fundraising_redflags__gold"
+    },
+    {
+      "name": "v_r3_us_macro_real_economy_hard_default_index-gold",
+      "title": "v_r3_us_macro_real_economy_hard_default_index__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_r3_us_macro_real_economy_hard_default_index__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 4800.0,
+      "annual_wire_usd": 72000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_r3_us_macro_real_economy_hard_default_index__gold"
+    },
+    {
+      "name": "v_r2_statutory_domino_hazard_clock-gold",
+      "title": "v_r2_statutory_domino_hazard_clock__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_r2_statutory_domino_hazard_clock__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 4800.0,
+      "annual_wire_usd": 60000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_r2_statutory_domino_hazard_clock__gold"
+    },
+    {
+      "name": "v_r3_ai_power_grid_phantom_megawatts-gold",
+      "title": "v_r3_ai_power_grid_phantom_megawatts__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_r3_ai_power_grid_phantom_megawatts__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 4800.0,
+      "annual_wire_usd": 60000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_r3_ai_power_grid_phantom_megawatts__gold"
+    },
+    {
+      "name": "v_r3_biotech_clinical_stalled_statutory_cliff-gold",
+      "title": "v_r3_biotech_clinical_stalled_statutory_cliff__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_r3_biotech_clinical_stalled_statutory_cliff__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 4800.0,
+      "annual_wire_usd": 54000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_r3_biotech_clinical_stalled_statutory_cliff__gold"
+    },
+    {
+      "name": "v_wolf_whale_d7_s2_chameleon_x_operators-gold",
+      "title": "v_wolf_whale_d7_s2_chameleon_x_operators__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_whale_d7_s2_chameleon_x_operators__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 28000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_whale_d7_s2_chameleon_x_operators__gold"
+    },
+    {
+      "name": "v_wolf_d2_ny_all_filin_x_ny_warrants-gold",
+      "title": "v_wolf_d2_ny_all_filin_x_ny_warrants__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d2_ny_all_filin_x_ny_warrants__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_d2_ny_all_filin_x_ny_warrants__gold"
+    },
+    {
+      "name": "v_wolf_d1_k_heavy_osha_x_parent_equit-gold",
+      "title": "v_wolf_d1_k_heavy_osha_x_parent_equit__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d1_k_heavy_osha_x_parent_equit__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_d1_k_heavy_osha_x_parent_equit__gold"
+    },
+    {
+      "name": "v_wolf_d2_s2_pending_c_x_sba_loans-gold",
+      "title": "v_wolf_d2_s2_pending_c_x_sba_loans__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d2_s2_pending_c_x_sba_loans__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_d2_s2_pending_c_x_sba_loans__gold"
+    }
+  ]
+}
