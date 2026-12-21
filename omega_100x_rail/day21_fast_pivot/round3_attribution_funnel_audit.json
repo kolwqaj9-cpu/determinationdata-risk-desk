@@ -1,0 +1,57 @@
+{
+  "round": 3,
+  "checked_at_utc": "2026-12-21T12:11:15Z",
+  "clicks_entry_to_checkout": 1,
+  "probes_total": 8,
+  "probes_200_or_402": 5,
+  "details": [
+    {
+      "url": "https://determinationdata.com/llms.txt",
+      "status": 200,
+      "bytes_read": 16384,
+      "latency_ms": 1540.1
+    },
+    {
+      "url": "https://determinationdata.com/oracle/2026-W52-T0",
+      "status": 200,
+      "bytes_read": 217,
+      "latency_ms": 1333.3
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/public_hooks/v_wolf_op1_bid_protest_10day_sniper__gold/v_wolf_op1_bid_protest_10day_sniper__gold.bloom",
+      "status": 404,
+      "bytes_read": 0,
+      "latency_ms": 1186.2
+    },
+    {
+      "url": "https://determinationdata.com/checkout/mor?sku=v_wolf_op1_bid_protest_10day_sniper__gold&ref=day21_hook1",
+      "status": 200,
+      "bytes_read": 298,
+      "latency_ms": 1649.7
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/public_hooks/v_wolf_op2_phoenix_chameleon_2hop__gold/v_wolf_op2_phoenix_chameleon_2hop__gold.bloom",
+      "status": 404,
+      "bytes_read": 0,
+      "latency_ms": 1127.9
+    },
+    {
+      "url": "https://determinationdata.com/checkout/mor?sku=v_wolf_op2_phoenix_chameleon_2hop__gold&ref=day21_hook2",
+      "status": 200,
+      "bytes_read": 288,
+      "latency_ms": 2579.9
+    },
+    {
+      "url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/public_hooks/v_r3_us_macro_real_economy_hard_default_index__gold/v_r3_us_macro_real_economy_hard_default_index__gold.bloom",
+      "status": 404,
+      "bytes_read": 0,
+      "latency_ms": 1193.7
+    },
+    {
+      "url": "https://determinationdata.com/checkout/mor?sku=v_r3_us_macro_real_economy_hard_default_index__gold&ref=day21_hook3",
+      "status": 200,
+      "bytes_read": 351,
+      "latency_ms": 1262.4
+    }
+  ]
+}

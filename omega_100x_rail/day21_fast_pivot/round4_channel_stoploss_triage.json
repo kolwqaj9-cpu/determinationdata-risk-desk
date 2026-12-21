@@ -1,0 +1,251 @@
+{
+  "round": 4,
+  "generated_at_utc": "2026-12-21T12:11:15Z",
+  "policy": "Hard stop-loss recommendation (read-only): if Day-21 shows 0 external echoes, freeze PAUSE_IF_NO_ECHO channels and focus 100% on KEEP_LIVE_200 + pre-committed SHA-256 ledger.",
+  "keep_live_200_count": 20,
+  "freeze_zero_live_if_no_echo_count": 46,
+  "top_keep_channels": [
+    {
+      "channel": "cloudflare_r2_open_bucket_index",
+      "live_200": 144,
+      "scheduled": 0,
+      "blocked": 0
+    },
+    {
+      "channel": "croissant_mlcommons_json",
+      "live_200": 144,
+      "scheduled": 0,
+      "blocked": 0
+    },
+    {
+      "channel": "datacite_schema_bundle",
+      "live_200": 144,
+      "scheduled": 0,
+      "blocked": 0
+    },
+    {
+      "channel": "dcat_us_catalog_json",
+      "live_200": 144,
+      "scheduled": 0,
+      "blocked": 0
+    },
+    {
+      "channel": "dify_tool_manifest",
+      "live_200": 144,
+      "scheduled": 0,
+      "blocked": 0
+    },
+    {
+      "channel": "frictionless_datapackage",
+      "live_200": 144,
+      "scheduled": 0,
+      "blocked": 0
+    },
+    {
+      "channel": "github_pages",
+      "live_200": 144,
+      "scheduled": 0,
+      "blocked": 0
+    },
+    {
+      "channel": "github_releases",
+      "live_200": 144,
+      "scheduled": 0,
+      "blocked": 0
+    },
+    {
+      "channel": "glama_mcp_directory",
+      "live_200": 144,
+      "scheduled": 0,
+      "blocked": 0
+    },
+    {
+      "channel": "llms_full_txt_mirror",
+      "live_200": 144,
+      "scheduled": 0,
+      "blocked": 0
+    },
+    {
+      "channel": "llms_txt_directory",
+      "live_200": 144,
+      "scheduled": 0,
+      "blocked": 0
+    },
+    {
+      "channel": "official_mcp_registry",
+      "live_200": 144,
+      "scheduled": 0,
+      "blocked": 0
+    },
+    {
+      "channel": "openrouter_tool_spec",
+      "live_200": 144,
+      "scheduled": 0,
+      "blocked": 0
+    },
+    {
+      "channel": "readthedocs_data_dictionary",
+      "live_200": 144,
+      "scheduled": 0,
+      "blocked": 0
+    },
+    {
+      "channel": "ro_crate_metadata",
+      "live_200": 144,
+      "scheduled": 0,
+      "blocked": 0
+    },
+    {
+      "channel": "schema_org_dataset_jsonld",
+      "live_200": 144,
+      "scheduled": 0,
+      "blocked": 0
+    },
+    {
+      "channel": "smithery_mcp_manifest",
+      "live_200": 144,
+      "scheduled": 0,
+      "blocked": 0
+    },
+    {
+      "channel": "internet_archive_scholar_item",
+      "live_200": 4,
+      "scheduled": 140,
+      "blocked": 0
+    },
+    {
+      "channel": "zenodo_doi",
+      "live_200": 4,
+      "scheduled": 140,
+      "blocked": 0
+    },
+    {
+      "channel": "huggingface_datasets",
+      "live_200": 3,
+      "scheduled": 141,
+      "blocked": 0
+    }
+  ],
+  "freeze_candidates_sample": [
+    {
+      "channel": "ghcr_container_catalog",
+      "live_200": 0,
+      "scheduled": 144,
+      "blocked": 0
+    },
+    {
+      "channel": "github_discussions",
+      "live_200": 0,
+      "scheduled": 144,
+      "blocked": 0
+    },
+    {
+      "channel": "github_gist",
+      "live_200": 0,
+      "scheduled": 144,
+      "blocked": 0
+    },
+    {
+      "channel": "github_packages",
+      "live_200": 0,
+      "scheduled": 144,
+      "blocked": 0
+    },
+    {
+      "channel": "huggingface_spaces_static",
+      "live_200": 0,
+      "scheduled": 144,
+      "blocked": 0
+    },
+    {
+      "channel": "kaggle_datasets",
+      "live_200": 0,
+      "scheduled": 144,
+      "blocked": 0
+    },
+    {
+      "channel": "kaggle_notebooks",
+      "live_200": 0,
+      "scheduled": 144,
+      "blocked": 0
+    },
+    {
+      "channel": "npm_registry",
+      "live_200": 0,
+      "scheduled": 144,
+      "blocked": 0
+    },
+    {
+      "channel": "figshare_articles",
+      "live_200": 0,
+      "scheduled": 63,
+      "blocked": 81
+    },
+    {
+      "channel": "osf_storage_node",
+      "live_200": 0,
+      "scheduled": 63,
+      "blocked": 81
+    },
+    {
+      "channel": "Preset_superset_public_gallery",
+      "live_200": 0,
+      "scheduled": 0,
+      "blocked": 0
+    },
+    {
+      "channel": "awesome_mcp_servers",
+      "live_200": 0,
+      "scheduled": 0,
+      "blocked": 0
+    },
+    {
+      "channel": "awesome_public_datasets",
+      "live_200": 0,
+      "scheduled": 0,
+      "blocked": 0
+    },
+    {
+      "channel": "aws_opendata_registry_pr",
+      "live_200": 0,
+      "scheduled": 0,
+      "blocked": 0
+    },
+    {
+      "channel": "codeberg_releases",
+      "live_200": 0,
+      "scheduled": 0,
+      "blocked": 144
+    },
+    {
+      "channel": "continue_dev_hub",
+      "live_200": 0,
+      "scheduled": 0,
+      "blocked": 0
+    },
+    {
+      "channel": "crates_io_bindings",
+      "live_200": 0,
+      "scheduled": 0,
+      "blocked": 144
+    },
+    {
+      "channel": "cursor_directory_rules",
+      "live_200": 0,
+      "scheduled": 0,
+      "blocked": 0
+    },
+    {
+      "channel": "databricks_marketplace_open",
+      "live_200": 0,
+      "scheduled": 0,
+      "blocked": 0
+    },
+    {
+      "channel": "datarade_provider_profile",
+      "live_200": 0,
+      "scheduled": 0,
+      "blocked": 0
+    }
+  ]
+}

