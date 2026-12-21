@@ -1,10 +1,10 @@
 {
   "schema": "OMEGA_WEEKLY_PAINPOINT_HOOK_ROTATION_V1",
   "epoch_week": "2026-W52",
-  "generated_at": "2026-12-21 14:21:54",
+  "generated_at": "2026-12-21 14:23:55",
   "anti_abandonment_policy": "Weekly rolling pain-point Release & Dataset Card refresh across 66+44 free platforms (never static v0.1.0)",
   "tier_routing_counts": {
-    "S_TIER_FULL_110_PUSH": 47,
+    "S_TIER_FULL_110_PUSH": 50,
     "A_TIER_CORE_66_DRIP": 48,
     "B_TIER_LLMS_M2M402_HEAT_GATED": 45,
     "B_TO_S_AUTO_PROMOTED_BY_402_HEAT": 0
@@ -17,21 +17,6 @@
     "zero_moisture_separate_manifest_canary_watermark": true
   },
   "featured_weekly_painpoint_releases": [
-    {
-      "sku_id": "v_q2_private_credit_covenant_escrow_oracle__gold",
-      "checkout_card_url": "https://determinationdata.com/checkout/mor?sku=v_q2_private_credit_covenant_escrow_oracle__gold",
-      "upsell_hook": "100% of first corporate-card slice credited toward $4,800 quarterly or $24k-$96k annual offline .duckdb vault within 30 days"
-    },
-    {
-      "sku_id": "v_q2_smart_money_scrutiny_meta_index__gold",
-      "checkout_card_url": "https://determinationdata.com/checkout/mor?sku=v_q2_smart_money_scrutiny_meta_index__gold",
-      "upsell_hook": "100% of first corporate-card slice credited toward $4,800 quarterly or $24k-$96k annual offline .duckdb vault within 30 days"
-    },
-    {
-      "sku_id": "v_r1_sec_adv_pe_manager_statutory_bleed__gold",
-      "checkout_card_url": "https://determinationdata.com/checkout/mor?sku=v_r1_sec_adv_pe_manager_statutory_bleed__gold",
-      "upsell_hook": "100% of first corporate-card slice credited toward $4,800 quarterly or $24k-$96k annual offline .duckdb vault within 30 days"
-    },
     {
       "sku_id": "v_r1_lobbying_desperation_statutory_panic__gold",
       "checkout_card_url": "https://determinationdata.com/checkout/mor?sku=v_r1_lobbying_desperation_statutory_panic__gold",
@@ -75,6 +60,21 @@
     {
       "sku_id": "v_meta_op7_statutory_acceleration_2nd_deriv__gold",
       "checkout_card_url": "https://determinationdata.com/checkout/mor?sku=v_meta_op7_statutory_acceleration_2nd_deriv__gold",
+      "upsell_hook": "100% of first corporate-card slice credited toward $4,800 quarterly or $24k-$96k annual offline .duckdb vault within 30 days"
+    },
+    {
+      "sku_id": "v_x03_corporate_unclaimed_escheatment_arbitrage__gold",
+      "checkout_card_url": "https://determinationdata.com/checkout/mor?sku=v_x03_corporate_unclaimed_escheatment_arbitrage__gold",
+      "upsell_hook": "100% of first corporate-card slice credited toward $4,800 quarterly or $24k-$96k annual offline .duckdb vault within 30 days"
+    },
+    {
+      "sku_id": "v_sov_uk_ea_intl_sanction_x_canada_procurement__gold",
+      "checkout_card_url": "https://determinationdata.com/checkout/mor?sku=v_sov_uk_ea_intl_sanction_x_canada_procurement__gold",
+      "upsell_hook": "100% of first corporate-card slice credited toward $4,800 quarterly or $24k-$96k annual offline .duckdb vault within 30 days"
+    },
+    {
+      "sku_id": "v_x08_us_ca_gov_enterprise_pricing_disparity__gold",
+      "checkout_card_url": "https://determinationdata.com/checkout/mor?sku=v_x08_us_ca_gov_enterprise_pricing_disparity__gold",
       "upsell_hook": "100% of first corporate-card slice credited toward $4,800 quarterly or $24k-$96k annual offline .duckdb vault within 30 days"
     }
   ]
