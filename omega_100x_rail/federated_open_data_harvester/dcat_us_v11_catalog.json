@@ -3,8 +3,8 @@
   "@id": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/omega_100x_rail/federated_open_data_harvester/dcat_us_v11_catalog.json",
   "@type": "dcat:Catalog",
   "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
-  "generated_at": "2026-12-21 12:53:05",
-  "total_datasets_indexed": 138,
+  "generated_at": "2026-12-21 14:22:12",
+  "total_datasets_indexed": 143,
   "dataset": [
     {
       "@type": "dcat:Dataset",
@@ -3315,6 +3315,126 @@
           "@type": "dcat:Distribution",
           "mediaType": "application/vnd.apache.parquet",
           "accessURL": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d2_s2_pending_c_x_sba_loans__gold"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "v_meta_op6_tri_agency_systemic_singularity__gold",
+      "title": "Strata Statutory Clearinghouse \u2014 v_meta_op6_tri_agency_systemic_singularity__gold",
+      "description": "Zero-PII commercial corporate statutory cross-registry dataset (v_meta_op6_tri_agency_systemic_singularity__gold). Local OMGBLM57 zero-knowledge Bloom filter + >=95-day lagged sample Parquet.",
+      "accessLevel": "public",
+      "license": "https://determinationdata.com/oem.html",
+      "publisher": {
+        "@type": "org:Organization",
+        "name": "Strata Data LLC (Determination Data)"
+      },
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/json",
+          "accessURL": "https://determinationdata.com/checkout/mor?sku=v_meta_op6_tri_agency_systemic_singularity__gold"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "accessURL": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_meta_op6_tri_agency_systemic_singularity__gold"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "v_meta_op7_statutory_acceleration_2nd_deriv__gold",
+      "title": "Strata Statutory Clearinghouse \u2014 v_meta_op7_statutory_acceleration_2nd_deriv__gold",
+      "description": "Zero-PII commercial corporate statutory cross-registry dataset (v_meta_op7_statutory_acceleration_2nd_deriv__gold). Local OMGBLM57 zero-knowledge Bloom filter + >=95-day lagged sample Parquet.",
+      "accessLevel": "public",
+      "license": "https://determinationdata.com/oem.html",
+      "publisher": {
+        "@type": "org:Organization",
+        "name": "Strata Data LLC (Determination Data)"
+      },
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/json",
+          "accessURL": "https://determinationdata.com/checkout/mor?sku=v_meta_op7_statutory_acceleration_2nd_deriv__gold"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "accessURL": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_meta_op7_statutory_acceleration_2nd_deriv__gold"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "v_x03_corporate_unclaimed_escheatment_arbitrage__gold",
+      "title": "Strata Statutory Clearinghouse \u2014 v_x03_corporate_unclaimed_escheatment_arbitrage__gold",
+      "description": "Zero-PII commercial corporate statutory cross-registry dataset (v_x03_corporate_unclaimed_escheatment_arbitrage__gold). Local OMGBLM57 zero-knowledge Bloom filter + >=95-day lagged sample Parquet.",
+      "accessLevel": "public",
+      "license": "https://determinationdata.com/oem.html",
+      "publisher": {
+        "@type": "org:Organization",
+        "name": "Strata Data LLC (Determination Data)"
+      },
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/json",
+          "accessURL": "https://determinationdata.com/checkout/mor?sku=v_x03_corporate_unclaimed_escheatment_arbitrage__gold"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "accessURL": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_x03_corporate_unclaimed_escheatment_arbitrage__gold"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "v_sov_uk_ea_intl_sanction_x_canada_procurement__gold",
+      "title": "Strata Statutory Clearinghouse \u2014 v_sov_uk_ea_intl_sanction_x_canada_procurement__gold",
+      "description": "Zero-PII commercial corporate statutory cross-registry dataset (v_sov_uk_ea_intl_sanction_x_canada_procurement__gold). Local OMGBLM57 zero-knowledge Bloom filter + >=95-day lagged sample Parquet.",
+      "accessLevel": "public",
+      "license": "https://determinationdata.com/oem.html",
+      "publisher": {
+        "@type": "org:Organization",
+        "name": "Strata Data LLC (Determination Data)"
+      },
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/json",
+          "accessURL": "https://determinationdata.com/checkout/mor?sku=v_sov_uk_ea_intl_sanction_x_canada_procurement__gold"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "accessURL": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_sov_uk_ea_intl_sanction_x_canada_procurement__gold"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "v_x08_us_ca_gov_enterprise_pricing_disparity__gold",
+      "title": "Strata Statutory Clearinghouse \u2014 v_x08_us_ca_gov_enterprise_pricing_disparity__gold",
+      "description": "Zero-PII commercial corporate statutory cross-registry dataset (v_x08_us_ca_gov_enterprise_pricing_disparity__gold). Local OMGBLM57 zero-knowledge Bloom filter + >=95-day lagged sample Parquet.",
+      "accessLevel": "public",
+      "license": "https://determinationdata.com/oem.html",
+      "publisher": {
+        "@type": "org:Organization",
+        "name": "Strata Data LLC (Determination Data)"
+      },
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/json",
+          "accessURL": "https://determinationdata.com/checkout/mor?sku=v_x08_us_ca_gov_enterprise_pricing_disparity__gold"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "accessURL": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_x08_us_ca_gov_enterprise_pricing_disparity__gold"
         }
       ]
     }

@@ -3,7 +3,7 @@
   "name": "strata-omega-global-statutory-clearinghouse-catalog",
   "title": "Strata Data LLC \u2014 Global Commercial Corporate Statutory Risk & OSEID Clearinghouse Catalog",
   "homepage": "https://determinationdata.com",
-  "total_resources": 138,
+  "total_resources": 143,
   "resources": [
     {
       "name": "sku_a32_r4033_csw",
@@ -1246,6 +1246,51 @@
       "card_price_usd": 1980.0,
       "annual_wire_usd": 24000.0,
       "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_d2_s2_pending_c_x_sba_loans__gold"
+    },
+    {
+      "name": "v_meta_op6_tri_agency_systemic_singularity-gold",
+      "title": "v_meta_op6_tri_agency_systemic_singularity__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_meta_op6_tri_agency_systemic_singularity__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 4800.0,
+      "annual_wire_usd": 60000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_meta_op6_tri_agency_systemic_singularity__gold"
+    },
+    {
+      "name": "v_meta_op7_statutory_acceleration_2nd_deriv-gold",
+      "title": "v_meta_op7_statutory_acceleration_2nd_deriv__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_meta_op7_statutory_acceleration_2nd_deriv__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 3600.0,
+      "annual_wire_usd": 48000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_meta_op7_statutory_acceleration_2nd_deriv__gold"
+    },
+    {
+      "name": "v_x03_corporate_unclaimed_escheatment_arbitrage-gold",
+      "title": "v_x03_corporate_unclaimed_escheatment_arbitrage__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_x03_corporate_unclaimed_escheatment_arbitrage__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 2480.0,
+      "annual_wire_usd": 42000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_x03_corporate_unclaimed_escheatment_arbitrage__gold"
+    },
+    {
+      "name": "v_sov_uk_ea_intl_sanction_x_canada_procurement-gold",
+      "title": "v_sov_uk_ea_intl_sanction_x_canada_procurement__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_sov_uk_ea_intl_sanction_x_canada_procurement__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 2480.0,
+      "annual_wire_usd": 48000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_sov_uk_ea_intl_sanction_x_canada_procurement__gold"
+    },
+    {
+      "name": "v_x08_us_ca_gov_enterprise_pricing_disparity-gold",
+      "title": "v_x08_us_ca_gov_enterprise_pricing_disparity__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_x08_us_ca_gov_enterprise_pricing_disparity__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 36000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_x08_us_ca_gov_enterprise_pricing_disparity__gold"
     }
   ]
 }
