@@ -1,0 +1,135 @@
+{
+  "schema": "OMEGA_INCREMENTAL_DIFF_MANIFEST_V1",
+  "epoch": "2026-W52",
+  "generated_at_utc": "2026-12-21T11:26:46Z",
+  "previous_catalog_count": 117,
+  "current_catalog_count": 144,
+  "net_added_skus_this_epoch": 27,
+  "latest_delta_skus": [
+    {
+      "sku_id": "v_wolf_d3_k_heavy_osha_x_s1_paca_cbp__gold",
+      "title": "v_wolf_d3_k_heavy_osha_x_s1_paca_cbp__gold",
+      "card_price_usd": 1980,
+      "wire_price_usd": 24000,
+      "checkout_url": "https://determinationdata.com/checkout/mor?sku=v_wolf_d3_k_heavy_osha_x_s1_paca_cbp__gold&ref=diff_manifest",
+      "bloom_raw_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/public_hooks/v_wolf_d3_k_heavy_osha_x_s1_paca_cbp__gold/v_wolf_d3_k_heavy_osha_x_s1_paca_cbp__gold.bloom"
+    },
+    {
+      "sku_id": "v_sov_uk_ea_intl_sanction_x_canada_procurement__gold",
+      "title": "v_sov_uk_ea_intl_sanction_x_canada_procurement__gold",
+      "card_price_usd": 2480,
+      "wire_price_usd": 48000,
+      "checkout_url": "https://determinationdata.com/checkout/mor?sku=v_sov_uk_ea_intl_sanction_x_canada_procurement__gold&ref=diff_manifest",
+      "bloom_raw_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/public_hooks/v_sov_uk_ea_intl_sanction_x_canada_procurement__gold/v_sov_uk_ea_intl_sanction_x_canada_procurement__gold.bloom"
+    },
+    {
+      "sku_id": "v_x03_corporate_unclaimed_escheatment_arbitrage__gold",
+      "title": "v_x03_corporate_unclaimed_escheatment_arbitrage__gold",
+      "card_price_usd": 2480,
+      "wire_price_usd": 42000,
+      "checkout_url": "https://determinationdata.com/checkout/mor?sku=v_x03_corporate_unclaimed_escheatment_arbitrage__gold&ref=diff_manifest",
+      "bloom_raw_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/public_hooks/v_x03_corporate_unclaimed_escheatment_arbitrage__gold/v_x03_corporate_unclaimed_escheatment_arbitrage__gold.bloom"
+    },
+    {
+      "sku_id": "v_x08_us_ca_gov_enterprise_pricing_disparity__gold",
+      "title": "v_x08_us_ca_gov_enterprise_pricing_disparity__gold",
+      "card_price_usd": 1980,
+      "wire_price_usd": 36000,
+      "checkout_url": "https://determinationdata.com/checkout/mor?sku=v_x08_us_ca_gov_enterprise_pricing_disparity__gold&ref=diff_manifest",
+      "bloom_raw_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/public_hooks/v_x08_us_ca_gov_enterprise_pricing_disparity__gold/v_x08_us_ca_gov_enterprise_pricing_disparity__gold.bloom"
+    },
+    {
+      "sku_id": "v_meta_op6_tri_agency_systemic_singularity__gold",
+      "title": "v_meta_op6_tri_agency_systemic_singularity__gold",
+      "card_price_usd": 4800,
+      "wire_price_usd": 60000,
+      "checkout_url": "https://determinationdata.com/checkout/mor?sku=v_meta_op6_tri_agency_systemic_singularity__gold&ref=diff_manifest",
+      "bloom_raw_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/public_hooks/v_meta_op6_tri_agency_systemic_singularity__gold/v_meta_op6_tri_agency_systemic_singularity__gold.bloom"
+    },
+    {
+      "sku_id": "v_meta_op7_statutory_acceleration_2nd_deriv__gold",
+      "title": "v_meta_op7_statutory_acceleration_2nd_deriv__gold",
+      "card_price_usd": 3600,
+      "wire_price_usd": 48000,
+      "checkout_url": "https://determinationdata.com/checkout/mor?sku=v_meta_op7_statutory_acceleration_2nd_deriv__gold&ref=diff_manifest",
+      "bloom_raw_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/public_hooks/v_meta_op7_statutory_acceleration_2nd_deriv__gold/v_meta_op7_statutory_acceleration_2nd_deriv__gold.bloom"
+    },
+    {
+      "sku_id": "v_wolf_whale_d7_s2_chameleon_x_operators__gold",
+      "title": "v_wolf_whale_d7_s2_chameleon_x_operators__gold",
+      "card_price_usd": 1980,
+      "wire_price_usd": 28000,
+      "checkout_url": "https://determinationdata.com/checkout/mor?sku=v_wolf_whale_d7_s2_chameleon_x_operators__gold&ref=diff_manifest",
+      "bloom_raw_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/public_hooks/v_wolf_whale_d7_s2_chameleon_x_operators__gold/v_wolf_whale_d7_s2_chameleon_x_operators__gold.bloom"
+    },
+    {
+      "sku_id": "v_wolf_d1_k_heavy_osha_x_parent_equit__gold",
+      "title": "v_wolf_d1_k_heavy_osha_x_parent_equit__gold",
+      "card_price_usd": 1980,
+      "wire_price_usd": 24000,
+      "checkout_url": "https://determinationdata.com/checkout/mor?sku=v_wolf_d1_k_heavy_osha_x_parent_equit__gold&ref=diff_manifest",
+      "bloom_raw_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/public_hooks/v_wolf_d1_k_heavy_osha_x_parent_equit__gold/v_wolf_d1_k_heavy_osha_x_parent_equit__gold.bloom"
+    },
+    {
+      "sku_id": "v_wolf_d2_ny_all_filin_x_ny_warrants__gold",
+      "title": "v_wolf_d2_ny_all_filin_x_ny_warrants__gold",
+      "card_price_usd": 1980,
+      "wire_price_usd": 24000,
+      "checkout_url": "https://determinationdata.com/checkout/mor?sku=v_wolf_d2_ny_all_filin_x_ny_warrants__gold&ref=diff_manifest",
+      "bloom_raw_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/public_hooks/v_wolf_d2_ny_all_filin_x_ny_warrants__gold/v_wolf_d2_ny_all_filin_x_ny_warrants__gold.bloom"
+    },
+    {
+      "sku_id": "v_wolf_d2_s2_pending_c_x_sba_loans__gold",
+      "title": "v_wolf_d2_s2_pending_c_x_sba_loans__gold",
+      "card_price_usd": 1980,
+      "wire_price_usd": 24000,
+      "checkout_url": "https://determinationdata.com/checkout/mor?sku=v_wolf_d2_s2_pending_c_x_sba_loans__gold&ref=diff_manifest",
+      "bloom_raw_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/public_hooks/v_wolf_d2_s2_pending_c_x_sba_loans__gold/v_wolf_d2_s2_pending_c_x_sba_loans__gold.bloom"
+    },
+    {
+      "sku_id": "v_r3_us_macro_real_economy_hard_default_index__gold",
+      "title": "v_r3_us_macro_real_economy_hard_default_index__gold",
+      "card_price_usd": 4800,
+      "wire_price_usd": 72000,
+      "checkout_url": "https://determinationdata.com/checkout/mor?sku=v_r3_us_macro_real_economy_hard_default_index__gold&ref=diff_manifest",
+      "bloom_raw_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/public_hooks/v_r3_us_macro_real_economy_hard_default_index__gold/v_r3_us_macro_real_economy_hard_default_index__gold.bloom"
+    },
+    {
+      "sku_id": "v_r2_statutory_domino_hazard_clock__gold",
+      "title": "v_r2_statutory_domino_hazard_clock__gold",
+      "card_price_usd": 4800,
+      "wire_price_usd": 60000,
+      "checkout_url": "https://determinationdata.com/checkout/mor?sku=v_r2_statutory_domino_hazard_clock__gold&ref=diff_manifest",
+      "bloom_raw_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/public_hooks/v_r2_statutory_domino_hazard_clock__gold/v_r2_statutory_domino_hazard_clock__gold.bloom"
+    },
+    {
+      "sku_id": "v_r3_ai_power_grid_phantom_megawatts__gold",
+      "title": "v_r3_ai_power_grid_phantom_megawatts__gold",
+      "card_price_usd": 4800,
+      "wire_price_usd": 60000,
+      "checkout_url": "https://determinationdata.com/checkout/mor?sku=v_r3_ai_power_grid_phantom_megawatts__gold&ref=diff_manifest",
+      "bloom_raw_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/public_hooks/v_r3_ai_power_grid_phantom_megawatts__gold/v_r3_ai_power_grid_phantom_megawatts__gold.bloom"
+    },
+    {
+      "sku_id": "v_r3_biotech_clinical_stalled_statutory_cliff__gold",
+      "title": "v_r3_biotech_clinical_stalled_statutory_cliff__gold",
+      "card_price_usd": 4800,
+      "wire_price_usd": 54000,
+      "checkout_url": "https://determinationdata.com/checkout/mor?sku=v_r3_biotech_clinical_stalled_statutory_cliff__gold&ref=diff_manifest",
+      "bloom_raw_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/public_hooks/v_r3_biotech_clinical_stalled_statutory_cliff__gold/v_r3_biotech_clinical_stalled_statutory_cliff__gold.bloom"
+    },
+    {
+      "sku_id": "v_r1_sec_formd_private_fundraising_redflags__gold",
+      "title": "v_r1_sec_formd_private_fundraising_redflags__gold",
+      "card_price_usd": 3600,
+      "wire_price_usd": 48000,
+      "checkout_url": "https://determinationdata.com/checkout/mor?sku=v_r1_sec_formd_private_fundraising_redflags__gold&ref=diff_manifest",
+      "bloom_raw_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/public_hooks/v_r1_sec_formd_private_fundraising_redflags__gold/v_r1_sec_formd_private_fundraising_redflags__gold.bloom"
+    }
+  ],
+  "action_trigger_micro_streams": {
+    "just_changed_t0_oracle": "https://determinationdata.com/oracle/2026-W52-T0",
+    "entering_30d_insurance_cancel_window_corridors": 25,
+    "newly_tombstoned_rules_count": 2
+  }
+}

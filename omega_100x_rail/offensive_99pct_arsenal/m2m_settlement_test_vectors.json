@@ -1,0 +1,29 @@
+{
+  "schema": "OMEGA_M2M_HTTP402_AND_WIRE_SETTLEMENT_COMPATIBILITY_VECTORS_V1",
+  "purpose": "Pre-procurement finance, ERP, and AI-Agent billing compatibility verification without sales meetings.",
+  "http_402_challenge_response_example": {
+    "endpoint": "https://determinationdata.com/v1/m2m/dossier?oseid=OSEID-US-SAMPLE001&sku=v_r3_us_macro_real_economy_hard_default_index__gold",
+    "expected_unauthenticated_status": 402,
+    "machine_parsable_headers": [
+      "X-Payment-Required: true",
+      "X-Topup-MoR-URL",
+      "X-Wire-Memo-Template"
+    ],
+    "metered_plans_usd": {
+      "monthly": 2500,
+      "quarterly": 7500,
+      "annual": 25000
+    }
+  },
+  "idempotent_webhook_and_invoice_fields": {
+    "idempotency_key_format": "SHA256(order_id || ':' || sku_id || ':' || settled_epoch_day)",
+    "vendor_legal_entity": "Strata Data LLC (Statutory Desk)",
+    "delivery_artifact_formats": [
+      "OMGBLM57 (.bloom, 8208B)",
+      "Apache Parquet (ZSTD)",
+      "Air-Gapped DuckDB (.duckdb)",
+      "HMAC-SHA256 Oracle JSON"
+    ],
+    "zero_macro_security_attestation": "Zero VBA/Excel macros, zero executables required, pure read-only columnar files."
+  }
+}

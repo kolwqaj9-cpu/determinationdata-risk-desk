@@ -1,0 +1,164 @@
+{
+  "schema": "OMEGA_99PCT_OFFENSIVE_PORTFOLIO_AND_BUNDLING_SHELF_V1",
+  "generated_at_utc": "2026-12-21T11:26:46Z",
+  "1_positive_vs_negative_hedge_pairs": [
+    {
+      "bundle_id": "HEDGE-PAIR-01-PROCUREMENT-SNIPER-PLUS-CLEAN-REPLACEMENT",
+      "title": "Federal/Cross-Border Disqualification Red-Light Vault + Isolated Dim-5 Verified Zero-Redlight Replacement Counterparty Whitelist",
+      "negative_leg_sku": "v_wolf_op1_bid_protest_10day_sniper__gold",
+      "positive_counterfactual_leg": "ISO5::DIM5_COUNTERFACTUAL_CLEAN (613 verified 9-track zero-violation active commercial contractors)",
+      "buyer_value_unlock": "Eliminates toxic incumbent AND immediately supplies pre-vetted compliant replacement vendors from the 3-5x larger procurement sourcing budget.",
+      "bundle_annual_wire_usd": 68000,
+      "wire_memo": "AWX-ORD-HEDGE_PAIR_01_PROCUREMENT"
+    },
+    {
+      "bundle_id": "HEDGE-PAIR-02-DOMINO-HAZARD-PLUS-ACTUARIAL-BASELINE",
+      "title": "294-Day Statutory Domino Contagion Clock + Isolated Dim-2 Multi-Year Actuarial Survival & Topological SPOF Parameter Suite",
+      "negative_leg_sku": "v_r2_statutory_domino_hazard_clock__gold",
+      "positive_counterfactual_leg": "ISO5::DIM2_ORTHO_VEINS (2 fitted survival hazard curves + 80 topological SPOF hubs)",
+      "buyer_value_unlock": "Pairs point-in-time entity warning chains with calibrated survival distribution parameters for reinsurance & private-credit stress testing.",
+      "bundle_annual_wire_usd": 78000,
+      "wire_memo": "AWX-ORD-HEDGE_PAIR_02_ACTUARIAL"
+    },
+    {
+      "bundle_id": "HEDGE-PAIR-03-CMBS-DISTRESSED-MA-PLUS-CAPEX-WHITELIST",
+      "title": "Distressed Hard-Asset M&A / CMBS Industrial Corridor Radar + Positive-CapEx Zero-Violation Expansion Whitelist",
+      "negative_leg_sku": "v_wolf_op5a_distressed_hard_asset_ma__gold",
+      "positive_counterfactual_leg": "omega_100x_rail/positive_capex_clean_whitelist",
+      "buyer_value_unlock": "Simultaneous long/short capital allocation pair for Special Situations PE & commercial credit origination.",
+      "bundle_annual_wire_usd": 64000,
+      "wire_memo": "AWX-ORD-HEDGE_PAIR_03_CAPITAL_ALLOC"
+    }
+  ],
+  "2_three_step_modular_upgrade_ladder": {
+    "step_1_free_30s_sandbox": "Download 8,208-byte OMGBLM57 .bloom + run zero_install_30s_verifier.py locally ($0, 0 bytes uploaded)",
+    "step_2_low_friction_card_or_402_stream": "Self-serve $680-$4,800 corporate-card slice or $2,500/mo HTTP-402 M2M token + atom.xml delta stream (100% credited toward Step 3 within 30 days)",
+    "step_3_flagship_airgapped_cartridge": "Full $28,000-$96,000/yr offline .duckdb vault or $120,000/yr Delta Sharing warehouse mirror"
+  },
+  "3_cross_window_timeline_audit_bundle": {
+    "bundle_id": "TIMELINE-EVIDENCE-TRINITY-2026W52",
+    "components": [
+      "precommitted_predictions_2026W52.json (Pre-event SHA-256 timestamped claims)",
+      "deprecation_and_recomputation_consistency.json (Tombstone log + 0.0% PIT drift proof)",
+      "https://determinationdata.com/oracle/2026-W52-T0 (Live HMAC-SHA256 Merkle settlement receipt)"
+    ],
+    "target_desk": "External Audit Sign-Off, Litigation Finance & Institutional Risk Committees ($54,000/yr)"
+  },
+  "4_hub_and_spoke_1_to_4_discovery_graph": [
+    {
+      "flagship_hub_sku": "v_100x_whale_delta_sharing_rail__gold",
+      "flagship_wire_usd": 120000,
+      "checkout_url": "https://determinationdata.com/checkout/mor?sku=v_100x_whale_delta_sharing_rail__gold&ref=hub_spoke",
+      "linked_sub_slices_4": [
+        "v_r2_statutory_domino_hazard_clock__gold",
+        "v_r3_ai_power_grid_phantom_megawatts__gold",
+        "v_wolf_wb13_sec_crossdefault_dark_trigger__gold",
+        "v_wolf_wb15_preforged_20k_legal_dossiers__gold"
+      ]
+    },
+    {
+      "flagship_hub_sku": "v_q1_cloud_marketplace_committed_spend_rail__gold",
+      "flagship_wire_usd": 120000,
+      "checkout_url": "https://determinationdata.com/checkout/mor?sku=v_q1_cloud_marketplace_committed_spend_rail__gold&ref=hub_spoke",
+      "linked_sub_slices_4": [
+        "v_r3_biotech_clinical_stalled_statutory_cliff__gold",
+        "v_10x_whale_pit01_us_listed_issuers__gold",
+        "v_10x_whale_pit02_global_heavy_issuers__gold",
+        "v_10x_whale_pit03_fed_defense_pharma__gold"
+      ]
+    },
+    {
+      "flagship_hub_sku": "v_wolf_b2b2b_ai_rag_groundtruth_shield__gold",
+      "flagship_wire_usd": 120000,
+      "checkout_url": "https://determinationdata.com/checkout/mor?sku=v_wolf_b2b2b_ai_rag_groundtruth_shield__gold&ref=hub_spoke",
+      "linked_sub_slices_4": [
+        "v_meta_op7_statutory_acceleration_2nd_deriv__gold",
+        "v_q1_eu_jp_mx_csddd_nearshore_contagion__gold",
+        "v_q1_safe_harbor_audit_receipt_rail__gold",
+        "v_q2_muni_bond_county_taxbase_erosion__gold"
+      ]
+    },
+    {
+      "flagship_hub_sku": "v_100x_whale_litigation_96k_vault__gold",
+      "flagship_wire_usd": 96000,
+      "checkout_url": "https://determinationdata.com/checkout/mor?sku=v_100x_whale_litigation_96k_vault__gold&ref=hub_spoke",
+      "linked_sub_slices_4": [
+        "v_q2_smart_money_scrutiny_meta_index__gold",
+        "v_r1_lobbying_desperation_statutory_panic__gold",
+        "v_r1_sec_formd_private_fundraising_redflags__gold",
+        "v_sov_uk_ea_intl_sanction_x_canada_procurement__gold"
+      ]
+    },
+    {
+      "flagship_hub_sku": "v_r3_us_macro_real_economy_hard_default_index__gold",
+      "flagship_wire_usd": 72000,
+      "checkout_url": "https://determinationdata.com/checkout/mor?sku=v_r3_us_macro_real_economy_hard_default_index__gold&ref=hub_spoke",
+      "linked_sub_slices_4": [
+        "v_wolf_op1_bid_protest_10day_sniper__gold",
+        "v_wolf_op4_t0_state_delta_covenant_oracle__gold",
+        "v_wolf_wb14_multitrack_supply_power_dark_graph__gold",
+        "v_x03_corporate_unclaimed_escheatment_arbitrage__gold"
+      ]
+    },
+    {
+      "flagship_hub_sku": "v_100x_whale_oem_whitelabel_kit__gold",
+      "flagship_wire_usd": 60000,
+      "checkout_url": "https://determinationdata.com/checkout/mor?sku=v_100x_whale_oem_whitelabel_kit__gold&ref=hub_spoke",
+      "linked_sub_slices_4": [
+        "v_10x_whale_g7_tier2_supplier_vault__gold",
+        "v_q1_positive_capex_zero_violation_whitelist__gold",
+        "v_r1_sec_adv_pe_manager_statutory_bleed__gold",
+        "v_wolf_op2_phoenix_chameleon_2hop__gold"
+      ]
+    },
+    {
+      "flagship_hub_sku": "v_meta_op6_tri_agency_systemic_singularity__gold",
+      "flagship_wire_usd": 60000,
+      "checkout_url": "https://determinationdata.com/checkout/mor?sku=v_meta_op6_tri_agency_systemic_singularity__gold&ref=hub_spoke",
+      "linked_sub_slices_4": [
+        "v_wolf_op3_cmbs_muni_spatial_distress__gold",
+        "v_wolf_op5a_distressed_hard_asset_ma__gold",
+        "v_x08_us_ca_gov_enterprise_pricing_disparity__gold",
+        "v_10x_whale_gk_exposure_benchmark__gold"
+      ]
+    },
+    {
+      "flagship_hub_sku": "v_q2_private_credit_covenant_escrow_oracle__gold",
+      "flagship_wire_usd": 60000,
+      "checkout_url": "https://determinationdata.com/checkout/mor?sku=v_q2_private_credit_covenant_escrow_oracle__gold&ref=hub_spoke",
+      "linked_sub_slices_4": [
+        "v_wolf_whale_d1_gleif_osha_x_clawback__gold",
+        "v_wolf_whale_d1_parent_equit_x_contract_cla__gold",
+        "v_wolf_whale_d3_doj_fca_x_fac_risk__gold",
+        "v_wolf_whale_d4_clawback_x_faa_jets__gold"
+      ]
+    }
+  ],
+  "5_seasonal_audit_calendar_subscription_combos": [
+    {
+      "combo_id": "CALENDAR-Q1-ANNUAL-AUDIT-AND-10K-SEASON",
+      "window": "Jan 1 - Mar 31 Annual Audit & FAR Group Hygiene Window",
+      "included_skus": [
+        "v_wolf_op5b_gc_subsidiary_far_self_hygiene__gold",
+        "v_r1_sec_formd_private_fundraising_redflags__gold",
+        "v_r1_sec_adv_pe_manager_statutory_bleed__gold"
+      ],
+      "annual_seat_usd": 72000
+    },
+    {
+      "combo_id": "CALENDAR-Q3-FED-FISCAL-YEAREND-BID-SNIPER",
+      "window": "Jul 1 - Sep 30 US/CA Federal Fiscal Year-End Award & Bid-Protest Surge",
+      "included_skus": [
+        "v_wolf_op1_bid_protest_10day_sniper__gold",
+        "v_x08_us_ca_gov_enterprise_pricing_disparity__gold",
+        "v_sov_uk_ea_intl_sanction_x_canada_procurement__gold"
+      ],
+      "annual_seat_usd": 84000
+    }
+  ],
+  "6_role_specific_entry_slices": {
+    "role_compliance_and_gc": "procurement_approval_and_legacy_comparison.md",
+    "role_quant_and_actuarial": "precommitted_predictions_2026W52.json",
+    "role_sourcing_and_cfo": "m2m_settlement_test_vectors.json"
+  }
+}

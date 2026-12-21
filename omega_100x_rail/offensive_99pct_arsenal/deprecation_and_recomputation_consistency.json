@@ -1,0 +1,58 @@
+{
+  "schema": "OMEGA_DEPRECATION_CONSISTENCY_AND_CONTRACT_SNAPSHOT_V1",
+  "sealed_at_utc": "2026-12-21T11:26:46Z",
+  "frozen_benchmark_release_anchor": {
+    "release_tag": "OMEGA-STATUTORY-BASELINE-2026Q4-W52",
+    "lag_floor_cutoff_date": "2026-09-14",
+    "active_catalog_skus": 144,
+    "oseid_crosswalk_standard": "https://determinationdata.com/llms.txt"
+  },
+  "deprecation_and_tombstone_ledger": [
+    {
+      "tombstone_id": "TOMB-2026W51-SBA-GROSS-LOAN-WATER",
+      "deprecated_at_utc": "2026-12-19T00:00:00Z",
+      "reason": "Hard zero-moisture purge: SBA gross loan approval principals & boolean flag counts permanently excluded from statutory penalty denominators; only verified charge-offs/clawbacks retained.",
+      "replacement_standard": "ZERO_MOISTURE_PURE_STATUTORY_V2"
+    },
+    {
+      "tombstone_id": "TOMB-2026W52-THIN-CAFE-SLICE-R2B",
+      "deprecated_at_utc": "2026-12-21T09:58:00Z",
+      "reason": "Rejected & tombstoned below-$28k thin-budget local slice to prevent dilution of institutional catalog.",
+      "replacement_standard": "INSTITUTIONAL_FLOOR_28K_WIRE"
+    }
+  ],
+  "cross_period_recomputation_consistency_proof": {
+    "rule_version": "OMGBLM57_BIG_ENDIAN_K11_V1",
+    "windows_compared": [
+      "T-90d_frozen",
+      "T-30d_frozen",
+      "T0_2026W52"
+    ],
+    "retroactive_backfill_drift_pct": 0.0,
+    "point_in_time_future_leakage_violations": 0
+  },
+  "coverage_blindspot_and_edge_case_matrix": [
+    {
+      "domain": "US/UK/CA/AU/IE Public Statutory Registries",
+      "coverage_tier": "HIGH_STRONG_KEY_PENETRATION",
+      "known_blindspot": "Sealed juvenile/natural-person records & expunged municipal dockets intentionally excluded (100% commercial entities only)."
+    },
+    {
+      "domain": "EU/JP/KR/MX Non-English Local Registries",
+      "coverage_tier": "ACTIVE_EXPANSION_FRONTIER",
+      "known_blindspot": "Sub-prefecture paper gazettes without digital corporate numbers carry 30-60d ingestion lag."
+    },
+    {
+      "domain": "Edge-Case Counterexample Card #1",
+      "coverage_tier": "FALSE_POSITIVE_GUARD",
+      "known_blindspot": "Registered-agent mass office addresses (>4 distinct EINs at 1 suite) are hard-excluded from OP2 2-hop Phoenix shell links to prevent secretary-company false positives."
+    }
+  ],
+  "immutable_pricing_and_license_contract_snapshot": {
+    "version": "CLICKWRAP-2026W52-IMMUTABLE",
+    "tier_1_self_serve_card_slice_usd": "$680 - $4,800 (100% credited toward annual offline .duckdb vault upgrade within 30 calendar days)",
+    "tier_2_m2m_http402_metered_api_usd": "$2,500/mo | $7,500/qtr | $25,000/yr",
+    "tier_3_institutional_airgapped_duckdb_usd": "$24,000 - $96,000/yr via Airwallex USD wire (AWX-ORD-<SKU>)",
+    "non_fcra_commercial_only_clause": "Strictly commercial legal entities (B2B). Zero consumer PII, zero 9-digit CUSIP, zero investment advice."
+  }
+}
