@@ -1,0 +1,34 @@
+{
+  "schema": "OMEGA_CLOUD_MARKETPLACE_COMMITTED_SPEND_DRAWDOWN_V1",
+  "procurement_bypass_mechanism": "Enterprise buyers draw down existing AWS EDP / Snowflake Capacity / Databricks Commit balances with 0 new-vendor onboarding and 0 procurement calls.",
+  "listings": [
+    {
+      "marketplace": "Snowflake Marketplace (Cross-Cloud Auto-Fulfillment via Cloudflare R2 / Delta)",
+      "listing_slug": "strata-omega-9dim-statutory-clearinghouse",
+      "annual_drawdown_tiers_usd": [
+        36000,
+        120000,
+        240000
+      ],
+      "instant_trial_sql_share": "https://determinationdata.com/delta-sharing/v1/shares"
+    },
+    {
+      "marketplace": "Databricks Marketplace (Open Delta Sharing Native Provider)",
+      "provider_profile_url": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/omega_100x_rail/delta_sharing_protocol/profile.share",
+      "annual_drawdown_tiers_usd": [
+        36000,
+        120000,
+        240000
+      ]
+    },
+    {
+      "marketplace": "AWS Data Exchange (ADX S3/R2 Parquet Revision & API Gateway)",
+      "product_code": "prod-strata-omega-statutory-9dim",
+      "annual_drawdown_tiers_usd": [
+        48000,
+        135000,
+        250000
+      ]
+    }
+  ]
+}
