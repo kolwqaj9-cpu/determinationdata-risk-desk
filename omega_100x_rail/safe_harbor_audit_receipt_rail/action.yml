@@ -1,0 +1,17 @@
+name: 'OMEGA Safe-Harbor Statutory Vendor Gate'
+description: 'Pre-payment & CI/CD supplier statutory check issuing cryptographic Safe-Harbor Audit Receipts'
+inputs:
+  oseid:
+    description: 'Target vendor OSEID-v1 identifier'
+    required: true
+  api_key:
+    description: 'Determination Data M2M / Safe-Harbor API token'
+    required: false
+runs:
+  using: 'composite'
+  steps:
+    - shell: bash
+      run: |
+        curl -sS -X POST https://determinationdata.com/api/v1/safe-harbor/receipt \
+          -H 'Content-Type: application/json' -H "X-Api-Key: ${{ inputs.api_key }}" \
+          -d "{\"oseid\":\"${{ inputs.oseid }}\"}"
