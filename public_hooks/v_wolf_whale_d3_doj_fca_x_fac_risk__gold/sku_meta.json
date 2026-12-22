@@ -1,0 +1,19 @@
+{
+  "sku_id": "v_wolf_whale_d3_doj_fca_x_fac_risk__gold",
+  "dimension_id": "D3_SOVEREIGN_HEAVY_ASSET_CONTAGION",
+  "dimension_title": "英/澳/加/欧高标盟国重资产违规连坐维",
+  "target_buyers": "Global Macro Funds & Cross-Border Supply Chain Risk ($1,980 - $28k)",
+  "pair_id": "fv_p19_doj_fca__X__fv_tab04_fac_risk",
+  "admission_channel": "WHALE_OVERRIDE_GE5_50M",
+  "is_whale_override": true,
+  "wire_buyout_band_usd": "$24,000 - $28,000",
+  "wire_price_usd": 28000,
+  "card_price_usd": 1980,
+  "distinct_hit_entities": 7,
+  "median_dedup_exposure_usd": 145000.0,
+  "total_capped_statutory_usd": 1151062460.0,
+  "wolf_blood_score": 30.1001,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-14",
+  "created_at_utc": "2026-12-20T12:52:39Z"
+}

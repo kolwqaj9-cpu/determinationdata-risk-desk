@@ -1,0 +1,19 @@
+{
+  "sku_id": "v_wolf_d2_k_heavy_osha_x_5500_cliff__gold",
+  "dimension_id": "D2_COUNTDOWN_SLOPE_PRIMING",
+  "dimension_title": "倒计时斜率与法定留置插队维",
+  "target_buyers": "Distressed Debt Funds, Commercial Factoring & Special Assets ($1,980 Card / $4.8k Sub)",
+  "pair_id": "fv_cf_k_heavy_osha_epa__X__fv_tab02_5500_cliff",
+  "admission_channel": "STANDARD_GE15",
+  "is_whale_override": false,
+  "wire_buyout_band_usd": "$18,000 - $24,000",
+  "wire_price_usd": 24000,
+  "card_price_usd": 1980,
+  "distinct_hit_entities": 8999,
+  "median_dedup_exposure_usd": 6110.0,
+  "total_capped_statutory_usd": 81201928.86,
+  "wolf_blood_score": 51.7894,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-15",
+  "created_at_utc": "2026-12-21T00:15:52Z"
+}

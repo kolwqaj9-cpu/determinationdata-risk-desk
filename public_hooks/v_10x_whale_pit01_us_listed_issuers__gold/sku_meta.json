@@ -1,0 +1,18 @@
+{
+  "sku_id": "v_10x_whale_pit01_us_listed_issuers__gold",
+  "title": "North American NYSE & Nasdaq Listed Parent Subsidiary Statutory Contagion PIT Panel",
+  "dimension_id": "D8_PIT_QUANT_AGENT_PANEL",
+  "target_buyers": "Systematic Equity / Credit Quant Pods & Multi-Strategy Event-Driven Desks",
+  "is_10x_flagship": true,
+  "is_whale_override": true,
+  "card_price_usd": 1980,
+  "wire_price_usd": 48000,
+  "wire_buyout_band_usd": "$48,000 - $96,000 / yr",
+  "wire_memo": "AWX-ORD-V_10X_WHALE_PIT01_US_LISTED_ISSUERS__G",
+  "distinct_hit_entities": 131,
+  "median_dedup_exposure_usd": 17170.0,
+  "total_capped_statutory_usd": 1566789725.9,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-13",
+  "created_at_utc": "2026-12-20T14:33:02Z"
+}

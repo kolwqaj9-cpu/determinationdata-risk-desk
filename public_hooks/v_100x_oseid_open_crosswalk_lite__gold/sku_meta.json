@@ -1,0 +1,18 @@
+{
+  "sku_id": "v_100x_oseid_open_crosswalk_lite__gold",
+  "title": "OSEID v1.0 Open Statutory Entity Crosswalk Lite (2.82M+ Corporate Nodes)",
+  "dimension_id": "D1_PARENT_EQUITY_PENETRATION",
+  "target_buyers": "Open-Source FinTech Developers, Enterprise Risk Data Engineers & Autonomous AI Agents",
+  "is_100x_clearinghouse": true,
+  "is_whale_override": true,
+  "card_price_usd": 680,
+  "wire_price_usd": 25000,
+  "wire_buyout_band_usd": "Free MIT Lite / $25,000 Full Enterprise Spine",
+  "wire_memo": "AWX-OSEID-FULL25K",
+  "distinct_hit_entities": 600,
+  "median_dedup_exposure_usd": 2500.0,
+  "total_capped_statutory_usd": 26744805519.55,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-13",
+  "created_at_utc": "2026-12-20T15:04:37Z"
+}

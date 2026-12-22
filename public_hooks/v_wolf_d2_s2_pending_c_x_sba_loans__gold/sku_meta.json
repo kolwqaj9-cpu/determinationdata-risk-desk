@@ -1,0 +1,19 @@
+{
+  "sku_id": "v_wolf_d2_s2_pending_c_x_sba_loans__gold",
+  "dimension_id": "D2_COUNTDOWN_SLOPE_PRIMING",
+  "dimension_title": "倒计时斜率与法定留置插队维",
+  "target_buyers": "Distressed Debt Funds, Commercial Factoring & Special Assets ($1,980 Card / $4.8k Sub)",
+  "pair_id": "fv_s2_pending_cancel_30d__X__fv_tab10_sba_loans",
+  "admission_channel": "STANDARD_GE15",
+  "is_whale_override": false,
+  "wire_buyout_band_usd": "$18,000 - $24,000",
+  "wire_price_usd": 24000,
+  "card_price_usd": 1980,
+  "distinct_hit_entities": 621,
+  "median_dedup_exposure_usd": 29128.03,
+  "total_capped_statutory_usd": 717688.25,
+  "wolf_blood_score": 15.0502,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-15",
+  "created_at_utc": "2026-12-21T04:00:49Z"
+}

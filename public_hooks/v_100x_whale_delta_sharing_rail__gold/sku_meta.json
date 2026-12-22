@@ -1,0 +1,18 @@
+{
+  "sku_id": "v_100x_whale_delta_sharing_rail__gold",
+  "title": "Linux Foundation Delta Sharing Cloud Data Warehouse Full-Grid Rail",
+  "dimension_id": "D8_PIT_QUANT_AGENT_PANEL",
+  "target_buyers": "Fortune-500 Enterprise Data Engineering, Snowflake/Databricks Quant & Bank Risk Teams",
+  "is_100x_clearinghouse": true,
+  "is_whale_override": true,
+  "card_price_usd": 2500,
+  "wire_price_usd": 120000,
+  "wire_buyout_band_usd": "$120,000 - $240,000 / yr",
+  "wire_memo": "AWX-DS-NA120K",
+  "distinct_hit_entities": 150,
+  "median_dedup_exposure_usd": 120000.0,
+  "total_capped_statutory_usd": 26744805519.55,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-13",
+  "created_at_utc": "2026-12-20T15:04:32Z"
+}

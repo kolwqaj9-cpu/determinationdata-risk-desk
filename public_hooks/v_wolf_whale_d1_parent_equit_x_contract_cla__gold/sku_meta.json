@@ -1,0 +1,19 @@
+{
+  "sku_id": "v_wolf_whale_d1_parent_equit_x_contract_cla__gold",
+  "dimension_id": "D1_PARENT_EQUITY_PENETRATION",
+  "dimension_title": "母子股权与美股/联邦总包穿透维",
+  "target_buyers": "Quant/Multi-Strategy Hedge Funds & M&A Due Diligence ($28k Wire)",
+  "pair_id": "fv_k06_parent_equity_tree__X__fv_tab01_contract_clawback",
+  "admission_channel": "STANDARD_GE15",
+  "is_whale_override": false,
+  "wire_buyout_band_usd": "$24,000 - $28,000",
+  "wire_price_usd": 28000,
+  "card_price_usd": 1980,
+  "distinct_hit_entities": 526,
+  "median_dedup_exposure_usd": 8917927.2,
+  "total_capped_statutory_usd": 15889680435.02,
+  "wolf_blood_score": 133.7786,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-14",
+  "created_at_utc": "2026-12-20T12:52:41Z"
+}

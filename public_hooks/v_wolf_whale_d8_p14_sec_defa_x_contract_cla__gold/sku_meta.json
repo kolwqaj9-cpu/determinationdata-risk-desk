@@ -1,0 +1,19 @@
+{
+  "sku_id": "v_wolf_whale_d8_p14_sec_defa_x_contract_cla__gold",
+  "dimension_id": "D8_PIT_QUANT_AGENT_PANEL",
+  "dimension_title": "量化与AI Agent原生Point-in-Time时间戳基准维",
+  "target_buyers": "Systematic Credit Quants & Enterprise Risk AI Engineers ($4,800 - $28k)",
+  "pair_id": "fv_p13_p14_sec_default_gc__X__fv_tab01_contract_clawback",
+  "admission_channel": "WHALE_OVERRIDE_GE5_50M",
+  "is_whale_override": true,
+  "wire_buyout_band_usd": "$24,000 - $28,000",
+  "wire_price_usd": 28000,
+  "card_price_usd": 1980,
+  "distinct_hit_entities": 5,
+  "median_dedup_exposure_usd": 2988638.66,
+  "total_capped_statutory_usd": 224776755.68,
+  "wolf_blood_score": 9.0764,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-14",
+  "created_at_utc": "2026-12-20T12:52:40Z"
+}

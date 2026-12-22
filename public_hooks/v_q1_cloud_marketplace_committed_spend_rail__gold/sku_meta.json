@@ -1,0 +1,20 @@
+{
+  "sku_id": "v_q1_cloud_marketplace_committed_spend_rail__gold",
+  "title": "Cloud Marketplace Committed-Spend Drawdown Private-Offer Rail (AWS ADX · Snowflake · Databricks)",
+  "dimension_id": "D8_PIT_QUANT_AGENT_PANEL",
+  "question_origin": "Q1_DIM5_CLOUD_MARKETPLACE_COMMITTED_SPEND",
+  "live_production_endpoint": "https://determinationdata.com/api/v1/cloud-marketplace/listings",
+  "target_buyers": "Fortune-500 Cloud Data Engineering, FinOps & Institutional Quant Teams Using Pre-Committed Cloud Credits",
+  "is_12dim_emergent": true,
+  "is_whale_override": true,
+  "card_price_usd": 2500,
+  "wire_price_usd": 120000,
+  "wire_buyout_band_usd": "$36,000 - $240,000 / yr Cloud Commit Drawdown",
+  "wire_memo": "AWX-ORD-v_q1_cloud_marketplace_committed_spe",
+  "distinct_hit_entities": 3,
+  "median_dedup_exposure_usd": 120000.0,
+  "total_capped_statutory_usd": 26744805519.55,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-15",
+  "created_at_utc": "2026-12-22T04:01:33Z"
+}

@@ -1,0 +1,18 @@
+{
+  "sku_id": "v_wb_v22_d12_918da3__gold",
+  "title": "高纯度违约聚合：DOJ/FCA 处置金额穿透企业级实体的血液流失（ent_bleed >= $2500）",
+  "dimension_id": "D12_POLARITY_FLIP_DISTRESSED_MA",
+  "target_buyers": "Special Situations Private Equity & Judgment Enforcement Desks ($28k-$36k)",
+  "is_v22_3brain_collision": true,
+  "max_shelf_jaccard": 0.1963,
+  "jaccard_lt_020_verified": true,
+  "card_price_usd": 1980,
+  "wire_price_usd": 28000,
+  "wire_memo": "AWX-ORD-v_wb_v22_d12_918da3__gold",
+  "distinct_hit_entities": 55,
+  "median_dedup_exposure_usd": 12500000.0,
+  "total_capped_statutory_usd": 9641495802.18,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-14",
+  "created_at_utc": "2026-12-21T22:40:51Z"
+}

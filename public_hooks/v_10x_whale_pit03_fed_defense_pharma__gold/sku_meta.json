@@ -1,0 +1,18 @@
+{
+  "sku_id": "v_10x_whale_pit03_fed_defense_pharma__gold",
+  "title": "Federal Defense, Aerospace & Healthcare/Pharma Prime Contractors Clawback & FCA PIT Panel",
+  "dimension_id": "D8_PIT_QUANT_AGENT_PANEL",
+  "target_buyers": "Healthcare/Defense Long-Short Institutional Desks & M&A Special Counsel",
+  "is_10x_flagship": true,
+  "is_whale_override": true,
+  "card_price_usd": 1980,
+  "wire_price_usd": 48000,
+  "wire_buyout_band_usd": "$48,000 - $96,000 / yr",
+  "wire_memo": "AWX-ORD-V_10X_WHALE_PIT03_FED_DEFENSE_PHARMA__",
+  "distinct_hit_entities": 24,
+  "median_dedup_exposure_usd": 7504021.98,
+  "total_capped_statutory_usd": 1516223529.23,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-13",
+  "created_at_utc": "2026-12-20T14:33:03Z"
+}

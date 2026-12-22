@@ -1,0 +1,19 @@
+{
+  "sku_id": "v_wolf_d3_s1_paca_cbp_x_5500_cliff__gold",
+  "dimension_id": "D3_SOVEREIGN_HEAVY_ASSET_CONTAGION",
+  "dimension_title": "英/澳/加/欧高标盟国重资产违规连坐维",
+  "target_buyers": "Global Macro Funds & Cross-Border Supply Chain Risk ($1,980 - $28k)",
+  "pair_id": "fv_s1_paca_cbp__X__fv_tab02_5500_cliff",
+  "admission_channel": "STANDARD_GE15",
+  "is_whale_override": false,
+  "wire_buyout_band_usd": "$18,000 - $24,000",
+  "wire_price_usd": 24000,
+  "card_price_usd": 1980,
+  "distinct_hit_entities": 981,
+  "median_dedup_exposure_usd": 27437.0,
+  "total_capped_statutory_usd": 35103128.0,
+  "wolf_blood_score": 58.4824,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-14",
+  "created_at_utc": "2026-12-20T12:52:41Z"
+}

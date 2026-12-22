@@ -1,0 +1,18 @@
+{
+  "sku_id": "v_100x_whale_oem_whitelabel_kit__gold",
+  "title": "B2B SaaS & ERP Embedded White-Label Statutory Clearinghouse Kit",
+  "dimension_id": "D5_GATEKEEPER_BOOK_TOXICITY",
+  "target_buyers": "Vertical Fleet/Factoring SaaS, Procurement ERP Vendors & Audit Software Platforms",
+  "is_100x_clearinghouse": true,
+  "is_whale_override": true,
+  "card_price_usd": 2500,
+  "wire_price_usd": 60000,
+  "wire_buyout_band_usd": "$60,000 - $250,000 / yr",
+  "wire_memo": "AWX-OEM-VERT60K",
+  "distinct_hit_entities": 3,
+  "median_dedup_exposure_usd": 135000.0,
+  "total_capped_statutory_usd": 26744805519.55,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-13",
+  "created_at_utc": "2026-12-20T15:04:31Z"
+}

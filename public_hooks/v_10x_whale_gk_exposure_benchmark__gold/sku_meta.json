@@ -1,0 +1,18 @@
+{
+  "sku_id": "v_10x_whale_gk_exposure_benchmark__gold",
+  "title": "Statutory Contagion Benchmark: Top Gatekeeper Book Exposure Index",
+  "dimension_id": "D5_GATEKEEPER_BOOK_TOXICITY",
+  "target_buyers": "Casualty Reinsurers, Warehouse Credit Banks & Competing Commercial Insurance Brokers",
+  "is_10x_flagship": true,
+  "is_whale_override": true,
+  "card_price_usd": 4800,
+  "wire_price_usd": 28000,
+  "wire_buyout_band_usd": "$4,800 Sector / $28,000 Full Vault",
+  "wire_memo": "AWX-ORD-V_10X_WHALE_GK_EXPOSURE_BENCHMARK__GOL",
+  "distinct_hit_entities": 61,
+  "median_dedup_exposure_usd": 323777803.57,
+  "total_capped_statutory_usd": 20470909989.08,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-13",
+  "created_at_utc": "2026-12-20T14:33:04Z"
+}

@@ -1,0 +1,18 @@
+{
+  "sku_id": "v_10x_whale_g7_tier2_supplier_vault__gold",
+  "title": "Cross-Border Tier-2 Supplier Statutory Disqualification Vault (G7 & Five-Eyes)",
+  "dimension_id": "D3_SOVEREIGN_HEAVY_ASSET_CONTAGION",
+  "target_buyers": "EU/US Multinational Manufacturing, Energy & Pharma Chief Procurement Compliance Officers",
+  "is_10x_flagship": true,
+  "is_whale_override": true,
+  "card_price_usd": 1980,
+  "wire_price_usd": 36000,
+  "wire_buyout_band_usd": "$18,000 - $36,000 / yr",
+  "wire_memo": "AWX-ORD-V_10X_WHALE_G7_TIER2_SUPPLIER_VAULT__G",
+  "distinct_hit_entities": 1259,
+  "median_dedup_exposure_usd": 18845.0,
+  "total_capped_statutory_usd": 1367010313.89,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-13",
+  "created_at_utc": "2026-12-20T14:33:04Z"
+}

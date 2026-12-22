@@ -1,0 +1,19 @@
+{
+  "sku_id": "v_wolf_op3_cmbs_muni_spatial_distress__gold",
+  "title": "Geospatial CMBS Industrial Corridor Tenant Bleed & Municipal Bond Tax-Base Rollup",
+  "dimension_id": "D10_GEOSPATIAL_CMBS_MUNI_TAXBASE",
+  "mother_operator_id": "OP3_GEOSPATIAL_CMBS_MUNI_ROLLUP",
+  "target_buyers": "CMBS / Industrial REIT Credit Desks & $4T US Municipal Bond Research Teams",
+  "is_high_dim_operator": true,
+  "is_whale_override": true,
+  "card_price_usd": 2980,
+  "wire_price_usd": 36000,
+  "wire_buyout_band_usd": "$36,000 / yr Spatial CMBS & Muni Seat",
+  "wire_memo": "AWX-ORD-v_wolf_op3_cmbs_muni_spatial_distres",
+  "distinct_hit_entities": 612,
+  "median_dedup_exposure_usd": 12091946.03,
+  "total_capped_statutory_usd": 27087357321.48,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-15",
+  "created_at_utc": "2026-12-22T04:01:09Z"
+}

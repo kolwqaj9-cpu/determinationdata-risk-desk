@@ -1,0 +1,19 @@
+{
+  "sku_id": "v_wolf_d5_5500_cliff_x_co_ucc_secur__gold",
+  "dimension_id": "D5_GATEKEEPER_BOOK_TOXICITY",
+  "dimension_title": "看门人与放贷行/承保商账本毒性反演维",
+  "target_buyers": "Reinsurers, Warehouse Line Banks & Rival Commercial Brokers ($1,980 - $24k)",
+  "pair_id": "fv_tab02_5500_cliff__X__fv_wolf_co_ucc_secured_lenders",
+  "admission_channel": "STANDARD_GE15",
+  "is_whale_override": false,
+  "wire_buyout_band_usd": "$18,000 - $24,000",
+  "wire_price_usd": 24000,
+  "card_price_usd": 1980,
+  "distinct_hit_entities": 318,
+  "median_dedup_exposure_usd": 32532.0,
+  "total_capped_statutory_usd": 1700065.0,
+  "wolf_blood_score": 45.4838,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-15",
+  "created_at_utc": "2026-12-21T00:15:53Z"
+}

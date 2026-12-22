@@ -1,0 +1,18 @@
+{
+  "sku_id": "v_r1_sec_adv_pe_manager_statutory_bleed__gold",
+  "title": "SEC Form ADV Registered Investment Advisers & PE Managers Statutory Enforcement Ledger",
+  "dimension_id": "D1_PARENT_EQUITY_PENETRATION",
+  "elevation_round": 1,
+  "proposal_id": "R1_C_SEC_FORMADV_PE_MANAGERS",
+  "target_buyers": "Pension / Endowment Operational Due Diligence (ODD) & Institutional Allocators",
+  "is_whale_override": true,
+  "card_price_usd": 3600,
+  "wire_price_usd": 36000,
+  "wire_memo": "AWX-ORD-v_r1_sec_adv_pe_manager_statutory_bl",
+  "distinct_hit_entities": 29,
+  "median_dedup_exposure_usd": 8322.0,
+  "total_capped_statutory_usd": 3374428.24,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-14",
+  "created_at_utc": "2026-12-21T01:43:30Z"
+}

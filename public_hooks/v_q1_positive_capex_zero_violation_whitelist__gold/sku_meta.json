@@ -1,0 +1,20 @@
+{
+  "sku_id": "v_q1_positive_capex_zero_violation_whitelist__gold",
+  "title": "Positive CapEx Facility/FDA Expansion × 9-Dimension Zero-Violation Clean Corporate Whitelist",
+  "dimension_id": "D12_POLARITY_FLIP_DISTRESSED_MA",
+  "question_origin": "Q1_DIM4B_POSITIVE_CAPEX_ZERO_VIOLATION_WHITELIST",
+  "live_production_endpoint": "https://determinationdata.com/api/v1/positive-capex/whitelist",
+  "target_buyers": "Commercial Bank Corporate Lending Desks, Industrial Equipment OEMs & B2B Growth Origination Teams",
+  "is_12dim_emergent": true,
+  "is_whale_override": true,
+  "card_price_usd": 2980,
+  "wire_price_usd": 36000,
+  "wire_buyout_band_usd": "$36,000 / yr Verified Zero-Violation CapEx Origination Feed",
+  "wire_memo": "AWX-ORD-v_q1_positive_capex_zero_violation_w",
+  "distinct_hit_entities": 4009,
+  "median_dedup_exposure_usd": 0.0,
+  "total_capped_statutory_usd": 10249079349.85,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-15",
+  "created_at_utc": "2026-12-22T04:01:33Z"
+}

@@ -1,0 +1,19 @@
+{
+  "sku_id": "v_wolf_d2_ny_all_filin_x_ny_warrants__gold",
+  "dimension_id": "D2_COUNTDOWN_SLOPE_PRIMING",
+  "dimension_title": "倒计时斜率与法定留置插队维",
+  "target_buyers": "Distressed Debt Funds, Commercial Factoring & Special Assets ($1,980 Card / $4.8k Sub)",
+  "pair_id": "fv_h_ny_all_filings_2026__X__fv_p02_ny_warrants_2025",
+  "admission_channel": "STANDARD_GE15",
+  "is_whale_override": false,
+  "wire_buyout_band_usd": "$18,000 - $24,000",
+  "wire_price_usd": 24000,
+  "card_price_usd": 1980,
+  "distinct_hit_entities": 158,
+  "median_dedup_exposure_usd": 2596.03,
+  "total_capped_statutory_usd": 4185980.3,
+  "wolf_blood_score": 18.1034,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-15",
+  "created_at_utc": "2026-12-21T04:00:49Z"
+}

@@ -1,0 +1,18 @@
+{
+  "sku_id": "v_r2_statutory_domino_hazard_clock__gold",
+  "title": "Empirical Corporate Statutory Domino Contagion Lead-Lag Clock & 294-Day Advance Hazard Matrix",
+  "dimension_id": "D2_COUNTDOWN_SLOPE_PRIMING",
+  "elevation_round": "ROUND_2",
+  "proposal_id": "R2_A_STATUTORY_DOMINO_HAZARD_CLOCK",
+  "target_buyers": "Reinsurance Actuarial Desks, Private Credit Pricing Committees & CDS / Credit Quant Pods",
+  "is_whale_override": true,
+  "card_price_usd": 4800,
+  "wire_price_usd": 60000,
+  "wire_memo": "AWX-ORD-v_r2_statutory_domino_hazard_clock__",
+  "distinct_hit_entities": 360,
+  "median_dedup_exposure_usd": 4883.74,
+  "total_capped_statutory_usd": 374114801.43,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-14",
+  "created_at_utc": "2026-12-21T01:58:05Z"
+}

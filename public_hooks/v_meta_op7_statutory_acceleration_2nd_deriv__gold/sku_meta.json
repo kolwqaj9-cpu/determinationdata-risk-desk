@@ -1,0 +1,18 @@
+{
+  "sku_id": "v_meta_op7_statutory_acceleration_2nd_deriv__gold",
+  "title": "2nd-Derivative Statutory Penalty Acceleration (>=3.0x Regime-Break Burst) Early-Warning Pack",
+  "dimension_id": "D2_COUNTDOWN_SLOPE_PRIMING",
+  "mother_operator_id": "OP7_TEMPORAL_ACCELERATION_BURST",
+  "is_meta_evolved_operator": true,
+  "is_whale_override": true,
+  "card_price_usd": 3600,
+  "wire_price_usd": 48000,
+  "wire_buyout_band_usd": "$48,000 / yr Regime-Acceleration Feed",
+  "wire_memo": "AWX-ORD-v_meta_op7_statutory_acceleration_2n",
+  "distinct_hit_entities": 246,
+  "median_dedup_exposure_usd": 80655.0,
+  "total_capped_statutory_usd": 37452026.57,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-14",
+  "created_at_utc": "2026-12-21T04:53:05Z"
+}

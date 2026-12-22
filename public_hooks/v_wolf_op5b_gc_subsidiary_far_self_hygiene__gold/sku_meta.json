@@ -1,0 +1,19 @@
+{
+  "sku_id": "v_wolf_op5b_gc_subsidiary_far_self_hygiene__gold",
+  "title": "Corporate General Counsel Group Subsidiary FAR 52.209-5 Statutory Self-Hygiene Watch",
+  "dimension_id": "D1_PARENT_EQUITY_PENETRATION",
+  "mother_operator_id": "OP5B_INBOUND_CORPORATE_GC_SELF_HYGIENE",
+  "target_buyers": "Fortune-1000 General Counsels, M&A Post-Merger Integration Teams & Big-4 Compliance Advisory",
+  "is_high_dim_operator": true,
+  "is_whale_override": true,
+  "card_price_usd": 1980,
+  "wire_price_usd": 24000,
+  "wire_buyout_band_usd": "$24,000 / yr Enterprise Group Self-Audit Seat",
+  "wire_memo": "AWX-ORD-v_wolf_op5b_gc_subsidiary_far_self_h",
+  "distinct_hit_entities": 707,
+  "median_dedup_exposure_usd": 5073732.25,
+  "total_capped_statutory_usd": 16265464354.36,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-15",
+  "created_at_utc": "2026-12-22T04:01:12Z"
+}

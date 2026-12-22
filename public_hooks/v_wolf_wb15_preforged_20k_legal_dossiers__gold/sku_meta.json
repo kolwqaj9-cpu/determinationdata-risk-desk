@@ -1,0 +1,21 @@
+{
+  "sku_id": "v_wolf_wb15_preforged_20k_legal_dossiers__gold",
+  "title": "Pre-Forged Verbatim Multi-Agency Statutory Evidence Dossiers (Top Multi-Track Corporate Whales)",
+  "dimension_id": "D15_PREFORGED_VERBATIM_LEGAL_DOSSIERS",
+  "wb_pipeline_tag": "OFFPEAK_0055_8IN1_ZERO_HALLUCINATION_DOSSIER_FORGE",
+  "target_buyers": "M&A Investment Committees, Bid-Protest Partners & Bank Credit Approval Committees ($2,980/Dossier)",
+  "is_wb_dark_text_arbitrage": true,
+  "is_whale_override": true,
+  "estimated_offpeak_0055_credits": 61.41,
+  "dollar_per_credit_roi": 977.04,
+  "card_price_usd": 2980,
+  "wire_price_usd": 60000,
+  "wire_buyout_band_usd": "$2,980 Single Dossier / $60,000 Full 20k Dossier Vault",
+  "wire_memo": "AWX-ORD-v_wolf_wb15_preforged_20k_legal_doss",
+  "distinct_hit_entities": 8933,
+  "median_dedup_exposure_usd": 1766151.0,
+  "total_capped_statutory_usd": 38990242330.79,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-14",
+  "created_at_utc": "2026-12-21T02:01:47Z"
+}

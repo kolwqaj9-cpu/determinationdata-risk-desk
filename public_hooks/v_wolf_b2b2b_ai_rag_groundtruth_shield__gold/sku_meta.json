@@ -1,0 +1,19 @@
+{
+  "sku_id": "v_wolf_b2b2b_ai_rag_groundtruth_shield__gold",
+  "title": "LegalTech & FinTech AI Anti-Hallucination Statutory RAG Ground-Truth Index",
+  "dimension_id": "D8_PIT_QUANT_AGENT_PANEL",
+  "mother_operator_id": "OP_B2B2B_AI_RAG_PROVENANCE_SHIELD",
+  "target_buyers": "LegalTech AI Platforms, Autonomous KYB/Procurement Agent Vendors & Enterprise Copilot Builders",
+  "is_high_dim_operator": true,
+  "is_whale_override": true,
+  "card_price_usd": 4800,
+  "wire_price_usd": 120000,
+  "wire_buyout_band_usd": "$120,000 / yr B2B2B AI Platform License",
+  "wire_memo": "AWX-ORD-v_wolf_b2b2b_ai_rag_groundtruth_shie",
+  "distinct_hit_entities": 2,
+  "median_dedup_exposure_usd": 120000.0,
+  "total_capped_statutory_usd": 26744805519.55,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-15",
+  "created_at_utc": "2026-12-22T04:01:12Z"
+}

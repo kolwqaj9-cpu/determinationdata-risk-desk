@@ -1,0 +1,20 @@
+{
+  "sku_id": "v_q2_muni_bond_county_taxbase_erosion__gold",
+  "title": "US Municipal Bond ($4T Market) Taxing-Jurisdiction Corporate Tax-Base Erosion Radar",
+  "dimension_id": "D10_GEOSPATIAL_CMBS_MUNI_TAXBASE",
+  "question_origin": "Q2_DIM3B_MUNI_BOND_TAXBASE_RADAR",
+  "live_production_endpoint": "https://determinationdata.com/api/v1/spatial/cmbs-muni?mode=muni",
+  "target_buyers": "Municipal Bond Credit Desks, Public Finance Underwriters & Distressed Muni Funds",
+  "is_12dim_emergent": true,
+  "is_whale_override": true,
+  "card_price_usd": 3600,
+  "wire_price_usd": 48000,
+  "wire_buyout_band_usd": "$48,000 / yr Municipal Credit Desk Seat",
+  "wire_memo": "AWX-ORD-v_q2_muni_bond_county_taxbase_erosio",
+  "distinct_hit_entities": 286,
+  "median_dedup_exposure_usd": 33652051.63,
+  "total_capped_statutory_usd": 29570258144.56,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-15",
+  "created_at_utc": "2026-12-22T04:01:34Z"
+}

@@ -1,0 +1,19 @@
+{
+  "sku_id": "v_wolf_op5a_distressed_hard_asset_ma__gold",
+  "title": "Distressed Scarce Hard-Asset & Regulated Quota Corporate M&A Acquisition Radar",
+  "dimension_id": "D12_POLARITY_FLIP_DISTRESSED_MA",
+  "mother_operator_id": "OP5A_POLARITY_FLIP_HARD_ASSET_MA",
+  "target_buyers": "Special Situations Private Equity, Distressed M&A Funds & Industrial Strategic Acquirers",
+  "is_high_dim_operator": true,
+  "is_whale_override": true,
+  "card_price_usd": 3600,
+  "wire_price_usd": 36000,
+  "wire_buyout_band_usd": "$36,000 / yr Distressed Deal-Origination Seat",
+  "wire_memo": "AWX-ORD-v_wolf_op5a_distressed_hard_asset_ma",
+  "distinct_hit_entities": 1849,
+  "median_dedup_exposure_usd": 76502.0,
+  "total_capped_statutory_usd": 2531052050.57,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-15",
+  "created_at_utc": "2026-12-22T04:01:12Z"
+}

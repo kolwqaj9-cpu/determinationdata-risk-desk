@@ -1,0 +1,12 @@
+# v_x08_us_ca_gov_enterprise_pricing_disparity__gold — US & Canada Federal Procurement Line-Item Pricing Disparity (>=3.0x Spread) CFO Benchmark
+- **Universal Alchemist Track**: `X08_PROCUREMENT_PRICING_BENCHMARK` | **Deterministic Verifier**: `X08LineItemPricingDisparityVerifier`
+- **Target Institutional Desk**: Enterprise CFO Procurement Desks, PE Portfolio Cost-Reduction Teams & GovCon Pricing Analysts
+- **Verified Commercial Legal Entities**: `4,000` | **Verified Statutory / Contract Disparity Pool**: `$92,852,956,080.28` (median `$320,211.02`)
+- **Zero-Upload Local Blind Verification**: Big-Endian `OMGBLM57` salted Bloom filter (`8,208` bytes, `k=11`, `ver=1`), lagged `>=95` days (`<= 2026-09-15`), 100% Commercial Legal Entities Only (Non-FCRA, 0 PII, 0 CUSIP).
+- **3 Auditable Public Registry Provenance Anchors**:
+  - Official Public Registry Verification Source: https://api.usaspending.gov/api/v2/awards/ (US Federal Procurement Obligations, Public Domain 17 U.S.C. 105)
+  - Official Public Registry Verification Source: https://open.canada.ca/data/en/dataset/d8f85d91-7dec-4fd1-8055-483b77225d8b (Proactive Disclosure of Contracts, OGL-Canada)
+  - Official Public Registry Verification Source: https://www.acquisition.gov/far/part-15 (FAR Part 15 Price Reasonableness Benchmark Reference)
+- **100% Written Self-Serve Settlement & 30-Day 100% Credit-Offset Upgrade Ladder (Zero Phone / Video Calls)**:
+  - Track 1 Corporate Card Self-Serve Slice: `$1,980` at https://determinationdata.com/checkout/mor?sku=v_x08_us_ca_gov_enterprise_pricing_disparity__gold (100% of card fee credited toward `$4,800` quarterly or `$36,000` annual offline `.duckdb` cartridge upgrade within 30 days)
+  - Track 2 Institutional Offline `.duckdb` Cartridge: `$36,000` via Airwallex USD wire quoting `AWX-ORD-v_x08_us_ca_gov_enterprise_pricing_d` (records@determinationdata.com; zero-moisture contract manifest signature included)

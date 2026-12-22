@@ -1,0 +1,21 @@
+{
+  "sku_id": "v_sov_uk_ea_intl_sanction_x_canada_procurement__gold",
+  "title": "UK Environment Agency Prosecutions & Multilateral Sanctions × Active Canadian Federal Contractors",
+  "dimension_id": "SOV_UK_CA_CROSS_OCEAN_CONTAGION",
+  "verifier_plugin_id": "SovereignCrossOceanStrongStemVerifier",
+  "is_cross_domain_x01_x16": false,
+  "is_sovereign_non_us_expansion": true,
+  "target_buyers": "Five-Eyes Government Integrity Auditors, Cross-Border Supply-Chain Counsel & ESG Event Funds",
+  "card_price_usd": 2480,
+  "wire_price_usd": 48000,
+  "upsell_credit_offset_30d_pct": 100,
+  "wire_buyout_band_usd": "$48,000 / yr Air-Gapped DuckDB Cartridge",
+  "wire_memo": "AWX-ORD-v_sov_uk_ea_intl_sanction_x_canada_p",
+  "distinct_hit_entities": 63,
+  "median_dedup_exposure_usd": 25000.0,
+  "total_capped_statutory_usd": 1629230.0,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-15",
+  "zero_moisture_manifest_seed": "676d2fff6b0dd9f6",
+  "created_at_utc": "2026-12-22T04:02:57Z"
+}

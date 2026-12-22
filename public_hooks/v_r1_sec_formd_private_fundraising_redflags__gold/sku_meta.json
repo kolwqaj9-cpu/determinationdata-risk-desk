@@ -1,0 +1,18 @@
+{
+  "sku_id": "v_r1_sec_formd_private_fundraising_redflags__gold",
+  "title": "SEC Form D Active Private-Placement Fundraisers × 2-Hop CIK-to-EIN Statutory Default Vault",
+  "dimension_id": "D1_PARENT_EQUITY_PENETRATION",
+  "elevation_round": "1B_RESCUE",
+  "proposal_id": "R1_B_RESCUED_SEC_FORMD_2HOP",
+  "target_buyers": "Institutional LP Fund-of-Funds (FoF), Family Offices, Venture Debt & Secondary PE Desks",
+  "is_whale_override": true,
+  "card_price_usd": 3600,
+  "wire_price_usd": 48000,
+  "wire_memo": "AWX-ORD-v_r1_sec_formd_private_fundraising_r",
+  "distinct_hit_entities": 75,
+  "median_dedup_exposure_usd": 7951.56,
+  "total_capped_statutory_usd": 270833396.93,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-14",
+  "created_at_utc": "2026-12-21T01:58:05Z"
+}

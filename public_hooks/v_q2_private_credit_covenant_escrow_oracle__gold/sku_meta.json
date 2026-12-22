@@ -1,0 +1,20 @@
+{
+  "sku_id": "v_q2_private_credit_covenant_escrow_oracle__gold",
+  "title": "Parametric Private-Credit, Trade-Credit & Smart-Escrow Statutory Covenant Trigger Oracle",
+  "dimension_id": "D2_COUNTDOWN_SLOPE_PRIMING",
+  "question_origin": "Q2_DIM6_PARAMETRIC_COVENANT_ESCROW_ORACLE",
+  "live_production_endpoint": "https://determinationdata.com/api/v1/oracle/covenant-spec",
+  "target_buyers": "$1.7T Private Credit Funds, Construction Escrow Trustees, RWA Vaults & Parametric Credit Insurers",
+  "is_12dim_emergent": true,
+  "is_whale_override": true,
+  "card_price_usd": 3600,
+  "wire_price_usd": 60000,
+  "wire_buyout_band_usd": "$60,000 / yr Loan-Book Covenant Oracle License",
+  "wire_memo": "AWX-ORD-v_q2_private_credit_covenant_escrow_",
+  "distinct_hit_entities": 800,
+  "median_dedup_exposure_usd": 85000.0,
+  "total_capped_statutory_usd": 3306926055.39,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-15",
+  "created_at_utc": "2026-12-22T04:01:34Z"
+}

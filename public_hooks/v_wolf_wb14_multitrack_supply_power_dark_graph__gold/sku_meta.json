@@ -1,0 +1,21 @@
+{
+  "sku_id": "v_wolf_wb14_multitrack_supply_power_dark_graph__gold",
+  "title": "Dark-Text Subcontract, Grid Power-Capacity & Shared-Facility Contagion Graph",
+  "dimension_id": "D14_DARK_TEXT_SUBCONTRACT_CONTAGION_GRAPH",
+  "wb_pipeline_tag": "HY4_0CRED_PAIR_DETECT_TO_OFFPEAK_0055_GRAPH_EXTRACT",
+  "target_buyers": "Enterprise Supply-Chain Risk VP, Infrastructure Project Finance & Industrial Insurers",
+  "is_wb_dark_text_arbitrage": true,
+  "is_whale_override": true,
+  "estimated_offpeak_0055_credits": 0.95,
+  "dollar_per_credit_roi": 48000.0,
+  "card_price_usd": 3600,
+  "wire_price_usd": 48000,
+  "wire_buyout_band_usd": "$48,000 / yr Supply-Chain Dark-Graph Seat (Replaces $150k Vendor Feeds)",
+  "wire_memo": "AWX-ORD-v_wolf_wb14_multitrack_supply_power_",
+  "distinct_hit_entities": 138,
+  "median_dedup_exposure_usd": 145208.0,
+  "total_capped_statutory_usd": 550974293.28,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-14",
+  "created_at_utc": "2026-12-21T02:01:47Z"
+}

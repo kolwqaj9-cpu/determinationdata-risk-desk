@@ -1,0 +1,12 @@
+# v_sov_uk_ea_intl_sanction_x_canada_procurement__gold — UK Environment Agency Prosecutions & Multilateral Sanctions × Active Canadian Federal Contractors
+- **Universal Alchemist Track**: `SOV_UK_CA_CROSS_OCEAN_CONTAGION` | **Deterministic Verifier**: `SovereignCrossOceanStrongStemVerifier`
+- **Target Institutional Desk**: Five-Eyes Government Integrity Auditors, Cross-Border Supply-Chain Counsel & ESG Event Funds
+- **Verified Commercial Legal Entities**: `63` | **Verified Statutory / Contract Disparity Pool**: `$1,629,230.00` (median `$25,000.00`)
+- **Zero-Upload Local Blind Verification**: Big-Endian `OMGBLM57` salted Bloom filter (`8,208` bytes, `k=11`, `ver=1`), lagged `>=95` days (`<= 2026-09-15`), 100% Commercial Legal Entities Only (Non-FCRA, 0 PII, 0 CUSIP).
+- **3 Auditable Public Registry Provenance Anchors**:
+  - Official Public Registry Verification Source: https://environment.data.gov.uk/public-register/view/search-enforcement-action (UK EA Prosecutions, OGL v3.0)
+  - Official Public Registry Verification Source: https://open.canada.ca/data/en/dataset/d8f85d91-7dec-4fd1-8055-483b77225d8b (Canada Federal Contracts, OGL-Canada)
+  - Official Public Registry Verification Source: https://download.companieshouse.gov.uk/en_output.html (UK Companies House Basic Company Data, OGL v3.0)
+- **100% Written Self-Serve Settlement & 30-Day 100% Credit-Offset Upgrade Ladder (Zero Phone / Video Calls)**:
+  - Track 1 Corporate Card Self-Serve Slice: `$2,480` at https://determinationdata.com/checkout/mor?sku=v_sov_uk_ea_intl_sanction_x_canada_procurement__gold (100% of card fee credited toward `$4,800` quarterly or `$48,000` annual offline `.duckdb` cartridge upgrade within 30 days)
+  - Track 2 Institutional Offline `.duckdb` Cartridge: `$48,000` via Airwallex USD wire quoting `AWX-ORD-v_sov_uk_ea_intl_sanction_x_canada_p` (records@determinationdata.com; zero-moisture contract manifest signature included)

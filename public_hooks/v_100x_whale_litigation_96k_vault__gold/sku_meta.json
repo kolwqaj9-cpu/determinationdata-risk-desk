@@ -1,0 +1,18 @@
+{
+  "sku_id": "v_100x_whale_litigation_96k_vault__gold",
+  "title": "Litigation Finance & Statutory Recovery >=10M USD Contradiction Whale Dossiers",
+  "dimension_id": "D6_GREEN_FACADE_RED_CLIFF",
+  "target_buyers": "Institutional Litigation Finance Funds, Special Situations Recovery & Qui Tam Research Counsel",
+  "is_100x_clearinghouse": true,
+  "is_whale_override": true,
+  "card_price_usd": 4800,
+  "wire_price_usd": 96000,
+  "wire_buyout_band_usd": "$96,000 / yr Track Seat",
+  "wire_memo": "AWX-LIT-WHALE96K",
+  "distinct_hit_entities": 54,
+  "median_dedup_exposure_usd": 34545828.5,
+  "total_capped_statutory_usd": 5087024441.66,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-13",
+  "created_at_utc": "2026-12-20T15:04:32Z"
+}

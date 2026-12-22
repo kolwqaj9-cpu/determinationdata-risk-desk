@@ -1,0 +1,12 @@
+# v_x03_corporate_unclaimed_escheatment_arbitrage__gold — Commercial Corporate Unclaimed Property & Statutory Escheatment Recovery Arbitrage Vault
+- **Universal Alchemist Track**: `X03_CORP_ESCHEATMENT_WATERFALL` | **Deterministic Verifier**: `X03CorporateUnclaimedArbitrageVerifier`
+- **Target Institutional Desk**: Distressed Trade-Claim Buyers, Corporate Escheatment Recovery Specialists & Restructuring Advisors
+- **Verified Commercial Legal Entities**: `1,205` | **Verified Statutory / Contract Disparity Pool**: `$3,249,690.56` (median `$1,850.00`)
+- **Zero-Upload Local Blind Verification**: Big-Endian `OMGBLM57` salted Bloom filter (`8,208` bytes, `k=11`, `ver=1`), lagged `>=95` days (`<= 2026-09-15`), 100% Commercial Legal Entities Only (Non-FCRA, 0 PII, 0 CUSIP).
+- **3 Auditable Public Registry Provenance Anchors**:
+  - Official Public Registry Verification Source: https://data.austintexas.gov/ (Municipal & State Commercial Unclaimed Property Schedules, Public Record)
+  - Official Public Registry Verification Source: https://data.providenceri.gov/ (Commercial Unclaimed Property Statutory Ledger, Public Record)
+  - Official Public Registry Verification Source: https://www.uniformlaws.org/committees/community-home?CommunityKey=4b7c796a-f158-47bc-b5b1-f3f9a6e404fa (RUUPA Corporate Escheatment Reference)
+- **100% Written Self-Serve Settlement & 30-Day 100% Credit-Offset Upgrade Ladder (Zero Phone / Video Calls)**:
+  - Track 1 Corporate Card Self-Serve Slice: `$2,480` at https://determinationdata.com/checkout/mor?sku=v_x03_corporate_unclaimed_escheatment_arbitrage__gold (100% of card fee credited toward `$4,800` quarterly or `$42,000` annual offline `.duckdb` cartridge upgrade within 30 days)
+  - Track 2 Institutional Offline `.duckdb` Cartridge: `$42,000` via Airwallex USD wire quoting `AWX-ORD-v_x03_corporate_unclaimed_escheatmen` (records@determinationdata.com; zero-moisture contract manifest signature included)

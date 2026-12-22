@@ -1,0 +1,20 @@
+{
+  "sku_id": "v_q1_safe_harbor_audit_receipt_rail__gold",
+  "title": "Pre-Transaction Safe-Harbor Cryptographic Statutory Compliance Receipt Rail & CI/CD Gate",
+  "dimension_id": "D8_PIT_QUANT_AGENT_PANEL",
+  "question_origin": "Q1_DIM1_SAFE_HARBOR_AUDIT_RECEIPT",
+  "live_production_endpoint": "https://determinationdata.com/api/v1/safe-harbor/receipt",
+  "target_buyers": "Enterprise CFOs, AP/ERP Payment Agents, Procurement CI/CD Pipelines & Trade-Finance Compliance",
+  "is_12dim_emergent": true,
+  "is_whale_override": true,
+  "card_price_usd": 2500,
+  "wire_price_usd": 48000,
+  "wire_buyout_band_usd": "$2,500 Metered / $48,000 Annual Unlimited Safe-Harbor Rail",
+  "wire_memo": "AWX-ORD-v_q1_safe_harbor_audit_receipt_rail_",
+  "distinct_hit_entities": 1200,
+  "median_dedup_exposure_usd": 2500.0,
+  "total_capped_statutory_usd": 26744805519.55,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-15",
+  "created_at_utc": "2026-12-22T04:01:32Z"
+}

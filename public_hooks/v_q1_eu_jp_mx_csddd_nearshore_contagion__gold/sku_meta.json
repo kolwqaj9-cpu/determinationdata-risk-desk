@@ -1,0 +1,20 @@
+{
+  "sku_id": "v_q1_eu_jp_mx_csddd_nearshore_contagion__gold",
+  "title": "EU CSDDD · Japan/Korea · Mexico Nearshoring Multinational Tier-2 Statutory Contagion Vault",
+  "dimension_id": "D3_SOVEREIGN_HEAVY_ASSET_CONTAGION",
+  "question_origin": "Q1_DIM2_EU_JP_KR_MX_CSDDD_CONTAGION",
+  "live_production_endpoint": "https://determinationdata.com/api/v1/csddd-global/screen",
+  "target_buyers": "EU CSDDD / German LkSG / US UFLPA Multinational Supply-Chain Compliance & Cross-Border M&A Desks",
+  "is_12dim_emergent": true,
+  "is_whale_override": true,
+  "card_price_usd": 3600,
+  "wire_price_usd": 48000,
+  "wire_buyout_band_usd": "$48,000 / yr EU CSDDD & Nearshore Supply-Chain Seat",
+  "wire_memo": "AWX-ORD-v_q1_eu_jp_mx_csddd_nearshore_contag",
+  "distinct_hit_entities": 923,
+  "median_dedup_exposure_usd": 450000.0,
+  "total_capped_statutory_usd": 469242870.46,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-15",
+  "created_at_utc": "2026-12-22T04:01:33Z"
+}

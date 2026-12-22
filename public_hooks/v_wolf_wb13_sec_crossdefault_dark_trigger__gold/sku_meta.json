@@ -1,0 +1,21 @@
+{
+  "sku_id": "v_wolf_wb13_sec_crossdefault_dark_trigger__gold",
+  "title": "SEC Filing Cross-Default & Going-Concern Footnote x Grassroots Statutory Breach Desk",
+  "dimension_id": "D13_SEC_DARK_FOOTNOTE_CROSS_DEFAULT",
+  "wb_pipeline_tag": "HY4_0CRED_FILTER_TO_OFFPEAK_0055_DS41_8IN1",
+  "target_buyers": "Distressed Corporate Credit Hedge Funds, Syndicated Loan Covenant Desks & Convertible Bond Pods",
+  "is_wb_dark_text_arbitrage": true,
+  "is_whale_override": true,
+  "estimated_offpeak_0055_credits": 0.95,
+  "dollar_per_credit_roi": 60000.0,
+  "card_price_usd": 4800,
+  "wire_price_usd": 60000,
+  "wire_buyout_band_usd": "$60,000 / yr Credit Covenant Desk Seat",
+  "wire_memo": "AWX-ORD-v_wolf_wb13_sec_crossdefault_dark_tr",
+  "distinct_hit_entities": 138,
+  "median_dedup_exposure_usd": 145208.0,
+  "total_capped_statutory_usd": 550974293.28,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-14",
+  "created_at_utc": "2026-12-21T02:01:47Z"
+}
