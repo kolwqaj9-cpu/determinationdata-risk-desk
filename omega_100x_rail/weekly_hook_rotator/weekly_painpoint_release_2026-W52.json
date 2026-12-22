@@ -1,11 +1,11 @@
 {
   "schema": "OMEGA_WEEKLY_PAINPOINT_HOOK_ROTATION_V1",
   "epoch_week": "2026-W52",
-  "generated_at": "2026-12-22 18:00:17",
+  "generated_at": "2026-12-22 18:04:36",
   "anti_abandonment_policy": "Weekly rolling pain-point Release & Dataset Card refresh across 66+44 free platforms (never static v0.1.0)",
   "tier_routing_counts": {
     "S_TIER_FULL_110_PUSH": 50,
-    "A_TIER_CORE_66_DRIP": 53,
+    "A_TIER_CORE_66_DRIP": 54,
     "B_TIER_LLMS_M2M402_HEAT_GATED": 45,
     "B_TO_S_AUTO_PROMOTED_BY_402_HEAT": 4
   },
