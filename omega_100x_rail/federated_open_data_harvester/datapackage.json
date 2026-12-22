@@ -3,7 +3,7 @@
   "name": "strata-omega-global-statutory-clearinghouse-catalog",
   "title": "Strata Data LLC \u2014 Global Commercial Corporate Statutory Risk & OSEID Clearinghouse Catalog",
   "homepage": "https://determinationdata.com",
-  "total_resources": 143,
+  "total_resources": 148,
   "resources": [
     {
       "name": "sku_a32_r4033_csw",
@@ -928,7 +928,7 @@
       "title": "v_wolf_op2_phoenix_chameleon_2hop__gold",
       "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_op2_phoenix_chameleon_2hop__gold",
       "mediatype": "application/vnd.apache.parquet",
-      "card_price_usd": 2980.0,
+      "card_price_usd": 1980.0,
       "annual_wire_usd": 36000.0,
       "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_op2_phoenix_chameleon_2hop__gold"
     },
@@ -937,7 +937,7 @@
       "title": "v_wolf_op1_bid_protest_10day_sniper__gold",
       "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_op1_bid_protest_10day_sniper__gold",
       "mediatype": "application/vnd.apache.parquet",
-      "card_price_usd": 4800.0,
+      "card_price_usd": 1980.0,
       "annual_wire_usd": 48000.0,
       "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_op1_bid_protest_10day_sniper__gold"
     },
@@ -1291,6 +1291,51 @@
       "card_price_usd": 1980.0,
       "annual_wire_usd": 36000.0,
       "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_x08_us_ca_gov_enterprise_pricing_disparity__gold"
+    },
+    {
+      "name": "v_wolf_d3_k_heavy_osha_x_s1_paca_cbp-gold",
+      "title": "v_wolf_d3_k_heavy_osha_x_s1_paca_cbp__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d3_k_heavy_osha_x_s1_paca_cbp__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_d3_k_heavy_osha_x_s1_paca_cbp__gold"
+    },
+    {
+      "name": "v_wolf_d6_pa_sales_use_x_5500_cliff-gold",
+      "title": "v_wolf_d6_pa_sales_use_x_5500_cliff__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d6_pa_sales_use_x_5500_cliff__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_d6_pa_sales_use_x_5500_cliff__gold"
+    },
+    {
+      "name": "v_wolf_d4_5500_cliff_x_ny_liquor_qu-gold",
+      "title": "v_wolf_d4_5500_cliff_x_ny_liquor_qu__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d4_5500_cliff_x_ny_liquor_qu__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_d4_5500_cliff_x_ny_liquor_qu__gold"
+    },
+    {
+      "name": "v_wb_v22_d12_918da3-gold",
+      "title": "v_wb_v22_d12_918da3__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wb_v22_d12_918da3__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 28000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wb_v22_d12_918da3__gold"
+    },
+    {
+      "name": "v_wolf_d3_5500_cliff_x_intl_opensan-gold",
+      "title": "v_wolf_d3_5500_cliff_x_intl_opensan__gold",
+      "path": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d3_5500_cliff_x_intl_opensan__gold",
+      "mediatype": "application/vnd.apache.parquet",
+      "card_price_usd": 1980.0,
+      "annual_wire_usd": 24000.0,
+      "m2m_checkout_api": "https://determinationdata.com/checkout/mor?sku=v_wolf_d3_5500_cliff_x_intl_opensan__gold"
     }
   ]
 }

@@ -3,8 +3,8 @@
   "@id": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/omega_100x_rail/federated_open_data_harvester/dcat_us_v11_catalog.json",
   "@type": "dcat:Catalog",
   "conformsTo": "https://project-open-data.cio.gov/v1.1/schema",
-  "generated_at": "2026-12-21 14:22:12",
-  "total_datasets_indexed": 143,
+  "generated_at": "2026-12-22 12:03:01",
+  "total_datasets_indexed": 148,
   "dataset": [
     {
       "@type": "dcat:Dataset",
@@ -3435,6 +3435,126 @@
           "@type": "dcat:Distribution",
           "mediaType": "application/vnd.apache.parquet",
           "accessURL": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_x08_us_ca_gov_enterprise_pricing_disparity__gold"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "v_wolf_d3_k_heavy_osha_x_s1_paca_cbp__gold",
+      "title": "Strata Statutory Clearinghouse \u2014 v_wolf_d3_k_heavy_osha_x_s1_paca_cbp__gold",
+      "description": "Zero-PII commercial corporate statutory cross-registry dataset (v_wolf_d3_k_heavy_osha_x_s1_paca_cbp__gold). Local OMGBLM57 zero-knowledge Bloom filter + >=95-day lagged sample Parquet.",
+      "accessLevel": "public",
+      "license": "https://determinationdata.com/oem.html",
+      "publisher": {
+        "@type": "org:Organization",
+        "name": "Strata Data LLC (Determination Data)"
+      },
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/json",
+          "accessURL": "https://determinationdata.com/checkout/mor?sku=v_wolf_d3_k_heavy_osha_x_s1_paca_cbp__gold"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "accessURL": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d3_k_heavy_osha_x_s1_paca_cbp__gold"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "v_wolf_d6_pa_sales_use_x_5500_cliff__gold",
+      "title": "Strata Statutory Clearinghouse \u2014 v_wolf_d6_pa_sales_use_x_5500_cliff__gold",
+      "description": "Zero-PII commercial corporate statutory cross-registry dataset (v_wolf_d6_pa_sales_use_x_5500_cliff__gold). Local OMGBLM57 zero-knowledge Bloom filter + >=95-day lagged sample Parquet.",
+      "accessLevel": "public",
+      "license": "https://determinationdata.com/oem.html",
+      "publisher": {
+        "@type": "org:Organization",
+        "name": "Strata Data LLC (Determination Data)"
+      },
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/json",
+          "accessURL": "https://determinationdata.com/checkout/mor?sku=v_wolf_d6_pa_sales_use_x_5500_cliff__gold"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "accessURL": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d6_pa_sales_use_x_5500_cliff__gold"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "v_wolf_d4_5500_cliff_x_ny_liquor_qu__gold",
+      "title": "Strata Statutory Clearinghouse \u2014 v_wolf_d4_5500_cliff_x_ny_liquor_qu__gold",
+      "description": "Zero-PII commercial corporate statutory cross-registry dataset (v_wolf_d4_5500_cliff_x_ny_liquor_qu__gold). Local OMGBLM57 zero-knowledge Bloom filter + >=95-day lagged sample Parquet.",
+      "accessLevel": "public",
+      "license": "https://determinationdata.com/oem.html",
+      "publisher": {
+        "@type": "org:Organization",
+        "name": "Strata Data LLC (Determination Data)"
+      },
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/json",
+          "accessURL": "https://determinationdata.com/checkout/mor?sku=v_wolf_d4_5500_cliff_x_ny_liquor_qu__gold"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "accessURL": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d4_5500_cliff_x_ny_liquor_qu__gold"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "v_wb_v22_d12_918da3__gold",
+      "title": "Strata Statutory Clearinghouse \u2014 v_wb_v22_d12_918da3__gold",
+      "description": "Zero-PII commercial corporate statutory cross-registry dataset (v_wb_v22_d12_918da3__gold). Local OMGBLM57 zero-knowledge Bloom filter + >=95-day lagged sample Parquet.",
+      "accessLevel": "public",
+      "license": "https://determinationdata.com/oem.html",
+      "publisher": {
+        "@type": "org:Organization",
+        "name": "Strata Data LLC (Determination Data)"
+      },
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/json",
+          "accessURL": "https://determinationdata.com/checkout/mor?sku=v_wb_v22_d12_918da3__gold"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "accessURL": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wb_v22_d12_918da3__gold"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "v_wolf_d3_5500_cliff_x_intl_opensan__gold",
+      "title": "Strata Statutory Clearinghouse \u2014 v_wolf_d3_5500_cliff_x_intl_opensan__gold",
+      "description": "Zero-PII commercial corporate statutory cross-registry dataset (v_wolf_d3_5500_cliff_x_intl_opensan__gold). Local OMGBLM57 zero-knowledge Bloom filter + >=95-day lagged sample Parquet.",
+      "accessLevel": "public",
+      "license": "https://determinationdata.com/oem.html",
+      "publisher": {
+        "@type": "org:Organization",
+        "name": "Strata Data LLC (Determination Data)"
+      },
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/json",
+          "accessURL": "https://determinationdata.com/checkout/mor?sku=v_wolf_d3_5500_cliff_x_intl_opensan__gold"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "accessURL": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_d3_5500_cliff_x_intl_opensan__gold"
         }
       ]
     }
