@@ -1,0 +1,20 @@
+{
+  "sku_id": "v_wolf_op2_phoenix_chameleon_2hop__gold",
+  "title": "2-Hop Phoenix & Chameleon Successor Shell Facility-Fingerprint Contagion Graph",
+  "dimension_id": "D7_CHAMELEON_SHELL_2HOP",
+  "mother_operator_id": "OP2_PHOENIX_CHAMELEON_2HOP_LOCATOR",
+  "target_buyers": "Commercial Factoring, Equipment Leasing, Fleet MGA Underwriters & Customs Surety Desks",
+  "is_high_dim_operator": true,
+  "is_whale_override": true,
+  "card_price_usd": 1980,
+  "wire_price_usd": 36000,
+  "wire_buyout_band_usd": "$36,000 / yr Anti-Chameleon Graph Seat",
+  "wire_memo": "AWX-ORD-v_wolf_op2_phoenix_chameleon_2hop__g",
+  "distinct_hit_entities": 4884,
+  "median_dedup_exposure_usd": 113006.0,
+  "total_capped_statutory_usd": 8732156792.97,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-14",
+  "created_at_utc": "2026-12-21T22:01:13Z",
+  "verifiable_95d_public_anchors": 3
+}

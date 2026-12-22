@@ -1,0 +1,19 @@
+{
+  "sku_id": "v_r3_us_macro_real_economy_hard_default_index__gold",
+  "title": "US Real-Economy High-Frequency Hard Statutory Default Nowcast Index (81-Month Series × Treasury Curve & Freight PPI)",
+  "dimension_id": "D8_PIT_QUANT_AGENT_PANEL",
+  "elevation_round": "ROUND_3",
+  "proposal_id": "R3_C_US_MACRO_REAL_ECONOMY_HARD_DEFAULT_INDEX",
+  "target_buyers": "Global Macro Hedge Funds, Sovereign Wealth Asset-Allocation & Rates/Credit Strategy Desks",
+  "is_whale_override": true,
+  "card_price_usd": 4800,
+  "wire_price_usd": 72000,
+  "wire_memo": "AWX-ORD-v_r3_us_macro_real_economy_hard_defa",
+  "distinct_hit_entities": 81,
+  "median_dedup_exposure_usd": 2571414.67,
+  "total_capped_statutory_usd": 27186116296.88,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-14",
+  "created_at_utc": "2026-12-21T01:58:05Z",
+  "verifiable_95d_public_anchors": 3
+}

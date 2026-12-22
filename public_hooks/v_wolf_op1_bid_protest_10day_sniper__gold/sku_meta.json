@@ -1,0 +1,20 @@
+{
+  "sku_id": "v_wolf_op1_bid_protest_10day_sniper__gold",
+  "title": "10-Day Procurement Bid-Protest Prime & Subcontractor Statutory Disqualification Pack",
+  "dimension_id": "D11_BID_PROTEST_10DAY_DISQUAL",
+  "mother_operator_id": "OP1_BID_PROTEST_10DAY_SNIPER",
+  "target_buyers": "Government Contracts Bid-Protest Law Firms (FAR Part 9) & Competing Prime Bidders",
+  "is_high_dim_operator": true,
+  "is_whale_override": true,
+  "card_price_usd": 1980,
+  "wire_price_usd": 48000,
+  "wire_buyout_band_usd": "$15,000 Single Protest / $48,000 Annual Law-Firm Seat",
+  "wire_memo": "AWX-ORD-v_wolf_op1_bid_protest_10day_sniper_",
+  "distinct_hit_entities": 1485,
+  "median_dedup_exposure_usd": 79439.0,
+  "total_capped_statutory_usd": 3101419444.99,
+  "bloom_bytes": 8208,
+  "sample_cutoff_date": "2026-09-14",
+  "created_at_utc": "2026-12-21T22:01:12Z",
+  "verifiable_95d_public_anchors": 3
+}
