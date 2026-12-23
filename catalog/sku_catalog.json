@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 19:01:19",
+  "updated_at": "2026-12-23 21:01:11",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -156,6 +156,16 @@
       "zenodo_ok": false,
       "zenodo_doi_url": "",
       "sample_sha16": "5d0497968cf14ed1"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-018",
+      "title": "Payer-Vendor Contagion Risk in Mid-Market Legal M&A Due Diligence (DD-OMEGA-AUTO-018)",
+      "full_rows": 1997,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-018-epa-multifacility-osha-stress-sample",
+      "zenodo_ok": false,
+      "zenodo_doi_url": "",
+      "sample_sha16": "fbf5b5d4637c82cf"
     }
   ]
 }
