@@ -1,0 +1,51 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Determination Data Public SKU Feed",
+    "version": "1.1.0",
+    "contact": {
+      "email": "records@determinationdata.com"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://determinationdata.com"
+    }
+  ],
+  "paths": {
+    "/checkout/mor": {
+      "get": {
+        "summary": "Self-serve SKU checkout (HTML/JSON)",
+        "parameters": [
+          {
+            "name": "sku",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "DD-NS-DECOM-01",
+                "DD-US-FMCSA-HM-02",
+                "DD-UK-EA-HAZARD-03",
+                "DD-NO-SODIR-4D-04",
+                "DD-UK-NESO-GRID-05",
+                "DD-UK-EMIS-MISMATCH-06",
+                "DD-APEX-3HOP-07",
+                "DD-UK-4HOP-UBO-08",
+                "DD-US-4HOP-CRASH-09",
+                "DD-OMEGA-3BRAIN-10",
+                "DD-OMEGA-5HOP-SPIRAL-11",
+                "DD-OMEGA-AUTO-012"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  }
+}
