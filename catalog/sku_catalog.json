@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 15:18:56",
+  "updated_at": "2026-12-23 16:13:19",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -95,7 +95,8 @@
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-3brain-osha-mcmis-u0-tri-risk-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25555809"
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25555809",
+      "sample_sha16": "9a7f653fe1870c3a"
     },
     {
       "sku": "DD-OMEGA-5HOP-SPIRAL-11",
@@ -115,6 +116,26 @@
       "zenodo_ok": false,
       "zenodo_doi_url": "",
       "sample_sha16": "2aa8b3973d5d3677"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-013",
+      "title": "US Mid-Tier Dual-Penalty Carriers: OOS Orders x Revocations x Highway Crashes x OSHA (DD-OMEGA-AUTO-013)",
+      "full_rows": 410,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-013-midtier-oos-revoked-evaders-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25557951",
+      "sample_sha16": "d5e74d82a64dd982"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-014",
+      "title": "US Mid-Tier Pension & Cashflow Stress: DOL Form 5500-SF x OSHA x EPA (DD-OMEGA-AUTO-014)",
+      "full_rows": 4947,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-014-midtier-pension-epa-osha-sample",
+      "zenodo_ok": false,
+      "zenodo_doi_url": "",
+      "sample_sha16": "350cb516804fc19a"
     }
   ]
 }
