@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 16:15:03",
+  "updated_at": "2026-12-23 16:58:21",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -136,6 +136,26 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25558007",
       "sample_sha16": "350cb516804fc19a"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-015",
+      "title": "IRS-990 Payer-Vendor Risk Contagion: Contract USD x OSHA x EPA (私募信贷违约) (DD-OMEGA-AUTO-015)",
+      "full_rows": 3965,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-015-irs990-payer-vendor-contagion-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25559080",
+      "sample_sha16": "1e529a0577207b50"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-016",
+      "title": "Private Credit Defaults: Mid-Market Hidden-Risk Contagion Dataset (DD-OMEGA-AUTO-016)",
+      "full_rows": 1549,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-016-dol-2024-2025-yoy-deterioration-sample",
+      "zenodo_ok": false,
+      "zenodo_doi_url": "",
+      "sample_sha16": "5d0497968cf14ed1"
     }
   ]
 }
