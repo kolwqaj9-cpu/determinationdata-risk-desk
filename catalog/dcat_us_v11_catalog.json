@@ -268,6 +268,44 @@
           "accessURL": "https://doi.org/10.5281/zenodo.25558007"
         }
       ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-015",
+      "title": "IRS-990 Payer-Vendor Risk Contagion: Contract USD x OSHA x EPA (私募信贷违约) (DD-OMEGA-AUTO-015)",
+      "description": "Strictly capped 100-row sample (3965 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-015",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-015-irs990-payer-vendor-contagion-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25559080"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-016",
+      "title": "Private Credit Defaults: Mid-Market Hidden-Risk Contagion Dataset (DD-OMEGA-AUTO-016)",
+      "description": "Strictly capped 100-row sample (1549 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-016",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-016-dol-2024-2025-yoy-deterioration-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": ""
+        }
+      ]
     }
   ]
 }
