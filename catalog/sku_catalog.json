@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 11:22:27",
+  "updated_at": "2026-12-23 11:31:13",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -96,6 +96,15 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-3brain-osha-mcmis-u0-tri-risk-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550810"
+    },
+    {
+      "sku": "DD-OMEGA-5HOP-SPIRAL-11",
+      "title": "OMEGA 5-Domain Death Spiral: DOL 5500 x OSHA x MCMIS x U0 x U7",
+      "full_rows": 5000,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-5hop-dol-osha-mcmis-u0-u7-spiral-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25551001"
     }
   ]
 }
