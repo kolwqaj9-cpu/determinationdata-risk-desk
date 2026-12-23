@@ -1,0 +1,2556 @@
+{
+  "schema": "STRATA_PROPHET_BLINDBOX_V1",
+  "sealed_at_utc": "2026-12-23T12:15:44Z",
+  "salt": "STRATA_PROPHET_202612::",
+  "total_commitments": 500,
+  "merkle_root_sha256": "5024afa65e143c17a18b9d9f5093dd6c3c109c74dff23e92992bb50663df8854",
+  "disclaimer": "Objective aggregation of public government enforcement and registration record identifiers only; does not constitute subjective legal characterization or consumer credit evaluation.",
+  "category_distribution": {
+    "MIDTIER_OOS_REVOKED_CRASH": 336,
+    "YOY_2025_PENSION_DETERIORATION": 164
+  },
+  "top10_jurisdictions": [
+    [
+      "TX",
+      48
+    ],
+    [
+      "CA",
+      39
+    ],
+    [
+      "NJ",
+      33
+    ],
+    [
+      "NY",
+      23
+    ],
+    [
+      "PA",
+      22
+    ],
+    [
+      "GA",
+      21
+    ],
+    [
+      "OH",
+      20
+    ],
+    [
+      "MI",
+      17
+    ],
+    [
+      "VA",
+      17
+    ],
+    [
+      "FL",
+      17
+    ]
+  ],
+  "commitments": [
+    {
+      "commitment_sha256": "f3ebba7e0829b6c27e95eddf0bd2748293da08ea85abd435cc730887430ce162",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MI"
+    },
+    {
+      "commitment_sha256": "3d84f14045c6f73486283c60f0b67869f5b8aa30aa981580c6ec806676d116a5",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AL"
+    },
+    {
+      "commitment_sha256": "2abbe9a0689a89cef1a3c675fcadae03a79fef175e6cb0e71f598f7e37552cb4",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "WA"
+    },
+    {
+      "commitment_sha256": "7578452eb0e668ae68c4853c5737a2c7673e244e3909583b565582742430c49e",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NY"
+    },
+    {
+      "commitment_sha256": "908fff7840d7ad4fed057c68ae7fdcb4a7092767e10fd0027a6bc9172b82dc44",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "c369c9981678319e72d0f8c8bf4e07ace81f3c76ed1c750606f25013a424b1ff",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "WV"
+    },
+    {
+      "commitment_sha256": "f15dcce6bc00872dc1ea05bcc1312d874108d419022c358ef217fb866a885125",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "UT"
+    },
+    {
+      "commitment_sha256": "c144d10060db965bd0172f1e2bfed1ecd1232a56734381bf8fd5c4fb4ce5c345",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "OK"
+    },
+    {
+      "commitment_sha256": "2fda3f870be48f295f51a01534f8633f5f7a9af8c76ec0f447b5f4ff665c0fef",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "IN"
+    },
+    {
+      "commitment_sha256": "2a4d4587e70925dd7b1e38d8169cf1c91c883561f5c276f4f89b02cd33f73df5",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "GA"
+    },
+    {
+      "commitment_sha256": "62aebf1d52f80ff10345368db59a0c9d69523234b4cda01ab7e2b4b616d07cb4",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "LA"
+    },
+    {
+      "commitment_sha256": "1b480d4f856c820fb20608fa305ecf91aa20e85ca32adb72d50e8c54f4aad0b9",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "305228071daa3942c032f83a81c3ac3b95978b763bb7dc3912f051ccec76a28e",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MD"
+    },
+    {
+      "commitment_sha256": "5d36cd49b9164c6a6eec3498c736939a74190c744dd4fcfd28571d20945e6f38",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "WA"
+    },
+    {
+      "commitment_sha256": "d4e681c020c28643909f4cbf9a7e874201a0b5ae4daab69788c6c507aff84573",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "9d9af0b2ae0b5ecd25590ca2ef37a2a9ad2d0ef3090de5bda674bb7caa45a77a",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "VA"
+    },
+    {
+      "commitment_sha256": "5e8d4067c81863607fd8ada2004ef87673a0f9d7db7cda951577fb836926f835",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "KY"
+    },
+    {
+      "commitment_sha256": "44cd2234f458e4c38c2c217d64a0719e153d141ac2dbb3b36242120e09ed0adf",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MO"
+    },
+    {
+      "commitment_sha256": "8189778038b0cd4e31ca312142f311a11a49109d7e7bd69e8e5e64f938d4b904",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "GA"
+    },
+    {
+      "commitment_sha256": "9a8ff04882d9689a37c6341d4b062bc1216b0f9371be51846982d4dd19b6d59c",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "VA"
+    },
+    {
+      "commitment_sha256": "240739429672c66d84fec6a0ad8db46a7033e7016530ade9df2fbdd0108949cf",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "ID"
+    },
+    {
+      "commitment_sha256": "3ee38a406f7201fd431c67eaffbc90bdc6e36669f6d966d266894cd1ec68a4e5",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NY"
+    },
+    {
+      "commitment_sha256": "2e3a10b03943eb755035621bbb25383d830b89e8657a228c819afcfe7e9b75ec",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "VA"
+    },
+    {
+      "commitment_sha256": "5a6382d4ba466c34985c5407e4538a9d0e3f9947bdb1934a57b6f7c2a9a32542",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "c508807a4f0074217b68fd1f6fb4306c8f362bf3d3fb2327ef92543ccaeee2df",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "ce098c925958493314d303bd615febd68834a274acee206b648a19a18d8b5452",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "WY"
+    },
+    {
+      "commitment_sha256": "be6bd7a96f6d6d4df46192f250caa68defa4771420bb97ecb05232fb464c1b69",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AZ"
+    },
+    {
+      "commitment_sha256": "5b806a90ecfdcd58025f23dc68c55d797261a2d7d5a0aaaa1050fe8866b787a6",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MD"
+    },
+    {
+      "commitment_sha256": "ab19b9d1f975e3b263c553df0e418e0c10142291cac522bd6834299aa15fb0f2",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "6a989fcdfb7ce5ee690c98d2d832ba686729051e1239e7157577e3090956d6d5",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "c984f00443758e71ad27adf7f9839869ec1b4cd54633ce1673bb58718781eeb3",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MA"
+    },
+    {
+      "commitment_sha256": "3cacc63769bea4e4560f84b777c43e026df8fd480d5db091a0c8b1a439cd2104",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "c4d2236b28b741b58e50560ee72a6374bfd2357f5683f8a91106c2528d4f7f7e",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "088cf5bc04b777d72531ec3830c39aa69e9cd0a2d0ba02207752258b0055d93f",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "72f74fca189c15c74b558b18b804c22690dc3e44ae7a7dcd67471d2b9551e618",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AZ"
+    },
+    {
+      "commitment_sha256": "614fa25af0754676b232e051063bf5ea64c6d8aac1a4bc93e80daed7f789d0d2",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AZ"
+    },
+    {
+      "commitment_sha256": "2ef274570d81aedb0043ecb544f57cc7b5ee42a7831fca2b8b92cff7899359b9",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NV"
+    },
+    {
+      "commitment_sha256": "936848c16b4220205d501626fabf6add335f30aae9035159d7d262f7dcb990ac",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "LA"
+    },
+    {
+      "commitment_sha256": "8ccea1abe16f14f3d8a913415777631cdf4be29556009fa833958a84a7326d6d",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "PA"
+    },
+    {
+      "commitment_sha256": "8abc7c1905948b0bab031775cc7710c57237535ab7b6dfcdbcb025b956837219",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NE"
+    },
+    {
+      "commitment_sha256": "8647ad6a607875045b4f1b535673eecab33144fdf0f05ae3a8bb513ad04b7ea0",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MO"
+    },
+    {
+      "commitment_sha256": "8ff44d07cbcab118e57c799f6ae0d96b31596000956b558ad848e694da8a30a0",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "KY"
+    },
+    {
+      "commitment_sha256": "9c6da9aeb599e5185f4720965bcbc4050369274e109a3642d64825901b213fbd",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AL"
+    },
+    {
+      "commitment_sha256": "5bb1c7e2209c42cedaa15a053932a241113c2c935b291c246dbf74bd557d9d4d",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AR"
+    },
+    {
+      "commitment_sha256": "0a84d762d53fd1455652c65c567c181b38df8f52dfc3f7309729aec736bdeba2",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "c92a563ec07e13f2d092169e9fdd5eea53a29c9a65998645e55f0e3cd54df2fc",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "GA"
+    },
+    {
+      "commitment_sha256": "ac0f472865fa9f149cdcb0d3d21873b7896e249feef01347d73243ed0aa40478",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "905c79afcbcae0df415adef14625a6a5383809c85fb94e14f5f635e2cfc1b87b",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "PA"
+    },
+    {
+      "commitment_sha256": "789b2df68baead532411f85c9d3798a35896f68d7886bcd72b53dab0b0ea99e3",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "GA"
+    },
+    {
+      "commitment_sha256": "d6727875a8a2ed0ffd7d3dd5bf08f0aa3ca3b98d122fc83307156a4384ea00f6",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TN"
+    },
+    {
+      "commitment_sha256": "9556e9efc7de8557653a2d8d1711ee7e130766d84aed1f95dccf5e2714cab57d",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "GA"
+    },
+    {
+      "commitment_sha256": "e1995fcea234d93ff06440cfcf008faa78517992fe8c5aab051e131f557c8182",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "PA"
+    },
+    {
+      "commitment_sha256": "ae97a9e76e3f16ed4dba97c01522503919239e7cdcdf219d9062ffc9c2f7d977",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TN"
+    },
+    {
+      "commitment_sha256": "8453c537ab07fdfe3d9fb9b6f22b70e6185627f5a6c3d33f45dffda17a32df57",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "7bc0a0108e761e18718faf22f98893181d05dd6f5961b5c03e0322570985bc31",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "d7d74319899aefa445a5e6b6e23e47a90a6f51005307992891e4f2aaa9fb5c9b",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "deb1be9e7fdbd75ebed5861927158bf1e533654c151530b5d2934a6bebf9beb0",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "67426846353fdda9d0715023278d3184d69fd5065d9afd45818357b88485dbe6",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "e0519e6b9099148817dbdc61f2f04980983815d0628bac8c3bae3c2ef1adb6f9",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "72e10b95cdfc7f78d9d9cd89f5ac764b41028faec9d2536668509ede19150ca3",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AZ"
+    },
+    {
+      "commitment_sha256": "950df1d3d97d8b4de13a850d2970a21dcaad07c00ce87a8613699d026a4acdc0",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "FL"
+    },
+    {
+      "commitment_sha256": "4115f40b17da876cb8594724b9d848ebf72baa4fe9aeab5d4c7d8fb4a0b0e265",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "6ea5846f27dad98e4a6c394c5341c8efba5d6aa1bb53ca54ef4b0c77c8a8d95a",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "77cecb56fc795d143bba0ebb2127c4f9c6c8ecf8fe38cd416b43c9b11d156cc4",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "PA"
+    },
+    {
+      "commitment_sha256": "57cacfc9b8828618e64e27c60eed9d42e39c4f5857b7a6c1c2c167af70f433d8",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MO"
+    },
+    {
+      "commitment_sha256": "2ce565b4b5f77824596d34ac92273783631c3ab525c18d12443af9f1f7726084",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "92dfa2649326e3944b5e6439c32cbbc21a2373736419c322f04dfaaf73107bf3",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MI"
+    },
+    {
+      "commitment_sha256": "e904e95840f36ebba60de486b54b5a75b310f520293206e5fd33727b19f69ef5",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "WY"
+    },
+    {
+      "commitment_sha256": "ab9ea0bf17a13d25b061927ecac89c1b9377675b8674af08734e39ee55350899",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "FL"
+    },
+    {
+      "commitment_sha256": "89864819a364ca1d2d1a2465182fb04e2d46e3e16b7361509a6b9ee80cd112da",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MA"
+    },
+    {
+      "commitment_sha256": "aaf58678d15a01e3458106be44c28817dd4b8ebd9599da9f9d60e8de43e3576f",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MS"
+    },
+    {
+      "commitment_sha256": "2e480e9fcfcbdac9ddb1bb2d99f5b679fb40df4593b3a0ca4a232f8ce9f7cf1a",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "KY"
+    },
+    {
+      "commitment_sha256": "6c69a3a107b37de75d2a260017a931c74475da53ede48f7ccf04610cf36a2bd7",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "LA"
+    },
+    {
+      "commitment_sha256": "5a77eb53074cc63fcb3460e93e71d4fb7dac253460f8e2d14b5e123a9618c787",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "7ac663d30c511bf60f6ec3310fa0acaf98b35d9a20b759e01207dea6ac4b9faa",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "7bc3ee4fbdf9bdefd690a50cba487a979d5045063364cecb79e3b89c0d93e632",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "IL"
+    },
+    {
+      "commitment_sha256": "e87e68d1077be45890f8201d037192f299afb284f7a0e79e7c71bbb251827c21",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "a9118ed35843e5d6710434f854dec2038eba5758c86aa7b531312527d0b0aead",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "OK"
+    },
+    {
+      "commitment_sha256": "8b79ccab164d4be97483bd04ce8818cc8eac5778d45ebddac8b46ee5c2cfba5a",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "LA"
+    },
+    {
+      "commitment_sha256": "fbb284b03cc99666c6f4c1f0441b7084066fd01921688d636866303b19e62080",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "bbe9a9b9b42b604a0022c8e5050efec844c9d51f4b700e2786154dffab2a28ba",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "803c00300e545bb38a2d84ea1f23c0010e470d600419db5d44cccb169d8079ea",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "1a710f35db0ac17841dc347f5a87d59747b63cd9d0c8b8fc3f6c69b41b513ed6",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MD"
+    },
+    {
+      "commitment_sha256": "e47b55fbf32cd8e35c7b9e3646900321baa7ce60b11cf91abd658b985b4ed363",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "FL"
+    },
+    {
+      "commitment_sha256": "4df17efe5fb3d2993c640248915b6ba23dbd5de9908613c989755b439e3043d9",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "d170b12ed2e4e4413ccc8d65ae1a13df69af78beb7b83900ea4f0fe72b380381",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AZ"
+    },
+    {
+      "commitment_sha256": "8012ea9490941ffe603ec41df7d64da63699376f8557259344034200aed1bd16",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "0c8f07f1559d1ee71e4330fce523f44bb0e0bb66da88ef05d64aa0f981210553",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "FL"
+    },
+    {
+      "commitment_sha256": "38d449df109745f5d3e9797cb57545b8e3bcad9409a1c06e6018098ddf16d870",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "6619fe70be3b72f720543fff89c03560f7753eae9613ff798b8a4989cf4d9e5e",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MD"
+    },
+    {
+      "commitment_sha256": "f6d7256f4b9a484b4f907b5051a79905b4e18c9e9f2b1b35cba6e31880655750",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "8df6d7c69fe4dddb266174cf1306c932b8ef560c9f8154688a71979e63476c26",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "VA"
+    },
+    {
+      "commitment_sha256": "e0872385e2e3a6d0bdef25781c94c266a3879389a0b1908a4ebe80c72296357f",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "c6c85240de1a1fd277d597413663cbcec57271fed9ebf467fa4f552625ca6d70",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "GA"
+    },
+    {
+      "commitment_sha256": "b6b65187918095f2c25f0db42288f0da8d542d38d63cc66e1d8ace9f753c1a56",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NY"
+    },
+    {
+      "commitment_sha256": "abe3bcdc468a5249c1187dcc81b66e401e280e3c0050b9679d21824961a96c2b",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "PA"
+    },
+    {
+      "commitment_sha256": "78a9b93d18bc4d6be8510711bca749ee6c9ae57f8a2fa6bd5b5e4eedee302a9a",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "WY"
+    },
+    {
+      "commitment_sha256": "d7cacd0bb2340398735c3f74688293464c9d66cde0eac507f8e529bdd75476af",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NY"
+    },
+    {
+      "commitment_sha256": "50e9da941f1d3cc6c40314a41e3840b028ddec46eb9eed7b1c03f780d674c8d9",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "PA"
+    },
+    {
+      "commitment_sha256": "d83d421c0696874c98c30142b4dd5b75a21c1a19add46bbcfa0cd341dca2b63c",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NM"
+    },
+    {
+      "commitment_sha256": "0f36ade9d54f3ccf679714bdfe6ac38dbd301c49ed51770bb24997f95e03d68d",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MI"
+    },
+    {
+      "commitment_sha256": "07593d98524d6d6f6e31aa8b00761854d23c802b6e0b1910b08080189513015a",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MA"
+    },
+    {
+      "commitment_sha256": "faf0b14c7196b43fa862bf4419f7454611595a751195573d9927d0305da490bd",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "33db01ddff08efb11dd18591bd99d83234252047971a57edfbd888276bb7d762",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "b8db96058b8efe9752ab38e87acb8abf7117ca61493bc3042dd50f00b60622de",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "867c1aa7d51739fe9ad0c8b816753aa96178f38f5ae6859392a1b7eaafede877",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MS"
+    },
+    {
+      "commitment_sha256": "80dbbcb59a978f8fb97b6a64f12857e4bee6babef8011d20ce6b9f12a6e12947",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AL"
+    },
+    {
+      "commitment_sha256": "060a56f2d2ff97afbfec7bf954a67c1feea2fe7f6427c1758b55a6acb2a99d1e",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TN"
+    },
+    {
+      "commitment_sha256": "96ba6ff16d6944221ce3b75402e70a543dfa064342a1a06ab2106d90fd245c12",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MO"
+    },
+    {
+      "commitment_sha256": "10d310ac6aca130e287164d8a09a8b5c6824a5d67b6aaab5d8247cf117668544",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "34375d0e68c5de82a1ed4aded16a2021f12f795f21f6cb00aed1f31cf6eafa1c",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "dbf50812ca8c31daf21bf1bdbf0271db073159c69a6d41e36f51a57f1e9c4e90",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AL"
+    },
+    {
+      "commitment_sha256": "be4550eec85c9cd19c00ff631c00f1b85f521c4131c592b8f76566dd058859ee",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "d22b903e6b9e98167af1bf13309dbc420aa8aba7c7a65bf0d0caea233621771a",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "SC"
+    },
+    {
+      "commitment_sha256": "a05c7a977a96ba483c2832f5b359c0ff88d8d070edcc6d8c37dcf9f54c40fa94",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AL"
+    },
+    {
+      "commitment_sha256": "5aac57048aa79db8e71efb8026a89b7ba30463ae09f370be66f54b6b7f881920",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "b9fd0151e317e9c19af3603891579215e78c693143af88d53d374db163cda18c",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "IN"
+    },
+    {
+      "commitment_sha256": "2baeca481a1477043eb0059420fe23fa4ea9a2886f90e7a6fec55debff3d4c6f",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "22d24200a29f07f85a4acc1d3f7cf23039d8b2574749a1c57dd5d2b50601a427",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MA"
+    },
+    {
+      "commitment_sha256": "ed72f8d7928dc264f10b8773b97176160851f6b546bbdb2526cfae8e47bab511",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "OH"
+    },
+    {
+      "commitment_sha256": "cd793f5b7404cf41b8efa219b5e3948d0f54c3b1ad925d67ef7f596dcd5e7d27",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MD"
+    },
+    {
+      "commitment_sha256": "3c1b3f5dd69a0fcdb6c9deda9676046fef9bba59b11e7772213e8ee263754e30",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "FL"
+    },
+    {
+      "commitment_sha256": "9f2e8df3caa004395e2cc6d4db40fe4245580b662c1cef08140c922f0e18b42a",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "IL"
+    },
+    {
+      "commitment_sha256": "3cef10e819d0a3a114cc980cb7ec97b15404ca07e16b2f8a39ed280062b375fc",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CO"
+    },
+    {
+      "commitment_sha256": "816baf619c5547e0cf4bfaa937341a04dc3877079d74b1b58f3c665a43054f50",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "ff2d396a4e7e7e9cee9e9348aac20d48b26a8535beb0817c0164fe6132318f1a",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MI"
+    },
+    {
+      "commitment_sha256": "b020457737159b79ee262a787075bf92daac7306162d8974435a1eb77a8317b0",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "b2e1cfe44039f26009539b2bd696bd4fb73406cdcb262f09ecc8e6110dacedb1",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NV"
+    },
+    {
+      "commitment_sha256": "b7eeb5b1d407d77bacaba87cef9a65578b71546dca65fbf9ca9600d89139d75c",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "6cce06004298cc8274124013c18fdfab4afdc4df47f9f5a230ce860047acbefa",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "VA"
+    },
+    {
+      "commitment_sha256": "5785cbf8f92a3cc9d45d2449fc80674797027f0578f734310a3ed057c0e95c20",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NY"
+    },
+    {
+      "commitment_sha256": "c0ca47a9fbd051ca68b40f058399662aa971d6478adbcc41a0bfd6474faea4e5",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "VA"
+    },
+    {
+      "commitment_sha256": "c97f05e9b09facd0c7e10500e3e9a4064bd083edc1746042ff6a7ec1cdc60e6e",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NC"
+    },
+    {
+      "commitment_sha256": "ceec79eb4dec574c8c16217a0dc5d55b11cc17aaba6ad6f58aefb7717d9908dd",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "VA"
+    },
+    {
+      "commitment_sha256": "6a449e565a9bd65b81dba3aaf5e9e42c3964fc56fd7f63c7665bb138ba478b6f",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "2ae608f3c7c00fa01a1509a930ae68371b282134dfdf674d402c267f13716340",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "96b391f9438683bbb93a0dfba6f3ef6846fd1e041694c4741b00ff244451b115",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "IL"
+    },
+    {
+      "commitment_sha256": "161c0192b3d26d3de0e4cbb7f815cbb3bbf62d837a2002c7c38820efaddfd7d7",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "6ecbca1d6b215613a878bef6bd858a5cb2b23befe52e9ba77a5e66566d1ee8a2",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "965a10a56d46173cf63bb3839e9e3e1f0639495106a085319f50d08c0e36f684",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "PA"
+    },
+    {
+      "commitment_sha256": "83d13a354c376c045b6f708fca01fb5a7c613c5a4309e8e369521da29bc2ed1e",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "SC"
+    },
+    {
+      "commitment_sha256": "93441b1ce4014b33807cfe6ba7afc45d6d925585ccd10a7573fbed00b065efc3",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "e4e406be1640b001d2c3eda5067c1930058e8549e765fc09434534307e706ed1",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NC"
+    },
+    {
+      "commitment_sha256": "0fdfb0327de3edb5ffdce475d2d5b8a1744f992e9ad8430947508ccf2965e4b4",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AL"
+    },
+    {
+      "commitment_sha256": "89398969e1cdbb318758e2d2b9635d87b4adacf99ca8237b5dccc39fc3d87366",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MO"
+    },
+    {
+      "commitment_sha256": "ab35acc9a003235d94f631900f67c20f1826b16959e605edfd953f6598003875",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MA"
+    },
+    {
+      "commitment_sha256": "3b2a9cb7dc2e00ad74fcf3ed21cafc95537e21a008b823c2aab75fda878bcc35",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "UT"
+    },
+    {
+      "commitment_sha256": "41031281a53629446058bff622cf2f54837d8e59aa35a8d5fd8aae1961bc19ed",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "322f0ecb6f30f4323b3b72576e017b2d6d76e091a7b79a749fce2bb8924aa6f4",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "GA"
+    },
+    {
+      "commitment_sha256": "96b88ace22255c61df1240b2c04f4e1091d23ee0fc53a1097721343c3289e2de",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "KY"
+    },
+    {
+      "commitment_sha256": "dd15fe57dcd7fcc400d8d13f65d36cb218097c6411e7e08f38bca5a47c7aa70f",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "c4d917a83bf2dfc90db82a501bcd6efc74f0c538854d866c99c1a5551ce047a8",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "32b9ce7df16cfd3cde9efdf3fee50b5e293951e18cd3b551fa6d880b3b006323",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AL"
+    },
+    {
+      "commitment_sha256": "b125e75cb7011fc8deec58a03b5e1166356ece7f0fb2a4974882bc41ce1e3049",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "a8b57a82adb6ec5b7ae837975fd92aab7a12fab16064df6886f61706b647ae8e",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "ccf33c6d8774f59976be08f6087d159cb8791d4f82cb77f1ec90a5b038048cf8",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "FL"
+    },
+    {
+      "commitment_sha256": "796b543b1c700806e86e7ef2cdc9ce7a9d6e82a51597d92bb4f8190258d2e818",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AZ"
+    },
+    {
+      "commitment_sha256": "0d8ca240af3fb8e2f2e167e2eb361c008ffcf821d34bbfe8e82841ee970ee610",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MO"
+    },
+    {
+      "commitment_sha256": "a88575514d6aa5c0097406edfeac90ed1ff913e4e7e3871fc34b294b8be9a734",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MD"
+    },
+    {
+      "commitment_sha256": "61144cc37e7f52ccd439411ff4657b70778382dd81f875ad9339d3211ea527a8",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "VA"
+    },
+    {
+      "commitment_sha256": "1edd4fcda30c14f4c47ba6340306abbca156a7602d367d6b80d87cbf49b3c023",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "e7ce5e283c612bf0e0909be32b16ed4b627d409d52c357b487b24fced7a0da0a",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "fd4c1e2b5ed2460248198a80a13d8fb309d517842a32d9701df0bb9b9846159f",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "cdf69e579404ec76eacf9be8325879ee36c73ef2c04593287b3cd9bad992f889",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NC"
+    },
+    {
+      "commitment_sha256": "558bbc65cf323b6082ad740c029892659475ac828434d6de52e55d280f8e6954",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AL"
+    },
+    {
+      "commitment_sha256": "54b9ab554e91b90313dcd4e0c803e4f6e4c4bc17f388d963e7023def8a534fa1",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NV"
+    },
+    {
+      "commitment_sha256": "d9a2186f757fc79391a65e84b263bf3ad4aaf66f75e67f88ef7004c34fc6e746",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "d031c9c2f0a0d1b59d0d22c6a7ee98e82f9e60d82f2677a34008ba1fd19b16d5",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "WA"
+    },
+    {
+      "commitment_sha256": "cea2cb4caf5b5b1efb5b0fdc5265e57a43794cc9fa7d2636bca35944784a5371",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "LA"
+    },
+    {
+      "commitment_sha256": "e80141f068cd2f621eb1e78eacfb8e4dc6a7b92390af46d1f4a37392f7634359",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "c381266d88e35ae52bbdf7dfb776ee14f2b92d31bd567bd39d90ce51ac834f22",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MN"
+    },
+    {
+      "commitment_sha256": "fbaecf28606130db8edd6e4ea3caf360a57d36820d851343f0cfd0d5388278b2",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AZ"
+    },
+    {
+      "commitment_sha256": "79570e7686a716f4abbf31d554920a5f7b4f7bb784abdf40ad89e2645cc03587",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "0c187c7be944b58b6802f046c67948f7c3ec22956132272a32db9731b18df01a",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "fea9fe450f3c8a9ade8bc490634999e75cc8b4f6a9b6897311e51133f56bb679",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "97835d6bfde95a95ce0eb1e5242a22a05bf6b9158d23905086cef670dc18c288",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "ff3e07837cef2421860707bd348eb984930dc8e207f2876b017f05723866285b",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "UT"
+    },
+    {
+      "commitment_sha256": "9addea2b6619309f9465eedee8adedfe348c334f84a8c9c35f89ff29fd5f1b53",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NY"
+    },
+    {
+      "commitment_sha256": "1cbad4c933f0f00cb1695d26ab1db9fd8eadc6917d71d4a62041623e7283f323",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "c33f42364d51b2f0c9fa46a06d9ce7aa9622541c979266bd480d714ec2207f71",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CT"
+    },
+    {
+      "commitment_sha256": "5e7ff95a41226da9f7e822eb0108af7974896129d1fa54cff1d62dd44946abb7",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TN"
+    },
+    {
+      "commitment_sha256": "f51dd1ae1b49c09e05cb0a33d88545f00efbf4758d9dceaed5e8d5dc229d7416",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "FL"
+    },
+    {
+      "commitment_sha256": "bb88f3edf71142df8ad69c06f2574a85e90ef9cc8612da2efefe6178b4172a84",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NC"
+    },
+    {
+      "commitment_sha256": "ef60c81c3590586a9fbd261564e05201bb4ae06e92a360455dc265ae866a82b3",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "KY"
+    },
+    {
+      "commitment_sha256": "92dbfbb1285d84db22427c27d790900d9b79c1b5108194b3c9867436239b3f86",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "c8a846095375979cd8dc73d005e2e295998fb2fc36786589bff757d0fac086ae",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "OR"
+    },
+    {
+      "commitment_sha256": "027a22288c0a7f1f59b2dffc0cb8dd7f98b970ecdf0754d889916e23cefe1612",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "OK"
+    },
+    {
+      "commitment_sha256": "e4f98e98845a678d660e9e886b0dda456da2a0e4ef3d540fc9f79ed4d686a088",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "FL"
+    },
+    {
+      "commitment_sha256": "7d33d718a7ac7d85cacf6e43a9fb23aa9753b1c887d03e027658b4540487a9f2",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "GA"
+    },
+    {
+      "commitment_sha256": "ee7bfd09cda6f4f9068a610f23c388ec47249197ba0cf11f71ec64623cf2b5bc",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "ME"
+    },
+    {
+      "commitment_sha256": "58e679429eb95abdad86698d73719a63a0a1216ff79613ad9de0b3792cabf395",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NY"
+    },
+    {
+      "commitment_sha256": "ef467fb06d97e356a0ac34fcf5495b32fbf52491772cadbadf3aba9d80cfc629",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "SC"
+    },
+    {
+      "commitment_sha256": "3a6df3e1184d5f06ebcebdc7561264cfc91ab5b43f392845b3704416e942e8e6",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "c058f246bd466fa378e3dd5c2975cac565fe53ddb2fefee514f6b837470adf0f",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "FL"
+    },
+    {
+      "commitment_sha256": "417dd3607eaf6e21d9c75973af22b89232c1fcf9c9b72e4a8a9a099a483d90bd",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "SC"
+    },
+    {
+      "commitment_sha256": "b1b4f7ee840971d45013cb6b8890c8eb8cd7e83337c6eacd36ff8ef852aef639",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "OK"
+    },
+    {
+      "commitment_sha256": "58a6a332268ce13bf91a4c33fcdd9b18ea4034215abab406a4ff1a87c5fb1f2e",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NY"
+    },
+    {
+      "commitment_sha256": "a3aeac187ed3677692c14763e3f46deeb03d50365d7b6d4f88b871fa63ad3887",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "VA"
+    },
+    {
+      "commitment_sha256": "9c05148149b8b02dbf16134393a013a0bb8fe84ef24c5506f898e98dd3223665",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "2a837d43c381c218529c7db0d04d9bbb55e42d5e9ca30b86f2ed816439af89f4",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AZ"
+    },
+    {
+      "commitment_sha256": "48cdad49ef2162363e9a37a620bb84c57042df51e7fe5a45d17fa18a83c4f809",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AL"
+    },
+    {
+      "commitment_sha256": "896ea87a760f9133246d42590df209e52c32ed3ad964ec31fad5a4d837268238",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MO"
+    },
+    {
+      "commitment_sha256": "e1eac5440a6e8e0e5dafd6531387ad8fabb11a29ec7683582f81f4e5ee1e2296",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "IL"
+    },
+    {
+      "commitment_sha256": "c2179b78e9dcda7a17ef8491b6ea49cd27c8d0247def342d8b38a98ee592ebcc",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "GA"
+    },
+    {
+      "commitment_sha256": "42b9d169ad62c35958811f8062b3f3d19f604e0013b46343748d7fd6e5d6a320",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NY"
+    },
+    {
+      "commitment_sha256": "39af5113df5ead2d7674d0fbc0b10e5a050dcf992bab179e292465c6e015ed31",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "eb02d99336c2a1414d10d0de01e380b0e8a568e0b8c14d7be7674ed3653d907e",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MA"
+    },
+    {
+      "commitment_sha256": "2bd6d50ea7d5bea83f6dfe0834c96eb6eb261d6517f283fc96e9f1261d2dda1a",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "ND"
+    },
+    {
+      "commitment_sha256": "b332020126614fc892fc94590642489b3d65cd2fa5d91bd2555c84b4cbc50015",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CT"
+    },
+    {
+      "commitment_sha256": "782e46ad5b768a3d3b6bb1cd82e7f03fc02cf462e05c5ae8fa3a9dc7b876e02d",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "LA"
+    },
+    {
+      "commitment_sha256": "7be514b2920e324510d7d369d3ae62dd161388410aef3aa18d73168ff2c2e5a4",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "54ed1046a7c2f95edd6e5d18c5feabb450a652b4078421cdee67620b82c42195",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "OH"
+    },
+    {
+      "commitment_sha256": "14a15aed97e68c73987550a381a5f708bef74334c8abd1a5d9c7c88dfd2d1a2a",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NY"
+    },
+    {
+      "commitment_sha256": "2d34227903514b485f818baf74a714a1838fe8062cca9f7509b30deab74d944e",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "ea8026ee1cf8dda378a4e52e6ec1f784ec25b5cc805a2a1574c2378495ca0f9e",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "c7de7300558aac896aa8145906b214bf36257f055ce76cd70585df6a670d598f",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AL"
+    },
+    {
+      "commitment_sha256": "1b2b25ee40baf47a619466d98cd72c716cec329cca4b9c01dc7702cacdde3e9d",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "da1f5e94d1d07c9b01e8e5afc1fe1377c9b6154864f3631173b378fe6087bd0f",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AR"
+    },
+    {
+      "commitment_sha256": "5b26b24d4a242e9a96caad3aa9a0c6fefc1af43d9b062a8bd58d22d0525d3a81",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "75932604dffe92200a49dba468a505744ff783484adf858ec6178a05497a8c5e",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "PA"
+    },
+    {
+      "commitment_sha256": "76e219ebdbc18016531816106e60e0e1afab2e4bf48c2c8930f1bc09b2d05d5c",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CT"
+    },
+    {
+      "commitment_sha256": "26e3d30e9f0beee994152c78a586b6e30a68b9d628e908962a40b817a003e00a",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "0b39c847618c41e672f04a216ee4f2e61facf20d824d191ba3a78473c2459ed6",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "GA"
+    },
+    {
+      "commitment_sha256": "2dac3be20e654b095ebc5fb6249edb9c1f2933dd53beee844fdbaa39c22b9b76",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "PA"
+    },
+    {
+      "commitment_sha256": "60d30a963986ab5e757d191fb8c495ff865b223a21ee5a6ff26b132d2daad6cf",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "VA"
+    },
+    {
+      "commitment_sha256": "12c18f34b6e9ff31a3ee551982703bf65d816a24a179daaee7e3fcedf48b79e7",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AL"
+    },
+    {
+      "commitment_sha256": "bc82c71d0569fc8d189f9575fccf43a995ee7c4841b873b02e1f445488b780a0",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MI"
+    },
+    {
+      "commitment_sha256": "1f80e5375fcfbe94b0d8a85d041200891c19e724ae09e92d4e8adc4c14f59914",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "PA"
+    },
+    {
+      "commitment_sha256": "6e810ac8e73c5c4b78bffb445e211164370a745de24e7fda5fbff4e29d074f56",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MN"
+    },
+    {
+      "commitment_sha256": "33c04634600d9ce9c1ae9ae682c093fa4d2894d8accf7eb72207b24f39357ac5",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "52574a07396425f113db714d4e98681a12584d0eb644f63dd1f477ff7f454abe",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MI"
+    },
+    {
+      "commitment_sha256": "9aa44b5b5fa0a082d205a676d49ab522fc852777a7f7fa496ab8319a6626986c",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "ID"
+    },
+    {
+      "commitment_sha256": "bbd921ebcfbd6468a606bd74957e367f33fb5334fe2d592092ade276113f8038",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NV"
+    },
+    {
+      "commitment_sha256": "8912eb6da089ec7a16a4e268857eff773728561cc7521fcdbcb641f94eca7d92",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "VT"
+    },
+    {
+      "commitment_sha256": "40ec8277dc62c2cf174e205034231e9d1f42b59fad47d46892f3e2df0114780f",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "170a8bf0dde072474f28373275753e9f7166c25fa3e6e0ce2be0aeb404cb9c02",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "PA"
+    },
+    {
+      "commitment_sha256": "9d8f0f3fd74b898e60f36b6f9225189965f348e9e8be8727d452ead61ea73a0c",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "PA"
+    },
+    {
+      "commitment_sha256": "58ac36e7b65ce2528e9272d57108717c9be3ebfef89dbce22b0d20e0e3cc6128",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "02639eb25c7f2bff4f5d9e6e16280ed8cdbb816b74a64b607ab322c8a993b12a",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "VA"
+    },
+    {
+      "commitment_sha256": "f2661b86af6d52f0200dec454f5d7710159d627433cb0fc599ad462e22974d5c",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "7d912ce8066e16eadea36fa96da905b1e282859eb528da4fadc0607b21eb7242",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "FL"
+    },
+    {
+      "commitment_sha256": "c8aa9a564a329619494df1bbb5f661f69c02e7bd0fc70e7f75c14df139395b12",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MO"
+    },
+    {
+      "commitment_sha256": "bf0b5bca8f5f6cd278ef07eb95e947d74cf04a6b72286a24584b16ba65a3f1e2",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MI"
+    },
+    {
+      "commitment_sha256": "31a47ba7a1d9db8f22c51cf9227e054880d7fc696a63cbd89a4ac3ec4cf8d14e",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CO"
+    },
+    {
+      "commitment_sha256": "766f389814ecfdfa456289ed4321f04217377f273c871a74352e91def4bcb02f",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "KS"
+    },
+    {
+      "commitment_sha256": "324c62264ac1f637101b4e97bd8ef1302b467b61bf7fe7eb7c16e23e6a2b7083",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "FL"
+    },
+    {
+      "commitment_sha256": "3cea4a21fc2ba018843346c51823a01f1e7dd47bf3cffb1f7da0e7b9361be469",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NV"
+    },
+    {
+      "commitment_sha256": "1906f4e1d773cb9d50604ca95f4ab6df5e60acae66c70ee74233662dc6ad0206",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "OH"
+    },
+    {
+      "commitment_sha256": "cbedddf7c5b397c3395bc4c5a15eb05f763b3a82ac4609010469b27a53d73504",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NC"
+    },
+    {
+      "commitment_sha256": "45dc469526011c656c9ad5d1b1ff502baae9ae77d2112208a18431a222854c2a",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "OR"
+    },
+    {
+      "commitment_sha256": "4e81283a17923c84c093ee75f54f7bf72da279c8ff0618217ced9c971f6adf86",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CT"
+    },
+    {
+      "commitment_sha256": "2c0f069abd70416faad0935395f8e92a9010171925cdd05164569e085d68b9d4",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "6531aed2527b673bf1096e3f87b25dfe527d91a07eb39dbeed99dbde3ee1ed92",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AL"
+    },
+    {
+      "commitment_sha256": "022ebcfd4a6b79a26aa795a211d776d71d73ea53e040c99106ab5628ea81a2ce",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "49e7c060d579a0edb130c9c0f61649ee24434652d19dd67734438193e70b89a1",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "KS"
+    },
+    {
+      "commitment_sha256": "4519e07189ab607db6312f434a072286091806eaffa9b9ab465352dc6630399e",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MD"
+    },
+    {
+      "commitment_sha256": "fd3c69505f6af0b508db4eaf252438967edfa1560c375b13608d7d6887596565",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NY"
+    },
+    {
+      "commitment_sha256": "d5ed5f72474214a7bf1db764af65e219924561e1b6cc489ce8b370472c6b73db",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "FL"
+    },
+    {
+      "commitment_sha256": "5e54d4b13e054fdd527f0dc51e9309f07fbefca3f7a21e94cb2778558e842d40",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MA"
+    },
+    {
+      "commitment_sha256": "1e718330760dbb2c5d925f358add665b75ebfbf189d9797ec4b0d7b3394ac1fe",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NV"
+    },
+    {
+      "commitment_sha256": "1d130b2dcc3aa81d96b7cfd496487daf7a419c663f1062b480db356a2cbc17bb",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "25b98b3cd20617727f9bfccab8a04b70b134d2ef79dce44ce0b8a94d5e1d190e",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "IL"
+    },
+    {
+      "commitment_sha256": "71677d48a092317ba7914c54418a6333d1dfff518e11f0c5d5bc5710c89d675a",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "d13188115ebc40c266def6a853bf235636ae28ccafeecf6bdac97e13d897a43d",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "PA"
+    },
+    {
+      "commitment_sha256": "d23d2aa6f99ac779905da51e2856ff99040da9a624f1f12dd4ac447c29e7a4b6",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "9b921ffa0a96d1010c3fb044af6f8b37e914b68f835b213529074d43ecee08c5",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "GA"
+    },
+    {
+      "commitment_sha256": "5cb440c75227fb5e22dbb4bd90d805c9ba2c0ba62cc9145a1c53895afd6a6fee",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "PA"
+    },
+    {
+      "commitment_sha256": "c0323ba611bb4bd752d6db1422be695ac1f93514eaa1c5008291dac803e0aa12",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "388a0235f65b881b184c49b39225247043cf6ed809e0ce6c1230500c2d0bb344",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CT"
+    },
+    {
+      "commitment_sha256": "1fa31e471b54ef5d07156dcd9f4540cff2f74069b949aef6096cf56b0ff6d176",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AZ"
+    },
+    {
+      "commitment_sha256": "e68312a598b4055772b6a4460b8754a2a360da69088dc920af0908e601f7ffa8",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "VA"
+    },
+    {
+      "commitment_sha256": "58dd435475a6eeea636300c8210f1527fe31dcaed8d6cf21b2eaf8b929704ef0",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "617f09a05feba3f5869fbecd54fafde599f53ed884f115ede0827611a39d1a83",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "PA"
+    },
+    {
+      "commitment_sha256": "e039c5445a2a3b2c88e6b80502abc427a342e2b9bfbb48f46b69cae4e78cf2f6",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "0fe1f96b38f171f3ee8c5a8a910dc1167f202355acc9ee0874cb343d8dc01d94",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "GA"
+    },
+    {
+      "commitment_sha256": "b2998b4ff3377591939c46f3e4bf70d8d61ea110904ba45c31b59405dbaca938",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "SC"
+    },
+    {
+      "commitment_sha256": "c5a5a6badaf2feb4b89510e5599d010d0a3954215192a0bfe41ca3cc138cf13c",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "GA"
+    },
+    {
+      "commitment_sha256": "ba1ef8162b589bcb1652dcea5ff71820102f96ebabd8caa526421445d9ab0125",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "179c80f68e00d0cd4fecfbe2aa4aa97228da2938ac9bbcbaabceb5ba49e40f0a",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "1af37afe1dde1c7c2bafd80c8a08bbfbb0f2e4e00f01bd7fd3e441fafc3d8ade",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NV"
+    },
+    {
+      "commitment_sha256": "7ff06806c194adcd2a27c6388e08cb0c28a1369a1d3ded0a4ad96c8b3e66cb3f",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "85a7f256807cc3049c467a36b8fdb6980ca4818ca0750436683320cec4a6aefc",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "IL"
+    },
+    {
+      "commitment_sha256": "3063ff519dbc98a96ff8a442283f20d0c7d5be56b56d08680ad6246cc36e7cc7",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "5e6f52558f3771c2e7ca47534123d46cc67d18ed563d15212da17e33f5d52359",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "IL"
+    },
+    {
+      "commitment_sha256": "6b2f8decd08b1ac2e3d70498667e83ff4a734067fd275e4c878bd13fca65082e",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "WY"
+    },
+    {
+      "commitment_sha256": "6ea2b37478095738e0551539b28197b9de3b81a9b5c4b948e2471346b78b9381",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CT"
+    },
+    {
+      "commitment_sha256": "71587a3d7b5c5d4c5566776e027c2508e4e046708b9bdbd2a6b5112a12983671",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "dbbf683c50fbf090dfed2bc6860f20b969e91377472b9ea4c43c1de9d30279ab",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AL"
+    },
+    {
+      "commitment_sha256": "c5c13c25636cd61dbda6cdc7ba44a692f2b9a04e47b12cba3d06b8046d5ec7fc",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "06a0935a6065a0d2a32b646bd6f7d6420cd68c6bfd8d1fe2c236aa1852e4d198",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NY"
+    },
+    {
+      "commitment_sha256": "0918aa40b9ead47d095a5e7b8bdc89b23c712755364da5bcf429ab4558c67759",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "6210a0b8e0741a0ac3621e678b8cd03d0e91bdec0ae6b1ab1433413e1a8719a3",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "SC"
+    },
+    {
+      "commitment_sha256": "161e8a8e97ad5d0a6b6bc8d46b914c9cd5218b147544797a11dc723a909aabc8",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "308858a986b034f3182563486e441c4d3b60827694845bbebc142f5b5696a144",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AR"
+    },
+    {
+      "commitment_sha256": "cd2a85f24e4037dba22810945e73b7a849777af89f3289ab6cf490d6e9d2215d",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "FL"
+    },
+    {
+      "commitment_sha256": "81928dde6cdac63092ff6378956164137f05e221ebedb99a926621bd74260614",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "7d458444272ad7f8803401e16688e25e72334c98545259778a76a8d93c69741e",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NY"
+    },
+    {
+      "commitment_sha256": "072a642f978773401010faa2aa1cdc76fed92db60a39c7b5ce09efaabf7dfbeb",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "6c58f2f7ad3c2f1c65907afe9bb5de585f0c720c98b60de04290d75c6c598306",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NC"
+    },
+    {
+      "commitment_sha256": "ddc818c4bf6b14304d0caf5ccd9df05257258489f866c8bb6df6276c27416c94",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "feb4edefd089b87fd07a3be9040f82435a8f2cfa0f575e6d8d5b75818dd08d2a",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "FL"
+    },
+    {
+      "commitment_sha256": "b18bc5a8bb08ae248fb1d0ccd58bc3541480f75502891c55790c4b0b59cc79f0",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "ID"
+    },
+    {
+      "commitment_sha256": "bc1f714d976d51ec29674237b7bdc829f7b18e3ec8e55235752325054f12ff89",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "b8ccf4803d8e5725848723c6eab2de37a13fbf68d51277b5ebde6cffec04c039",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "ba34cbefbfe6a29263f4699b771198a413f5b2e5e2dec1807fe5d5bd3a8d6a12",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MI"
+    },
+    {
+      "commitment_sha256": "890734b7f0604146157ff5a9c9d7415c9e6a8d61dacaee98b6693c5c3d739f69",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "b8cd3f0c4ae731416941d8c66b5ca520e687e4925349ac618089645ef6b01742",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "44069e78c8cf407104bc1b10a749b7428c0272470500bfcc5d2001de83af8c4e",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "PA"
+    },
+    {
+      "commitment_sha256": "cb424213fc0f786c2ff4b2301a91d19c68a5fb6693cbffc1df02512de440fb86",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "ME"
+    },
+    {
+      "commitment_sha256": "dec16b7222d8b9b61338e6c49df3df9b08e3b7e34e5b573bf5b6f5e8fa8ae97f",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MT"
+    },
+    {
+      "commitment_sha256": "24dff157571739743551c955d3d6c92019014a83fd553442cc9064e4bd855205",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NY"
+    },
+    {
+      "commitment_sha256": "ad669bf7f84b3d71eb15fdc281e55de7d977baabbd3483d0bb0e65c4c9667e2b",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AZ"
+    },
+    {
+      "commitment_sha256": "fdb0f520d967b04603fd27ff6aa3988b5617442a982f80b5aba151d9eaf9fe46",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "925d2bdc5abd4752adc530d9b500cc7ad43580e6fbf01b5f7b5fec9ffa62c25a",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "df5b9f5217fac58816b826df52d8a336147338277ca3bec08fbe1e3b88e90ea6",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MO"
+    },
+    {
+      "commitment_sha256": "ad3c6974ad6aa4864e849dd053a4c15953bc84b563d91345c4ee05451e02357d",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "61a9b311ba691d754b9b656a1fbc2e5a6e24470abb0eaa2ca01e7ed02d4af196",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MD"
+    },
+    {
+      "commitment_sha256": "ea2f91a5daf0de4117c8d4529910215bec32ce3b110b9f807a029e40f3595ed3",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "ND"
+    },
+    {
+      "commitment_sha256": "76b6a93299c266799f11fb9d4543d79b4db0a8f7959e5b7501b760116d6d3473",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "f93afe61587604578b00a0abec82e0ebaafb728e2115b0243856d1e701dc536f",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "VA"
+    },
+    {
+      "commitment_sha256": "83ab2607ad5f3c69ff052d337984353da7b2f676d291d4552ca8736a0b6d7220",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "GA"
+    },
+    {
+      "commitment_sha256": "6736c917cd90c0e5cd24ffa9e2a94fded117b1bac412bfcc70242df1b6aa7e8c",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "SC"
+    },
+    {
+      "commitment_sha256": "f0ac3c487394b1c9b9766a4d3fe10e8bdd46975c3bc1b7bb0179d41ee3c2dc06",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "0ca69af301de62e4e3df42ddeface6b0140e2e605292acf0968c7536b753b82e",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "FL"
+    },
+    {
+      "commitment_sha256": "bd99e0d25cd75d7b6aa8e76af7ab7bec7b33c0a441e30aae529701a1d44ea529",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AL"
+    },
+    {
+      "commitment_sha256": "c205f15484639592dd26425431134b1d33b611de9794d632f0ca178f4b124a18",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MI"
+    },
+    {
+      "commitment_sha256": "73734b1b85cacd35a9f71c22c8bf0b0023415d180fd8518d5c9c9d4d7575064a",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "IL"
+    },
+    {
+      "commitment_sha256": "9e443bb1e343f0c63c4f56bfcf8eb1e787d81018b3a384c763cb909aaca5b823",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "ME"
+    },
+    {
+      "commitment_sha256": "5f532dded87bfa93bdbb67f172853ff9d8ced78f36a285a397b3de5f6f9436a6",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "WV"
+    },
+    {
+      "commitment_sha256": "403ce7ab7a0346ea192f326b4812926d88a05819629363a1f2b980644661d553",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "MA"
+    },
+    {
+      "commitment_sha256": "72c1f5050f50b171139b70f1478078fb1bcab9de4c3ce62b1e87cf9da4dc3448",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "GA"
+    },
+    {
+      "commitment_sha256": "142530a3bcc65d0fae4fbc3e78bce5f3ab0f1a6eb9539be4f6db5e30ba994608",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "VA"
+    },
+    {
+      "commitment_sha256": "ce7c05573409c93f05340b69c7bfb881a03a18ebd5f61aa23978d39414b37501",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "124515b9d514f4ef4e9422c4ed11a69afabcea3194b2d75fe2ff6e58bca573a0",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "DE"
+    },
+    {
+      "commitment_sha256": "274d2ec2b62126de9494de8befa04baf053eb2a1da826458c097144069a9b1be",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "LA"
+    },
+    {
+      "commitment_sha256": "6d4640b5d6f732b851df8eae6ec4989eb5edd74ff7b3e7b5403121b2a4c05a1e",
+      "risk_category": "MIDTIER_OOS_REVOKED_CRASH",
+      "jurisdiction": "AL"
+    },
+    {
+      "commitment_sha256": "a43a4f3ea5b424b2748696e03b5c4e89f45fbefb98dde55923c8d572b5e8f635",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "OH"
+    },
+    {
+      "commitment_sha256": "a53bb38df614051a2a159a402b742700be7c2dc09d1a0120a0c9c07776fa26bf",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "NY"
+    },
+    {
+      "commitment_sha256": "d02bcc9f07475fe338877f4afb6afa841ad281d8bc2557ba136e497e023e59db",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "OH"
+    },
+    {
+      "commitment_sha256": "48319913540020ca89b49caf841a8d2295cb1c123e013df37894bb75a60d5595",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "MO"
+    },
+    {
+      "commitment_sha256": "27b22e308ab70b251c1ec485a5d65a49ce865a3712d8d3ac4c94e73e1f32e0fe",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "NY"
+    },
+    {
+      "commitment_sha256": "0dccbb9ec00c17309ce4d0d2953a67e0ad61b54044bd2c9e07d0b7574cb62950",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "VA"
+    },
+    {
+      "commitment_sha256": "6dd72cc1d9009130547c4cda6f94bb6c39b2f25838c796719ecac2c53e2829ba",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "FL"
+    },
+    {
+      "commitment_sha256": "fa1d548cb181691cc0b08566acf0bbaffc969606262cb0636615f52d4db06fa4",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "WI"
+    },
+    {
+      "commitment_sha256": "330bebed090f434b253c0b9964e172bf420f8da73db547cae4b57a9b8612e0f1",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "KY"
+    },
+    {
+      "commitment_sha256": "28a61d105e356e6135ae0ed43c3cfeef6621eec9b311cbc3d010fc1fe953d435",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "ND"
+    },
+    {
+      "commitment_sha256": "661ba213c802eade64060fe13699ae3f8e1eaa5603cb925691a8642a8448f4ac",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "OH"
+    },
+    {
+      "commitment_sha256": "3b83fe34c04309b94b0f01de9c797a24b9f30d3e75791e0ada53ea042c2ec008",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "MI"
+    },
+    {
+      "commitment_sha256": "831d07752309c52597697bd0d40daaa1e568b43e5853c57d1d2b9d0d4af1a548",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "41d8ad89bf4db1c913341bec65cdb0fcef040084231e3a77d1c266b98aafe8c5",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "MI"
+    },
+    {
+      "commitment_sha256": "83b85bfec4a6439b2ae346daadd058b24503a07d81a8dc86be562d52b9769d67",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "MI"
+    },
+    {
+      "commitment_sha256": "25a551a46dbd6f9ef2f62a9d9930e316de9cdd8436bd5c47328843e0d137d6ab",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "CO"
+    },
+    {
+      "commitment_sha256": "8fc5ecc7e39595872d42ccb42036e5c4ee40a2b1f6e7134ad78c50c1c0047275",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "WA"
+    },
+    {
+      "commitment_sha256": "ff37db3106b404a0d0c450611fc1708527510b94c9fd93ccb3ca93b00f4047ad",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "IN"
+    },
+    {
+      "commitment_sha256": "2bc234eaa365b6b3792fc6943cc19613ef64797856b8cb84e868038df10cfb95",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "PA"
+    },
+    {
+      "commitment_sha256": "8e2929ef59a982cb3e9786ed8b097359840bdbac9a207579a85bc6cfa63b76df",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "OH"
+    },
+    {
+      "commitment_sha256": "4d0226596d45a33e06fe8b8b70a06d393935fc596aaefc2be9c302e68dd4c7f8",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "WI"
+    },
+    {
+      "commitment_sha256": "af9a35b46c53efd1c5995d13a2593c25b1cbe0fbd108732afa9bb6ee4fa94d80",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "KY"
+    },
+    {
+      "commitment_sha256": "5a6ebd7b99b7f992a23a723c06f5f6c20d795eeef9a7e0b2bd31a0fc4ee9afb9",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "KS"
+    },
+    {
+      "commitment_sha256": "24e807056dfc7555444dcaa3a93e01eaa6e0ee16c732011884a1bdee2fc62bc8",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "WA"
+    },
+    {
+      "commitment_sha256": "adddd22c8905d3fddcd8388ed64623e27d46b620e3f4822ce123aa396e951fb3",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "MA"
+    },
+    {
+      "commitment_sha256": "e9a69e4aa93250f1c2c7719cee4bf7beac189b6713178face086b85552d2f891",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "MI"
+    },
+    {
+      "commitment_sha256": "2232de23f93fad978bfac64ee7ca9b0c62f4e13c5652e0588bf77698f414a531",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "IN"
+    },
+    {
+      "commitment_sha256": "09e7fef0e82364ee5161a2012489e0045d627439212a11441cb1d06d927efd8e",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "UT"
+    },
+    {
+      "commitment_sha256": "abcb13ea2da63fafdeedda85340feec0fc3652c770d87f74c51fccf5a1c61368",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "GA"
+    },
+    {
+      "commitment_sha256": "6c53ccb834229eda88fcde766001c3332ee6482bdeac440653b6ec4c4279e160",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "KS"
+    },
+    {
+      "commitment_sha256": "1ce163fb6a58217589a00502b126e913d666abac14a4b64a32932daafb083153",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "MN"
+    },
+    {
+      "commitment_sha256": "b75930933be171b060d2a7fe0e6318427b17a40ccf6acf0b420e6bbbc345c2f7",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "KY"
+    },
+    {
+      "commitment_sha256": "2a7eaab14223d4fbdc187b699c1f5ea529750366d1dc7fd3b9a72d928ad78bd8",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "MI"
+    },
+    {
+      "commitment_sha256": "5db1fd24e676831fbe78ab22d9f761a3a0c1deca409b900cd4d0d9bf556f3691",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "VT"
+    },
+    {
+      "commitment_sha256": "f0b9d9f7f10e08ff54e3b5d18d45c4caa31f0f32717b21339164f77f741bd2dc",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "HI"
+    },
+    {
+      "commitment_sha256": "d1962a7e20fbbf1d4291c1b52561b53360275611996bd0126aac36b2540fcfdf",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "KS"
+    },
+    {
+      "commitment_sha256": "236518abeddfe2a2cb782e75224b307e22ea917d8ef04afc0fad1f8e4ca23185",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "AK"
+    },
+    {
+      "commitment_sha256": "afaf7ac1152d5862742f547b8974dcf5558b489edd2e7acfbb5389b1581acf34",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "IN"
+    },
+    {
+      "commitment_sha256": "23aff3dd325a5e7f36caed94ba9a02772e87bfabd68868c2450ab1141de5a03c",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "CT"
+    },
+    {
+      "commitment_sha256": "9a6c707ed355ce046c699a2aead3870329a59766c505adcc2f29de9f35beeabe",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "NC"
+    },
+    {
+      "commitment_sha256": "e0cd4f709a923b9169c090b06e2b304c2de3862bb7a4fa24c85ee3b381039daf",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "NH"
+    },
+    {
+      "commitment_sha256": "03fe0ce7341a920a6e3aa02dc8d27c2976fcc307a733b5cddcc383ec8f0f7791",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "a11d64e3596567bf69ec5aec20afb75b6b8eda869d9a97dcbaea348a3c963911",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "IN"
+    },
+    {
+      "commitment_sha256": "a200e7712daa2c13c896c4d0197c67ae050ed390818007342c3450a6105a73d6",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "KY"
+    },
+    {
+      "commitment_sha256": "7d7af8e2b87d0d8173011e557b4bebe98ebcbe71b69b852796b5a2056daf4dd7",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "UT"
+    },
+    {
+      "commitment_sha256": "6ca64ba7e40bd523674d5a974de3011c80a475d67e6bcc44c7a748aec09ae0db",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "SC"
+    },
+    {
+      "commitment_sha256": "d47b48aab29fb1770563c5612f9eea322aa302d60c5a93f87782a01793a2bec9",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "NY"
+    },
+    {
+      "commitment_sha256": "17ae2b9e13f2914aa6a322e0c617eca3eac234cbdf2c7a8016668ded9fee9e61",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "KY"
+    },
+    {
+      "commitment_sha256": "20f51d6174796e2d29344279d4a01805dbf3049e323628d46fa380cf15c88f25",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "IL"
+    },
+    {
+      "commitment_sha256": "af40a7dfcceba88d53891f80c6954dff64a38e78e73219ef1e8850f1d8d12c1a",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "b2b31d1cf886555f2d3a1a8bb3cc478d2977f1550af207e7d2b16ee686450d48",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "IN"
+    },
+    {
+      "commitment_sha256": "bd2356ac73af3cbe55dcb039d0a4dfa93928bd3a28ba90ea92a213136fbe424b",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "6bf837faaa79e9264c191d103682fd3e25d26d846f4f9e13c30577cacabc928e",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "TN"
+    },
+    {
+      "commitment_sha256": "e01cc27bfdfa4d6679ec544fdbc1e256e6f25c15df5d1ce3d6ae5bbcccad4733",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "VA"
+    },
+    {
+      "commitment_sha256": "6007f740831aad287b493885f21fdbbcc6308e3c82204074835d4b1b7bfdab8d",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "MS"
+    },
+    {
+      "commitment_sha256": "f9b779ef9abf5436f24383f212a48f0a78342b3352e8c48e4f10f7bb7b7881fa",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "GA"
+    },
+    {
+      "commitment_sha256": "f35158bc57a75ce62b2653e0d73c9662e5a9ffba9f01c9f3b323f989b6232812",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "OR"
+    },
+    {
+      "commitment_sha256": "0cf5f3bd01ab31729e4ea11d21aeaa1914735bbf22eb6ef07cf3807a30eb65e8",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "VI"
+    },
+    {
+      "commitment_sha256": "f14ce71de7e0623c4501d775801d637da8b6a52f9572488c23645499218b8e67",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "OR"
+    },
+    {
+      "commitment_sha256": "fd38fc9bb6294ceaceb895e8f1720426910fcf7ab423eb7ae70f4370bb2a8f3d",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "3383cac9ffc7a5544ab869394b1c1bbab0ffc25f49d816e44f319d8ceedc4695",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "OH"
+    },
+    {
+      "commitment_sha256": "a0901926d34d86a3b079771275ff07a5273f964212a2d9951e614a3643e0d58a",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "KS"
+    },
+    {
+      "commitment_sha256": "ead55ffa349eb1e16d6a1df5d05594fc4fbc60ef6c556f666bc5bf6e01ba199d",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "OR"
+    },
+    {
+      "commitment_sha256": "8ce2741ddb724cc46ab3a8f73c947a757eddf9bf09d5ad679d15a7bd86a547b2",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "7cb9b5ffbd93dc3232a0c156c361fcc5396d7b929bbf685157d82d649f009194",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "WA"
+    },
+    {
+      "commitment_sha256": "3bd9ebab40e8ba0de0d5d8b355657d8657fa7c3cfd49e914cd5fe650772dbc1b",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "IN"
+    },
+    {
+      "commitment_sha256": "18894577fd8ec43d9b976fca2eaf7fd8e02c53217dc7bca766f637cf153f0573",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "AR"
+    },
+    {
+      "commitment_sha256": "ab7e298ae4c28d2d5fe1a2b7e6a0c29e555bccd0309c13491b691fcc305f7a84",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "WI"
+    },
+    {
+      "commitment_sha256": "ee3ad489c2cd18c2c5978a1267765dbe3aaebca4974090e619cef644c1379aea",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "IN"
+    },
+    {
+      "commitment_sha256": "3624c2f27ed59c06cf87b8c088f63c29512d031cdb043c2a23c911d8c06a8b43",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "AZ"
+    },
+    {
+      "commitment_sha256": "6235020854a130a2b907b22ac396a931dc9711d1ea2cc871d12c4cac68e9b5e2",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "OR"
+    },
+    {
+      "commitment_sha256": "8bb38d851267aadf9fd80937e8802bc090bb631f3631517f5513f335ea70547e",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "OR"
+    },
+    {
+      "commitment_sha256": "3e4340b3e931935a8f8b4952254e793b945c0b93e89456015bebfc901152e23e",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "OK"
+    },
+    {
+      "commitment_sha256": "a1a08f1e8cc91fe09927ff28ad45a53efdcb14a250f72ba45a6957610cadec49",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "NY"
+    },
+    {
+      "commitment_sha256": "5a94e3835fc4b9a92199b249762cbe113553708dd129d61d04620c2d73de995d",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "MI"
+    },
+    {
+      "commitment_sha256": "705d7923bde60e759127fa6a61249638f45a5eac31b865551c2fa5fba2714ec4",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "MI"
+    },
+    {
+      "commitment_sha256": "8e042cd81dc783b7ef06d4bfc28e70fae237f9b7b76f621a7c5fcc9f9d20b15c",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "OH"
+    },
+    {
+      "commitment_sha256": "7e468e111e19e5cfa3a82baf0cac0aa81ed82534fa03d41921786f00763bdb2c",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "288a4877ef8eb0a734d770c36cf53789b6f015f1f584d1eef9fba3e5748c2d12",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "IL"
+    },
+    {
+      "commitment_sha256": "9276b8ed81705e4ad8bdf41224f916a8205de7086c3ae367c511afbfd2f9a47d",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "OH"
+    },
+    {
+      "commitment_sha256": "38fb06fefaab65d0962c5f88cc0d6baedcb016c8a0299d66dac153c2e2b94ce1",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "WA"
+    },
+    {
+      "commitment_sha256": "747c5312fd8ce2c9d271fbd6acf1270ab25bd00c32f127bd8cb38549b4cb9358",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "IA"
+    },
+    {
+      "commitment_sha256": "06905b257b22288f87c0f4a8a3ebe0a8ef53dfce12cae923d0c7d6303df16042",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "IL"
+    },
+    {
+      "commitment_sha256": "0f09a6dc102656b7b2ab266302c827e9d3739df60516d8fc24fabc22cf0f40be",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "GA"
+    },
+    {
+      "commitment_sha256": "64ee56193caec49404b1e2062ca5c6b7042a2478d3b801d638aa8ebc728d4d4f",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "MO"
+    },
+    {
+      "commitment_sha256": "50bd301e5e26c1a43a5de643384293a4c5bd84ca0648d4ba64f439a35e96bb7b",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "IA"
+    },
+    {
+      "commitment_sha256": "c9a2c1b8e4a65c3892ef648b02ead0b046567c2101885977eaaca04e2d860f2b",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "PA"
+    },
+    {
+      "commitment_sha256": "b1ea35fb953ef12d14169d13921a1d1d771f21e35d64ff797a5262b9e414e040",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "CT"
+    },
+    {
+      "commitment_sha256": "c57bcb49adfe3bae46b5725d85e89721713d8354c9b3fabcb850cda015eeef36",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "WA"
+    },
+    {
+      "commitment_sha256": "8857bc3bc88305823f2be7cb8511ae083793850bd7985ca501bfacf14793708a",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "OH"
+    },
+    {
+      "commitment_sha256": "e9f3986a245c8f6aab758cf1e23c1699c037fb9d6e9eb395317c2aec925fa863",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "GA"
+    },
+    {
+      "commitment_sha256": "7fb25f7005a8af7e561ec1800cd0a0340a026b582003e85b8d631d08adb603c3",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "IN"
+    },
+    {
+      "commitment_sha256": "90bd276da4fa591dd29aba595e7769e9d4df11bf9cadc6e2923c3c0c09cf2f8b",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "MI"
+    },
+    {
+      "commitment_sha256": "6efca7ed436f3339ff5cf9c6932a1a99a21a03d08c817b5e4327703d4031619d",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "MN"
+    },
+    {
+      "commitment_sha256": "7c85f224e4db3c44b7194ed607508f007a1a06a687736074b050c71a7fc39aca",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "MO"
+    },
+    {
+      "commitment_sha256": "78b73a11af10b8db77e334dec41b35dde5f512d9a8c0a5cf8ead31658d5b0039",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "IL"
+    },
+    {
+      "commitment_sha256": "7f194fb25f9922524e4241d66f7a2dadee6410126aa49c7e123e052aca6fc388",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "WY"
+    },
+    {
+      "commitment_sha256": "51136032660d9bb94f1fa1a7ea6a463b2fdb0796201c340a906c2836c506d9c8",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "MD"
+    },
+    {
+      "commitment_sha256": "bff7614f3ee2ab122d7f63398450afc467e69bc14e197b6a2eb4493fc16599a8",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "AR"
+    },
+    {
+      "commitment_sha256": "6a5bbb40a4303aab82e720b7bf40d33ece4e64872cdf76dcbd126bdc65e220ca",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "OH"
+    },
+    {
+      "commitment_sha256": "c1c6419e82f1a1d2abd86c4c7c86c56e7b99ba7891514644c1c4403c7650c7c8",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "OH"
+    },
+    {
+      "commitment_sha256": "775dc61ad424988006000fe40d068906b339f2ac2f7e2548e56c026b22f75587",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "WA"
+    },
+    {
+      "commitment_sha256": "f0be8ce904592b7beb55f63dab44ece6fe799e7793d068f7ff6711f311d78518",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "KS"
+    },
+    {
+      "commitment_sha256": "3fbaa4526f92cebed1efbd792cb4dcd90d6801ddaf322d1040ac6ec74d835969",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "4b08913604bd747b87067990a0028f7f81432ed8afb6254ada5eac4781e05fff",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "MN"
+    },
+    {
+      "commitment_sha256": "5bc6922215a09b23d834ad8cc84267dc87391e302dcc56af5407b024a776aead",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "AK"
+    },
+    {
+      "commitment_sha256": "80ff97fb4e7e824fee3e4030bbe387db50f7fc2cc1b1a5dbff772500138f18e7",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "GA"
+    },
+    {
+      "commitment_sha256": "da7101a358d7bb18f58e14b58688caf316544670d7c1091a283e10889d39a647",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "IN"
+    },
+    {
+      "commitment_sha256": "ac5e4e4b33cc5a00bdbe1556f00b8c44e36b546d308b2f585ec1a5b78d3857ab",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "IA"
+    },
+    {
+      "commitment_sha256": "0a370d05145984152d4c5304339b8f5e5f5ea50214086eddbf1b0cf0a188c4ca",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "GA"
+    },
+    {
+      "commitment_sha256": "b591db1478700cf86e2dd5667fdc7a2428e3f81a167ce58ae7b858b25e061715",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "NY"
+    },
+    {
+      "commitment_sha256": "b2f87d483072554d2aaaf9485d70d946969d7042e6604f48f90f577e07c1d794",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "1062ca88cc7c534e3e72090d38c9eb6322059c4b2b1ee3a0be9108423ad5d409",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "c47da38bf18979ba4758e065685544fd7537efc8ccdb41d327ba5b2c05058e1e",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "PA"
+    },
+    {
+      "commitment_sha256": "f1a1b9a6de4abc288414d4c0a476d404b1647f4e3eb9d15aa8bbe173f3d93f02",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "OH"
+    },
+    {
+      "commitment_sha256": "43dd235186964e93d8f590834c80ee9db57e7f8a8e18226e36d3e2704db0384f",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "OH"
+    },
+    {
+      "commitment_sha256": "b48699e3c95c3fabc3c98e1a3cb15f1689fde2f29aeda24e1fae2a0462e13e06",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "OH"
+    },
+    {
+      "commitment_sha256": "a5d84d6a073b4fcbbd25517878f76e775aab602305b1423d762b311a496cbf0f",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "OH"
+    },
+    {
+      "commitment_sha256": "39a23fc63a433a3ee113410cead29ee95349257279f4901bf5970137f5e55b70",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "PA"
+    },
+    {
+      "commitment_sha256": "69d43e4bdd07cbfb6f00194dc6c41973022b88d65031137e14b4fa3238c1ddb3",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "KY"
+    },
+    {
+      "commitment_sha256": "87cb53a772be64fbbb68ea4c86d8c5bbcddf45a1e13c7c1dd67b23043190d136",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "HI"
+    },
+    {
+      "commitment_sha256": "fe03527c6cc7cfb8458308f3dd7680cdbba140291268cfc385069e7e0cc0532e",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "CT"
+    },
+    {
+      "commitment_sha256": "57eaa97f46fd9e28924ad1a07e598da048b1998c8e758a44b3c76888893c3c2f",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "NE"
+    },
+    {
+      "commitment_sha256": "7b9cad610e0673fc3198d85b5038dab8982093a3f6cb0e98f38be98704b433fb",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "WA"
+    },
+    {
+      "commitment_sha256": "9be3b71a4817552f1aeb41238c6f1966360b875e0dbd757b149a02581f0226f2",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "PA"
+    },
+    {
+      "commitment_sha256": "30b471b571302d7528746dcae29a8a74e002b24bfdd60e2964c1d7404c4dc555",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "IN"
+    },
+    {
+      "commitment_sha256": "f2756a6f49567349a24b4a33e86833995c9c44fe30900b24378b38fddde093fc",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "NV"
+    },
+    {
+      "commitment_sha256": "954e2c225060e828dc57e5a475242d5a033c08dacf428248b6a9469848c5b6a0",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "NY"
+    },
+    {
+      "commitment_sha256": "1f4b733ca0265321b81e490bf1103be8004c459a93da1cffa62e6472c5eee14f",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "IL"
+    },
+    {
+      "commitment_sha256": "881f75a70992303b0a54f9374fd6f53bf279b3a677b277fd8e0d746ba44299db",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "OH"
+    },
+    {
+      "commitment_sha256": "44fc05477346c81f757da441973014df6c8051cb790ca21ed12b990cf6cce6ca",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "AZ"
+    },
+    {
+      "commitment_sha256": "e90d9a1372f68b007f8a37da6c1957f1b66d83dfbd850139fb34bb38bfeb43f9",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "61b984b41bf60c7494888700f7659fd4448d4ed58f627fd4c40e2f94548cbf55",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "NC"
+    },
+    {
+      "commitment_sha256": "5ca4bc4021dd0c9c61a835e82132d48c01c0824af38bfa51d4da3b7a65c96761",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "AZ"
+    },
+    {
+      "commitment_sha256": "bf4eaa18075789f614ccbf303415487cf80b42cc0b2a49ff87e804648bfc4de4",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "MD"
+    },
+    {
+      "commitment_sha256": "e5e8370eddf8e7f969e8b47ed1c131b0c2e049197c6dded634d33e81d7888b7b",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "AR"
+    },
+    {
+      "commitment_sha256": "8a45a220f4f863174502aed298ef3af1ce860918d082d7fef478efb6345af166",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "MA"
+    },
+    {
+      "commitment_sha256": "2eb0d87491869551d495f18bc482f4551693c89ff555549c8ffd172fe31002d5",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "NY"
+    },
+    {
+      "commitment_sha256": "fce531a565da2402a6f0b3bb33cec71ad6199d0d7a48243a0ca9af637e7460cb",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "ID"
+    },
+    {
+      "commitment_sha256": "c65564fd2dfd71d9be194881e28955124bc8336e3adc32dd9e6b7186dfccbcf9",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "WI"
+    },
+    {
+      "commitment_sha256": "37544d79bc1b26893f317d5e5feca442a64f1205d3866ebbea36beda8538a9c8",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "NY"
+    },
+    {
+      "commitment_sha256": "1a9d42acb5a4b9b440341daa28fb82c764a69623a51d75edaeee80f009395990",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "IN"
+    },
+    {
+      "commitment_sha256": "ff3d6183594031e74507b3bec039c66d10ab82eaeee294dc7f6392167d4576e6",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "CT"
+    },
+    {
+      "commitment_sha256": "c81c8a61158f0d2c1e878ec62dd498792c312bd3477c3d538f95c512fd71d7f2",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "NY"
+    },
+    {
+      "commitment_sha256": "a750dc75676e8922caa19cfe922a94b38239b8d9e0458426653af597669d35b9",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "PA"
+    },
+    {
+      "commitment_sha256": "ec7742223454dbf70d60b7f488e38894f499f4b186983c3243e9d89ff41107c4",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "WV"
+    },
+    {
+      "commitment_sha256": "478685569219c3fe124d2390bebcea770c94176c5612f70157be708315a79d15",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "OH"
+    },
+    {
+      "commitment_sha256": "b0dfab5024ba81a9c04a78ce354f3cd144d5febf3af686ddb69c867f40950068",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "KY"
+    },
+    {
+      "commitment_sha256": "07dfa23ea99e11884b7ac38d46ff8be62e7c25a4f3533fbeffbc52ea857c40a8",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "WA"
+    },
+    {
+      "commitment_sha256": "9b94a190cb1d52d308619b3223ade37b22ae41597976b9a3d3bfecbe1403e88f",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "NM"
+    },
+    {
+      "commitment_sha256": "4392f6018a7f37fadfddaa7b50d287094b575aa8da1800ba9cbb7456cab0402c",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "OR"
+    },
+    {
+      "commitment_sha256": "8f0943d6611ebce50a4dd6d3f0fb2f6eac1c241360af1da2a3d206cdbaf7dffe",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "FL"
+    },
+    {
+      "commitment_sha256": "a08f301c1b26f0879160a1cccc4c17597b2f29dcf7713aa9729614f2b249fd5f",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "NJ"
+    },
+    {
+      "commitment_sha256": "57ee48354a8701c638b2d7e38c035b89eaf41e99d5d4a5e407c385715ee8c396",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "TX"
+    },
+    {
+      "commitment_sha256": "b2e9911149f8b7ff1fce7040714b6065d19d0bba29cac32e3457c8faafd3c6f5",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "WA"
+    },
+    {
+      "commitment_sha256": "7b362f3a967f4181f1881576dbfa7ec92e45e9a18b397b6863ff1934bd2e2141",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "NC"
+    },
+    {
+      "commitment_sha256": "a786091eb0436970d2354557db58502bfea6f81564b400f72c1c636c51acd6ec",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "VA"
+    },
+    {
+      "commitment_sha256": "35d5755d198ab37cd7d40400abfde3b4d6f1745185c8b982818ff6564c7770d8",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "AL"
+    },
+    {
+      "commitment_sha256": "b1ab3b03fc25af74fca5065f72b2d8ebda5a63f45b2822ceca03de611f518dd0",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "IL"
+    },
+    {
+      "commitment_sha256": "6661229eed705b7d3e042d593e58e239c1fcb8f7a41adb2339fc0ebae7c9b023",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "OH"
+    },
+    {
+      "commitment_sha256": "56e8c26a14acc44fde5cae5243dbf3bba711fe2eb708e5fabbf7ad7658aafd7f",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "KY"
+    },
+    {
+      "commitment_sha256": "5c5dc2ebb621538c25c956c46f024dd4c07140a21700bae31579d38d8610a3fc",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "CA"
+    },
+    {
+      "commitment_sha256": "4cb145f409671b08fb2e52fcd14b1756c28c058e804c258d50ad235334c0da2c",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "LA"
+    },
+    {
+      "commitment_sha256": "2aecbd4b5aeae0981bdbe55fe5a4c47d56624216d04b1d2065c3228b5c2ee4c7",
+      "risk_category": "YOY_2025_PENSION_DETERIORATION",
+      "jurisdiction": "MD"
+    }
+  ]
+}
