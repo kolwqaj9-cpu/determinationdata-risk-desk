@@ -1,0 +1,60 @@
+{
+  "updated_at": "2026-12-23 10:38:10",
+  "hf_user": "shjkv",
+  "github_catalog": {
+    "ok": false,
+    "err": "Cloning into 'K:\\09_COEVO_QD_ARENA\\state\\_gh_catalog_stage'...\nfatal: unable to access 'https://github.com/kolwqaj9-cpu/determinationdata-ri"
+  },
+  "registry": [
+    {
+      "sku": "DD-NS-DECOM-01",
+      "title": "North Sea Wellbore & Decommissioning Stress Sample (100-row)",
+      "full_rows": 2152,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/northsea-engineering-stress-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25549820",
+      "zenodo_note": ""
+    },
+    {
+      "sku": "DD-US-FMCSA-HM-02",
+      "title": "US DOT FMCSA Hazmat Carriers Sample (100-row)",
+      "full_rows": 3437,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/us-dot-fmcsa-hazmat-fleets-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25549827",
+      "zenodo_note": ""
+    },
+    {
+      "sku": "DD-UK-EA-HAZARD-03",
+      "title": "UK EA Corporate Permits x Enforcement Sample (100-row)",
+      "full_rows": 11675,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/uk-ea-corporate-permits-enforcement-sample",
+      "zenodo_ok": false,
+      "zenodo_doi_url": "",
+      "zenodo_note": ""
+    },
+    {
+      "sku": "DD-NO-SODIR-4D-04",
+      "title": "Norway Sodir North Sea 4D Asset Cliff Sample (100-row)",
+      "full_rows": 2205,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/no-sodir-northsea-4d-cliff-sample",
+      "zenodo_ok": false,
+      "zenodo_doi_url": "",
+      "zenodo_note": ""
+    },
+    {
+      "sku": "DD-UK-NESO-GRID-05",
+      "title": "UK NESO Grid Queue x EA Hazard Sample (100-row)",
+      "full_rows": 2195,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/uk-neso-grid-queue-ea-hazard-sample",
+      "zenodo_ok": false,
+      "zenodo_doi_url": "",
+      "zenodo_note": ""
+    }
+  ]
+}
