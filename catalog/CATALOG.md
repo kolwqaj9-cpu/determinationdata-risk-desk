@@ -19,3 +19,4 @@
 | `DD-OMEGA-AUTO-015` | 3,965 | [Checkout](https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-015) | [HF](https://huggingface.co/datasets/shjkv/omega-auto-015-irs990-payer-vendor-contagion-sample) | [DOI](https://doi.org/10.5281/zenodo.25559080) |
 | `DD-OMEGA-AUTO-016` | 1,549 | [Checkout](https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-016) | [HF](https://huggingface.co/datasets/shjkv/omega-auto-016-dol-2024-2025-yoy-deterioration-sample) | Pending |
 | `DD-OMEGA-AUTO-018` | 1,997 | [Checkout](https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-018) | [HF](https://huggingface.co/datasets/shjkv/omega-auto-018-epa-multifacility-osha-stress-sample) | Pending |
+| `DD-OMEGA-AUTO-019` | 2,853 | [Checkout](https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-019) | [HF](https://huggingface.co/datasets/shjkv/omega-auto-019-uk-ch-psc-ea-corporate-sample) | Pending |
