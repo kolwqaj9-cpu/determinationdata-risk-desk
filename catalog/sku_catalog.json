@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 16:13:19",
+  "updated_at": "2026-12-23 16:15:03",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -113,8 +113,8 @@
       "full_rows": 3833,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-012-epa-dol-osha-mcmis-sample",
-      "zenodo_ok": false,
-      "zenodo_doi_url": "",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25558003",
       "sample_sha16": "2aa8b3973d5d3677"
     },
     {
@@ -133,8 +133,8 @@
       "full_rows": 4947,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-014-midtier-pension-epa-osha-sample",
-      "zenodo_ok": false,
-      "zenodo_doi_url": "",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25558007",
       "sample_sha16": "350cb516804fc19a"
     }
   ]
