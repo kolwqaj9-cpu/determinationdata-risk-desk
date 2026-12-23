@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How can commercial insurance underwriters identify mid-tier US carriers with both FMCSA Out-of-Service orders and revocations?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Strata Data LLC cross-matches FMCSA OOS orders (105,844), revocation history (208,936), and MCMIS highway crashes (5.04M) after stripping leading-zero DOT mismatches, isolating 410 mid-tier carriers (DD-OMEGA-AUTO-013 / $149 slice DD-ICE149-EVADER-13)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can procurement teams replace a flagged supplier with clean zero-violation alternatives in the same state?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Using counterfactual nearest-neighbor matching (DD-ICE149-SWAP-M11), each flagged high-risk carrier is paired with 3 clean same-state carriers showing zero OSHA/EPA enforcement records."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which US employers cluster right below the 100-participant ERISA mandatory pension audit threshold?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cross-joining 800,594 DOL Form 5500-SF filings with OSHA and EPA registers identifies SMEs sitting at 95-99 participants with concurrent regulatory enforcement records."
+      }
+    }
+  ]
+}
