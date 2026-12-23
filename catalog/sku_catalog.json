@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 10:45:21",
+  "updated_at": "2026-12-23 10:51:17",
   "hf_user": "shjkv",
   "github_catalog": {
     "ok": true,
@@ -70,6 +70,15 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550008",
       "zenodo_note": ""
+    },
+    {
+      "sku": "DD-APEX-3HOP-07",
+      "title": "OMEGA-APEX 3-Hop UK Grid x EA Permits x Waste (100-row)",
+      "full_rows": 1358,
+      "hf_ok": false,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-apex-uk-3hop-grid-hazard-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550158"
     }
   ]
 }
