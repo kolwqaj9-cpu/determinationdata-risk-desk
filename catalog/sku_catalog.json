@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 11:08:58",
+  "updated_at": "2026-12-23 11:09:43",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -65,7 +65,7 @@
       "sku": "DD-APEX-3HOP-07",
       "title": "UK Grid Queue x EA Permits/Waste Stress (Heavyweight V2)",
       "full_rows": 1358,
-      "hf_ok": false,
+      "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-apex-uk-3hop-grid-hazard-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550160"
@@ -74,19 +74,19 @@
       "sku": "DD-UK-4HOP-UBO-08",
       "title": "UK 4-Hop Grid Queue x EA x Companies House x PSC Beneficial Owners",
       "full_rows": 1356,
-      "hf_ok": false,
+      "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/uk-4hop-grid-ea-ch-psc-ubo-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550535"
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550561"
     },
     {
       "sku": "DD-US-4HOP-CRASH-09",
       "title": "US 4-Hop FMCSA Hazmat x MCMIS Crashes x U0 Bridge x GLEIF LEI",
       "full_rows": 3437,
-      "hf_ok": false,
+      "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/us-4hop-fmcsa-mcmis-u0-gleif-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550543"
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550572"
     }
   ]
 }
