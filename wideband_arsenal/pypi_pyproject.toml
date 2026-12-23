@@ -1,0 +1,10 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "strata-supplier-risk-radar"
+version = "0.1.0"
+description = "Zero-leak salted SHA-256 multi-agency supplier risk radar & MCP screening tool"
+readme = "README.md"
+requires-python = ">=3.9"
