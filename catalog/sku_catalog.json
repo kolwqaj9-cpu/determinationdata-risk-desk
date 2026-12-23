@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 14:59:45",
+  "updated_at": "2026-12-23 15:18:56",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -105,6 +105,16 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-5hop-dol-osha-mcmis-u0-u7-spiral-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25551001"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-012",
+      "title": "US 4-Agency Risk Matrix: EPA Penalties x DOL 5500 x OSHA x MCMIS (DD-OMEGA-AUTO-012)",
+      "full_rows": 3833,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-012-epa-dol-osha-mcmis-sample",
+      "zenodo_ok": false,
+      "zenodo_doi_url": "",
+      "sample_sha16": "2aa8b3973d5d3677"
     }
   ]
 }
