@@ -20,8 +20,8 @@ SAMPLE_PQ = HERE / "sample_100.parquet"
 SKU_ID = "DD-US-4HOP-CRASH-09"
 CHECKOUT_URL = "https://determinationdata.com/checkout/mor?sku=DD-US-4HOP-CRASH-09"
 ENT_COL = "legal_name"
-SCORE_COL = "us_4hop_crash_capital_idx"
-TITLE = "US 4-Hop FMCSA Hazmat x MCMIS Crashes x U0 Bridge x GLEIF LEI"
+SCORE_COL = "us_4hop_v2_composite_idx"
+TITLE = "UK 4-Hop Grid Queue x EA x Companies House x PSC Beneficial Owners"
 
 
 def query_entities(keyword: str = "", min_score: float = 0.0, limit: int = 10) -> List[Dict[str, Any]]:
