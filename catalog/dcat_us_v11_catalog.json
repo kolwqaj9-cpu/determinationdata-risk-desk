@@ -306,6 +306,25 @@
           "accessURL": ""
         }
       ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-018",
+      "title": "Payer-Vendor Contagion Risk in Mid-Market Legal M&A Due Diligence (DD-OMEGA-AUTO-018)",
+      "description": "Strictly capped 100-row sample (1997 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-018",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-018-epa-multifacility-osha-stress-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": ""
+        }
+      ]
     }
   ]
 }
