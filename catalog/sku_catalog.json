@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 11:09:43",
+  "updated_at": "2026-12-23 11:09:41",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -77,7 +77,7 @@
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/uk-4hop-grid-ea-ch-psc-ubo-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550561"
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550535"
     },
     {
       "sku": "DD-US-4HOP-CRASH-09",
@@ -86,7 +86,7 @@
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/us-4hop-fmcsa-mcmis-u0-gleif-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550572"
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550543"
     }
   ]
 }
