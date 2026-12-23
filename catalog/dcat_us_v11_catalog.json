@@ -325,6 +325,25 @@
           "accessURL": ""
         }
       ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-019",
+      "title": "Hidden Mid-Market Default Risk: Vendor-Payer Merger Due Diligence Dataset (DD-OMEGA-AUTO-019)",
+      "description": "Strictly capped 100-row sample (2853 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-019",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-019-uk-ch-psc-ea-corporate-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": ""
+        }
+      ]
     }
   ]
 }
