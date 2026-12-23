@@ -230,6 +230,44 @@
           "accessURL": ""
         }
       ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-013",
+      "title": "US Mid-Tier Dual-Penalty Carriers: OOS Orders x Revocations x Highway Crashes x OSHA (DD-OMEGA-AUTO-013)",
+      "description": "Strictly capped 100-row sample (410 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-013",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-013-midtier-oos-revoked-evaders-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25557951"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-014",
+      "title": "US Mid-Tier Pension & Cashflow Stress: DOL Form 5500-SF x OSHA x EPA (DD-OMEGA-AUTO-014)",
+      "description": "Strictly capped 100-row sample (4947 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-014",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-014-midtier-pension-epa-osha-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": ""
+        }
+      ]
     }
   ]
 }
