@@ -1,9 +1,14 @@
 {
-  "updated_at": "2026-12-23 10:38:10",
+  "updated_at": "2026-12-23 10:45:21",
   "hf_user": "shjkv",
   "github_catalog": {
-    "ok": false,
-    "err": "Cloning into 'K:\\09_COEVO_QD_ARENA\\state\\_gh_catalog_stage'...\nfatal: unable to access 'https://github.com/kolwqaj9-cpu/determinationdata-ri"
+    "ok": true,
+    "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/catalog",
+    "files": {
+      "catalog/CATALOG.md": "OK",
+      "catalog/llms.txt": "OK",
+      "catalog/sku_catalog.json": "OK"
+    }
   },
   "registry": [
     {
@@ -32,8 +37,8 @@
       "full_rows": 11675,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/uk-ea-corporate-permits-enforcement-sample",
-      "zenodo_ok": false,
-      "zenodo_doi_url": "",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25549992",
       "zenodo_note": ""
     },
     {
@@ -42,8 +47,8 @@
       "full_rows": 2205,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/no-sodir-northsea-4d-cliff-sample",
-      "zenodo_ok": false,
-      "zenodo_doi_url": "",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25549994",
       "zenodo_note": ""
     },
     {
@@ -52,8 +57,18 @@
       "full_rows": 2195,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/uk-neso-grid-queue-ea-hazard-sample",
-      "zenodo_ok": false,
-      "zenodo_doi_url": "",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550004",
+      "zenodo_note": ""
+    },
+    {
+      "sku": "DD-UK-EMIS-MISMATCH-06",
+      "title": "UK Emission-Hazard Mismatch Champion — Gen-3 Law (100-row)",
+      "full_rows": 1358,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/uk-emission-hazard-mismatch-gen3-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550008",
       "zenodo_note": ""
     }
   ]
