@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 11:09:41",
+  "updated_at": "2026-12-23 11:22:27",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -77,16 +77,25 @@
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/uk-4hop-grid-ea-ch-psc-ubo-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550535"
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550561"
     },
     {
       "sku": "DD-US-4HOP-CRASH-09",
-      "title": "US 4-Hop FMCSA Hazmat x MCMIS Crashes x U0 Bridge x GLEIF LEI",
-      "full_rows": 3437,
+      "title": "US 4-Hop FMCSA x MCMIS Crashes x OSHA 5.2M x U0 EIN/DOL (V2 Self-Healed)",
+      "full_rows": 3406,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/us-4hop-fmcsa-mcmis-u0-gleif-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550543"
+    },
+    {
+      "sku": "DD-OMEGA-3BRAIN-10",
+      "title": "OMEGA 3-Brain Champion: US OSHA 5.2M x MCMIS Crashes x U0 EIN/DOL (100% INNER 3-Hop)",
+      "full_rows": 5000,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-3brain-osha-mcmis-u0-tri-risk-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550810"
     }
   ]
 }
