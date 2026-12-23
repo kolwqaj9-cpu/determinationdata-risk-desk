@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 21:01:11",
+  "updated_at": "2026-12-23 23:01:11",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -166,6 +166,16 @@
       "zenodo_ok": false,
       "zenodo_doi_url": "",
       "sample_sha16": "fbf5b5d4637c82cf"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-019",
+      "title": "Hidden Mid-Market Default Risk: Vendor-Payer Merger Due Diligence Dataset (DD-OMEGA-AUTO-019)",
+      "full_rows": 2853,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-019-uk-ch-psc-ea-corporate-sample",
+      "zenodo_ok": false,
+      "zenodo_doi_url": "",
+      "sample_sha16": "aa32d82350b514ed"
     }
   ]
 }
