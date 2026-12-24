@@ -1,0 +1,11 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "name": "determinationdata-risk-desk",
+  "version": "0.2.20261224",
+  "maintainers": [
+    "kolwqaj9-cpu"
+  ],
+  "homepage": "https://determinationdata.com",
+  "repository": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk",
+  "description": "Deterministic read-only MCP server for 178 public regulatory risk datasets, 25 wideband probes, Island-4 Federal IP/TRO dockets, and Prophet V2 Merkle verification."
+}
