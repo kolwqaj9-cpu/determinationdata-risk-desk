@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 17:41:49",
+  "updated_at": "2026-12-24 18:07:23",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -449,27 +449,29 @@
     },
     {
       "sku": "DD-UK-NESO-TEC-INSOLVENCY",
-      "title": "UK NESO TEC Grid Queue x Companies House 5-Tier Distress & Dormant SPV Feed (v1.2)",
-      "full_rows": 450,
+      "title": "UK NESO TEC Grid Queue x Companies House 6-Tier Distress & Dormant SPV Feed (v1.2.1 Full)",
+      "full_rows": 1375,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/uk-neso-tec-grid-queue-x-companies-house-distress-v12-sample",
-      "zenodo_ok": false,
-      "zenodo_doi_url": "",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25596652",
+      "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-uk-neso-tec-insolvency",
-      "sample_sha16": "859084ccb0382ed7"
+      "sample_sha16": "b47936a86e02f3ab"
     },
     {
       "sku": "DD-UK-FT-SUPPLIER-INSOLVENCY",
-      "title": "UK Find a Tender OCDS Public Suppliers x Companies House Distress & Pro-Rata Framework Feed (v1.2)",
-      "full_rows": 450,
+      "title": "UK Find a Tender OCDS Public Suppliers x Companies House Distress & Pro-Rata Framework Feed (v1.2.1 Full)",
+      "full_rows": 2383,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/uk-find-a-tender-ocds-supplier-distress-pro-rata-v12-sample",
-      "zenodo_ok": false,
-      "zenodo_doi_url": "",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25596824",
+      "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-uk-ft-supplier-insolvency",
-      "sample_sha16": "44270e132d55bc9c"
+      "sample_sha16": "8ce6d4b7521f4b05"
     },
     {
       "sku": "DD-OMEGA-AUTO-023",
@@ -513,8 +515,9 @@
       "full_rows": 817,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-024-island-2-non-us-sovere-r1-sample",
-      "zenodo_ok": false,
-      "zenodo_doi_url": "",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25596910",
+      "zenodo_version_sync_pending": false,
       "kaggle_ok": false,
       "kaggle_url": "",
       "sample_sha16": "7e9affb13871caf2"
