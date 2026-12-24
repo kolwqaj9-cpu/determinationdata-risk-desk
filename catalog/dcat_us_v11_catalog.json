@@ -709,8 +709,8 @@
     {
       "@type": "dcat:Dataset",
       "identifier": "DD-UK-NESO-TEC-INSOLVENCY",
-      "title": "UK Grid Connection Queue (NESO TEC Register MW) x Companies House Distress Status (Entity-Hard-Key)",
-      "description": "Strictly capped 100-row sample (140 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-UK-NESO-TEC-INSOLVENCY",
+      "title": "UK Grid Connection Queue (NESO TEC Register MW) x Companies House Statutory Distress v1.1.1 — Full Queue, Previous-Name Verified, Dual Risk Labels",
+      "description": "Strictly capped 100-row sample (1375 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-UK-NESO-TEC-INSOLVENCY",
       "accessLevel": "public",
       "distribution": [
         {
@@ -721,15 +721,15 @@
         {
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
-          "accessURL": "https://doi.org/10.5281/zenodo.25589351"
+          "accessURL": "https://doi.org/10.5281/zenodo.25592774"
         }
       ]
     },
     {
       "@type": "dcat:Dataset",
       "identifier": "DD-UK-FT-SUPPLIER-INSOLVENCY",
-      "title": "UK Public Contract Award Suppliers (Find a Tender GBP) x Companies House Distress Status by GB-COH Number",
-      "description": "Strictly capped 100-row sample (150 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-UK-FT-SUPPLIER-INSOLVENCY",
+      "title": "UK Public Contract Award Suppliers (Find a Tender GBP) x Companies House Statutory Distress v1.1.1 — Full GB-COH Coverage, Previous-Name Verified, Dual Risk Labels",
+      "description": "Strictly capped 100-row sample (2383 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-UK-FT-SUPPLIER-INSOLVENCY",
       "accessLevel": "public",
       "distribution": [
         {
@@ -740,7 +740,7 @@
         {
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
-          "accessURL": "https://doi.org/10.5281/zenodo.25589365"
+          "accessURL": "https://doi.org/10.5281/zenodo.25592805"
         }
       ]
     },
