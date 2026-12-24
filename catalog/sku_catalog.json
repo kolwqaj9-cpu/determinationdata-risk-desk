@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 15:43:04",
+  "updated_at": "2026-12-24 15:51:00",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -454,10 +454,10 @@
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/dd-uk-neso-tec-insolvency",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25592774",
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25593011",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-uk-neso-tec-insolvency",
-      "sample_sha16": "ad1f6b3c6fb902ff"
+      "sample_sha16": "e9006663215b9ed6"
     },
     {
       "sku": "DD-UK-FT-SUPPLIER-INSOLVENCY",
