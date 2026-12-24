@@ -1,0 +1,19 @@
+{
+  "schema": "M2_HASH_PREFIX_SHARD_MANIFEST_V2",
+  "built_at": "2026-12-24T03:16:58.158178+00:00",
+  "salt": "STRATA_TROJAN_LINTER_V1::",
+  "hash_policy": "SHA-256(salt + normalized_name)[:20]; shard prefix = first 2 hex chars; no plaintext names in shards",
+  "shard_count": 256,
+  "hashed_alias_keys": 56037,
+  "unique_records": 56033,
+  "stage1_entries": 54954,
+  "island4_tro_added": 194,
+  "m1_stage2_added": 635,
+  "m3_variants_added": 254,
+  "sources": {
+    "stage1_existing": 54954,
+    "island4_tro_added": 194,
+    "m1_stage2_added": 635,
+    "m3_variants_added": 254
+  }
+}
