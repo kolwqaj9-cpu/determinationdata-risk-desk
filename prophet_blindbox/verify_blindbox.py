@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""verify_blindbox.py — Independently verify any company name against prophet_blindbox_202612.json & its Merkle Root."""
+"""verify_blindbox.py (V2 Per-Entity Salt) — Independently verify Merkle Root and any unboxed (company, individual_salt) proof."""
 import hashlib, json, re, sys
 from pathlib import Path
 
@@ -16,13 +16,13 @@ def merkle_root(hashes):
 
 def main():
     doc = json.loads((Path(__file__).parent / "prophet_blindbox_202612.json").read_text(encoding="utf-8"))
-    salt = doc["salt"]
     cmap = {e["commitment_sha256"]: e for e in doc["commitments"]}
     recalc = merkle_root(list(cmap.keys()))
     print("MERKLE_ROOT_MATCH:", recalc == doc["merkle_root_sha256"], recalc[:24])
-    for nm in sys.argv[1:]:
-        h = hashlib.sha256((salt + norm_stem(nm)).encode("utf-8")).hexdigest()
-        print(nm, "-> MATCH:" if h in cmap else "-> NOT_IN_BLINDBOX", cmap.get(h, ""))
+    if len(sys.argv) >= 3:
+        nm, indiv_salt = sys.argv[1], sys.argv[2]
+        h = hashlib.sha256((indiv_salt + "::" + norm_stem(nm)).encode("utf-8")).hexdigest()
+        print(nm, "-> VERIFIED_UNBOXING:" if h in cmap else "-> NOT_MATCHED", cmap.get(h, ""))
 
 if __name__ == "__main__":
     main()
