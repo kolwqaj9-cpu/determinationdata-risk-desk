@@ -1,5 +1,11 @@
 # determinationdata-risk-desk — U.S. & Multinational Corporate Statutory Filing Clearinghouse (`SDK 0.6.2`)
 
+> **Start here — self-serve, zero sales calls, zero upload:**
+> - **Free zero-upload hash pre-check:** https://determinationdata.com/linter/ (hash your counterparty list locally; see hit count and batch lock before paying)
+> - **Live seat / vault status (real-time):** https://determinationdata.com/vault/
+> - **M5 76-day lead-time autopsy:** https://determinationdata.com/m5/
+
+
 **Publisher:** Strata Data LLC (dba Determination Data · Albuquerque, NM, USA) · **Web:** https://determinationdata.com · **Written Desk:** `records@determinationdata.com` (100% asynchronous written onboarding — zero phone or sales calls)
 
 **Install (`0.6.2`):** `pip install determinationdata-risk-desk==0.6.2` · [PyPI (`0.6.2`)](https://pypi.org/project/determinationdata-risk-desk/) · `npx -y @determinationdata/risk-desk@0.6.2` · [npm (`0.6.2`)](https://www.npmjs.com/package/@determinationdata/risk-desk) · **Remote MCP:** `https://determinationdata.com/api/mcp`
