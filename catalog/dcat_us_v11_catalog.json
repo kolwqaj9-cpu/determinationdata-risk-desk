@@ -303,7 +303,7 @@
         {
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
-          "accessURL": ""
+          "accessURL": "https://doi.org/10.5281/zenodo.25585111"
         }
       ]
     },
@@ -322,7 +322,7 @@
         {
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
-          "accessURL": ""
+          "accessURL": "https://doi.org/10.5281/zenodo.25585113"
         }
       ]
     },
@@ -341,7 +341,64 @@
         {
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
-          "accessURL": ""
+          "accessURL": "https://doi.org/10.5281/zenodo.25585115"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-020",
+      "title": "Mid-Market Commercial Insureds: Pension and Cashflow Stress Worsening Year-Over-Year (DD-OMEGA-AUTO-020)",
+      "description": "Strictly capped 100-row sample (2355 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-020",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-020-irs990-payer-vendor-contagion-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25586187"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-TRO-FREEZE-01",
+      "title": "US Federal Schedule-A IP/TRO Seller Escrow Freeze Early-Warning Radar",
+      "description": "Strictly capped 100-row sample (334 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-TRO-FREEZE-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/us-federal-schedule-a-tro-seller-freeze-shield-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25586215"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-TRO-COUNSEL-02",
+      "title": "US Federal IP/TRO Multi-Defendant Defense Counsel Docket & Brand Velocity Feed",
+      "description": "Strictly capped 100-row sample (334 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-TRO-COUNSEL-02",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/us-federal-ip-tro-defense-counsel-docket-intake-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25586235"
         }
       ]
     }
