@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 05:21:30",
+  "updated_at": "2026-12-25 06:00:36",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -495,8 +495,9 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/fda-maude-adverse-events-x-orange-book-mass-tort-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25595974",
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-island5-maude-tort-01",
       "sample_sha16": "1914c0a8cec21ac0"
     },
     {
@@ -506,10 +507,11 @@
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/fda-orange-book-patent-cliff-x-maude-bd-sniper-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25596031",
-      "kaggle_ok": false,
-      "kaggle_url": "",
-      "sample_sha16": "9797fc9dcb442a98"
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25615203",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-island5-pharma-bd-02",
+      "sample_sha16": "a0c1db4a63078737"
     },
     {
       "sku": "DD-OMEGA-AUTO-024",
