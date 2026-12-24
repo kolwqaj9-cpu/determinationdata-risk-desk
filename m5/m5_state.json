@@ -1,0 +1,333 @@
+{
+  "schema": "M5_LIVE_STATE_V1",
+  "generated_at": "2026-12-24T03:29:53.480868+00:00",
+  "stats": {
+    "recalls_fetched": 5000,
+    "510k_matched": 1521,
+    "linked_pairs": 3489,
+    "median_lead_days": 3622.0,
+    "p25_lead_days": 1497.0,
+    "p75_lead_days": 6939.0,
+    "ge_14d": 3488,
+    "ge_30d": 3485,
+    "window_14_to_180d": 61,
+    "ge_180d": 3427,
+    "max_lead_days": 17893
+  },
+  "anchors": [
+    {
+      "anchor": "V2_500_BLINDBOX_MERKLE",
+      "sealed_at": "2026-12-24T00:37:10+00:00",
+      "detail": "commitments=500, merkle_root=b83f4d52fd5b5194..."
+    },
+    {
+      "anchor": "M5_SEALED_LEDGER_SNAPSHOT",
+      "sealed_at": "2026-12-23T22:04:51+00:00",
+      "detail": "ledger_commit=5b5bea967089"
+    },
+    {
+      "anchor": "LOOKBACK_LEDGER_ROUND_2",
+      "sealed_at": "2026-12-23T15:50:35+00:00",
+      "detail": "retrospective_lookback_ledger"
+    },
+    {
+      "anchor": "LOOKBACK_LEDGER_ROUND_2",
+      "sealed_at": "2026-12-23T16:10:28+00:00",
+      "detail": "retrospective_lookback_ledger"
+    },
+    {
+      "anchor": "LOOKBACK_LEDGER_ROUND_2",
+      "sealed_at": "2026-12-23T16:59:58+00:00",
+      "detail": "retrospective_lookback_ledger"
+    }
+  ],
+  "live_cycle_rows": [
+    {
+      "anchor": "V2_500_BLINDBOX_MERKLE",
+      "anchor_sealed_at": "2026-12-24T00:37:10+00:00",
+      "event": "TRO docket 2:25-cv-00438 (txed)",
+      "event_time": "2026-12-24T01:12:56+00:00",
+      "delta_hours": 0.6,
+      "delta_days": 0.02
+    },
+    {
+      "anchor": "V2_500_BLINDBOX_MERKLE",
+      "anchor_sealed_at": "2026-12-24T00:37:10+00:00",
+      "event": "TRO docket 2:25-cv-00438 (txed)",
+      "event_time": "2026-12-24T01:11:04+00:00",
+      "delta_hours": 0.56,
+      "delta_days": 0.02
+    },
+    {
+      "anchor": "V2_500_BLINDBOX_MERKLE",
+      "anchor_sealed_at": "2026-12-24T00:37:10+00:00",
+      "event": "TRO docket 2:25-cv-00438 (txed)",
+      "event_time": "2026-12-24T01:08:18+00:00",
+      "delta_hours": 0.52,
+      "delta_days": 0.02
+    },
+    {
+      "anchor": "M5_SEALED_LEDGER_SNAPSHOT",
+      "anchor_sealed_at": "2026-12-23T22:04:51+00:00",
+      "event": "TRO docket 2:25-cv-00438 (txed)",
+      "event_time": "2026-12-24T01:12:56+00:00",
+      "delta_hours": 3.13,
+      "delta_days": 0.13
+    },
+    {
+      "anchor": "M5_SEALED_LEDGER_SNAPSHOT",
+      "anchor_sealed_at": "2026-12-23T22:04:51+00:00",
+      "event": "TRO docket 2:25-cv-00438 (txed)",
+      "event_time": "2026-12-24T01:11:04+00:00",
+      "delta_hours": 3.1,
+      "delta_days": 0.13
+    },
+    {
+      "anchor": "M5_SEALED_LEDGER_SNAPSHOT",
+      "anchor_sealed_at": "2026-12-23T22:04:51+00:00",
+      "event": "TRO docket 2:25-cv-00438 (txed)",
+      "event_time": "2026-12-24T01:08:18+00:00",
+      "delta_hours": 3.06,
+      "delta_days": 0.13
+    },
+    {
+      "anchor": "LOOKBACK_LEDGER_ROUND_2",
+      "anchor_sealed_at": "2026-12-23T15:50:35+00:00",
+      "event": "TRO docket 2:25-cv-00438 (txed)",
+      "event_time": "2026-12-24T01:12:56+00:00",
+      "delta_hours": 9.37,
+      "delta_days": 0.39
+    },
+    {
+      "anchor": "LOOKBACK_LEDGER_ROUND_2",
+      "anchor_sealed_at": "2026-12-23T15:50:35+00:00",
+      "event": "TRO docket 2:25-cv-00438 (txed)",
+      "event_time": "2026-12-24T01:11:04+00:00",
+      "delta_hours": 9.34,
+      "delta_days": 0.39
+    },
+    {
+      "anchor": "LOOKBACK_LEDGER_ROUND_2",
+      "anchor_sealed_at": "2026-12-23T15:50:35+00:00",
+      "event": "TRO docket 2:25-cv-00438 (txed)",
+      "event_time": "2026-12-24T01:08:18+00:00",
+      "delta_hours": 9.3,
+      "delta_days": 0.39
+    },
+    {
+      "anchor": "LOOKBACK_LEDGER_ROUND_2",
+      "anchor_sealed_at": "2026-12-23T16:10:28+00:00",
+      "event": "TRO docket 2:25-cv-00438 (txed)",
+      "event_time": "2026-12-24T01:12:56+00:00",
+      "delta_hours": 9.04,
+      "delta_days": 0.38
+    },
+    {
+      "anchor": "LOOKBACK_LEDGER_ROUND_2",
+      "anchor_sealed_at": "2026-12-23T16:10:28+00:00",
+      "event": "TRO docket 2:25-cv-00438 (txed)",
+      "event_time": "2026-12-24T01:11:04+00:00",
+      "delta_hours": 9.01,
+      "delta_days": 0.38
+    },
+    {
+      "anchor": "LOOKBACK_LEDGER_ROUND_2",
+      "anchor_sealed_at": "2026-12-23T16:10:28+00:00",
+      "event": "TRO docket 2:25-cv-00438 (txed)",
+      "event_time": "2026-12-24T01:08:18+00:00",
+      "delta_hours": 8.96,
+      "delta_days": 0.37
+    },
+    {
+      "anchor": "LOOKBACK_LEDGER_ROUND_2",
+      "anchor_sealed_at": "2026-12-23T16:59:58+00:00",
+      "event": "TRO docket 2:25-cv-00438 (txed)",
+      "event_time": "2026-12-24T01:12:56+00:00",
+      "delta_hours": 8.22,
+      "delta_days": 0.34
+    },
+    {
+      "anchor": "LOOKBACK_LEDGER_ROUND_2",
+      "anchor_sealed_at": "2026-12-23T16:59:58+00:00",
+      "event": "TRO docket 2:25-cv-00438 (txed)",
+      "event_time": "2026-12-24T01:11:04+00:00",
+      "delta_hours": 8.19,
+      "delta_days": 0.34
+    },
+    {
+      "anchor": "LOOKBACK_LEDGER_ROUND_2",
+      "anchor_sealed_at": "2026-12-23T16:59:58+00:00",
+      "event": "TRO docket 2:25-cv-00438 (txed)",
+      "event_time": "2026-12-24T01:08:18+00:00",
+      "delta_hours": 8.14,
+      "delta_days": 0.34
+    }
+  ],
+  "top15_window": [
+    {
+      "k_number": "K242670",
+      "clearance_date": "2025-05-08",
+      "recall_initiated": "2025-10-31",
+      "lead_days": 176,
+      "recalling_firm": "Philips Ultrasound, LLC",
+      "applicant": "Philips Ultrasound",
+      "product_code": "IYN",
+      "recall_number": "Z-0883-2026",
+      "reason": "Ultrasound system compatibility issues with Apple devices running iOS 18 may cause a failure to perform live imagining."
+    },
+    {
+      "k_number": "K254173",
+      "clearance_date": "2026-04-24",
+      "recall_initiated": "2026-10-14",
+      "lead_days": 173,
+      "recalling_firm": "Siemens Medical Solutions USA, Inc",
+      "applicant": "Siemens Medical Solutions USA, Inc.",
+      "product_code": "OWB",
+      "recall_number": "Z-0429-2027",
+      "reason": "Potential for loss of X-ray functionality after system startup or restart."
+    },
+    {
+      "k_number": "K254173",
+      "clearance_date": "2026-04-24",
+      "recall_initiated": "2026-10-14",
+      "lead_days": 173,
+      "recalling_firm": "Siemens Medical Solutions USA, Inc",
+      "applicant": "Siemens Medical Solutions USA, Inc.",
+      "product_code": "OWB",
+      "recall_number": "Z-0430-2027",
+      "reason": "Potential for loss of X-ray functionality after system startup or restart."
+    },
+    {
+      "k_number": "K254173",
+      "clearance_date": "2026-04-24",
+      "recall_initiated": "2026-10-14",
+      "lead_days": 173,
+      "recalling_firm": "Siemens Medical Solutions USA, Inc",
+      "applicant": "Siemens Medical Solutions USA, Inc.",
+      "product_code": "OWB",
+      "recall_number": "Z-0432-2027",
+      "reason": "Potential for loss of X-ray functionality after system startup or restart."
+    },
+    {
+      "k_number": "K254173",
+      "clearance_date": "2026-04-24",
+      "recall_initiated": "2026-10-14",
+      "lead_days": 173,
+      "recalling_firm": "Siemens Medical Solutions USA, Inc",
+      "applicant": "Siemens Medical Solutions USA, Inc.",
+      "product_code": "OWB",
+      "recall_number": "Z-0431-2027",
+      "reason": "Potential for loss of X-ray functionality after system startup or restart."
+    },
+    {
+      "k_number": "K242519",
+      "clearance_date": "2025-05-15",
+      "recall_initiated": "2025-10-31",
+      "lead_days": 169,
+      "recalling_firm": "Philips Ultrasound, LLC",
+      "applicant": "Philips Ultrasound",
+      "product_code": "IYN",
+      "recall_number": "Z-0883-2026",
+      "reason": "Ultrasound system compatibility issues with Apple devices running iOS 18 may cause a failure to perform live imagining."
+    },
+    {
+      "k_number": "K212216",
+      "clearance_date": "2022-04-01",
+      "recall_initiated": "2022-09-14",
+      "lead_days": 166,
+      "recalling_firm": "Baxter Healthcare Corporation",
+      "applicant": "Baxter Healthcare Corporation",
+      "product_code": "KDI",
+      "recall_number": "Z-0084-2023",
+      "reason": "Within the current Prismaflex set IFU (instructions for use), there is a mistranslation of the Extonian (Eesti) text.  The mistranslation indicates contradictor"
+    },
+    {
+      "k_number": "K212027",
+      "clearance_date": "2021-08-24",
+      "recall_initiated": "2022-02-04",
+      "lead_days": 164,
+      "recalling_firm": "ev3 Inc.",
+      "applicant": "Medtronic, Inc.",
+      "product_code": "MCW",
+      "recall_number": "Z-0695-2022",
+      "reason": "The device has similarities in design to another device that the firm recently issued a field correction on due to instances of tip detachment and embolization."
+    },
+    {
+      "k_number": "K212027",
+      "clearance_date": "2021-08-24",
+      "recall_initiated": "2022-02-04",
+      "lead_days": 164,
+      "recalling_firm": "ev3 Inc.",
+      "applicant": "Medtronic, Inc.",
+      "product_code": "MCW",
+      "recall_number": "Z-0694-2022",
+      "reason": "The device has similarities in design to another device that the firm recently issued a field correction on due to instances of tip detachment and embolization."
+    },
+    {
+      "k_number": "K220814",
+      "clearance_date": "2022-07-12",
+      "recall_initiated": "2022-12-22",
+      "lead_days": 163,
+      "recalling_firm": "Siemens Medical Solutions USA, Inc",
+      "applicant": "Siemens Medical Solutions USA, Inc.",
+      "product_code": "JAK",
+      "recall_number": "Z-1003-2023",
+      "reason": "In the syngo.CT VA40 and syngo.CT VA50 myNeedle Guide application, the order of the orientation labels  head , center, and  feet  in the axial thick slice segme"
+    },
+    {
+      "k_number": "K253743",
+      "clearance_date": "2026-03-12",
+      "recall_initiated": "2026-08-20",
+      "lead_days": 161,
+      "recalling_firm": "Medtronic MiniMed, Inc.",
+      "applicant": "Medtronic Minimed, Inc.",
+      "product_code": "QFG",
+      "recall_number": "Z-0088-2027",
+      "reason": "Some MiniMed Flex insulin pumps were released with missing (i.e., devices with  no result  or  abort  test results are presumed to have failed) or failed verifi"
+    },
+    {
+      "k_number": "K232610",
+      "clearance_date": "2024-03-14",
+      "recall_initiated": "2024-08-21",
+      "lead_days": 160,
+      "recalling_firm": "Intuitive Surgical, Inc.",
+      "applicant": "Intuitive Surgical, Inc.",
+      "product_code": "NAY",
+      "recall_number": "Z-0964-2026",
+      "reason": "Surgical system Error 23062 due to connector1) Partially damaged \"Potential problem with ergonomics: Disable - Retry \" or 2) Failed \"Disable Ergonomics: Viewer,"
+    },
+    {
+      "k_number": "K260087",
+      "clearance_date": "2026-03-24",
+      "recall_initiated": "2026-08-28",
+      "lead_days": 157,
+      "recalling_firm": "GE Medical Systems, LLC",
+      "applicant": "GE Medical Systems SCS",
+      "product_code": "MUE",
+      "recall_number": "Z-0326-2027",
+      "reason": "GE HealthCare has become aware of a nonconformance to certain Senographe Pristina VIA systems. Specifically, in cases of 3D+2D manual mode where the acquisition"
+    },
+    {
+      "k_number": "K211867",
+      "clearance_date": "2021-09-08",
+      "recall_initiated": "2022-02-11",
+      "lead_days": 156,
+      "recalling_firm": "RaySearch America Inc",
+      "applicant": "RaySearch Laboratories AB (PUBL)",
+      "product_code": "MUJ",
+      "recall_number": "Z-0850-2022",
+      "reason": "Incorrect source to skin or surface distance (SSD) calculation may result in dose error when using RayStation system."
+    },
+    {
+      "k_number": "K254173",
+      "clearance_date": "2026-04-24",
+      "recall_initiated": "2026-09-24",
+      "lead_days": 153,
+      "recalling_firm": "Siemens Medical Solutions USA, Inc",
+      "applicant": "Siemens Medical Solutions USA, Inc.",
+      "product_code": "OWB",
+      "recall_number": "Z-0369-2027",
+      "reason": "Potential that the system may not execute movement control commands as intended and may display the following message to the user, \"Limited stand/table movement"
+    }
+  ]
+}
