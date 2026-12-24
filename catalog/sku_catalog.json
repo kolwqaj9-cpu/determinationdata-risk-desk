@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 23:01:11",
+  "updated_at": "2026-12-24 10:10:53",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -153,8 +153,8 @@
       "full_rows": 1549,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-016-dol-2024-2025-yoy-deterioration-sample",
-      "zenodo_ok": false,
-      "zenodo_doi_url": "",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25585111",
       "sample_sha16": "5d0497968cf14ed1"
     },
     {
@@ -163,8 +163,8 @@
       "full_rows": 1997,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-018-epa-multifacility-osha-stress-sample",
-      "zenodo_ok": false,
-      "zenodo_doi_url": "",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25585113",
       "sample_sha16": "fbf5b5d4637c82cf"
     },
     {
@@ -173,9 +173,45 @@
       "full_rows": 2853,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-019-uk-ch-psc-ea-corporate-sample",
-      "zenodo_ok": false,
-      "zenodo_doi_url": "",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25585115",
       "sample_sha16": "aa32d82350b514ed"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-020",
+      "title": "Mid-Market Commercial Insureds: Pension and Cashflow Stress Worsening Year-Over-Year (DD-OMEGA-AUTO-020)",
+      "full_rows": 2355,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-020-irs990-payer-vendor-contagion-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25586187",
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "e9ae62e6c40021f7"
+    },
+    {
+      "sku": "DD-TRO-FREEZE-01",
+      "title": "US Federal Schedule-A IP/TRO Seller Escrow Freeze Early-Warning Radar",
+      "full_rows": 334,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/us-federal-schedule-a-tro-seller-freeze-shield-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25586215",
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "ef27b48ba7e25851"
+    },
+    {
+      "sku": "DD-TRO-COUNSEL-02",
+      "title": "US Federal IP/TRO Multi-Defendant Defense Counsel Docket & Brand Velocity Feed",
+      "full_rows": 334,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/us-federal-ip-tro-defense-counsel-docket-intake-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25586235",
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "754269145cc87abe"
     }
   ]
 }
