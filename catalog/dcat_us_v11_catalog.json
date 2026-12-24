@@ -709,38 +709,38 @@
     {
       "@type": "dcat:Dataset",
       "identifier": "DD-UK-NESO-TEC-INSOLVENCY",
-      "title": "UK Grid Connection Queue (NESO TEC Register MW) x Companies House Statutory Distress v1.1 — Name-Consistency Scored, Previous-Name Aligned, Dual Quality Flags",
+      "title": "UK NESO TEC Grid Queue x Companies House 5-Tier Distress & Dormant SPV Feed (v1.2)",
       "description": "Strictly capped 100-row sample (450 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-UK-NESO-TEC-INSOLVENCY",
       "accessLevel": "public",
       "distribution": [
         {
           "@type": "dcat:Distribution",
           "mediaType": "application/vnd.apache.parquet",
-          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-uk-neso-tec-insolvency"
+          "downloadURL": "https://huggingface.co/datasets/shjkv/uk-neso-tec-grid-queue-x-companies-house-distress-v12-sample"
         },
         {
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
-          "accessURL": "https://doi.org/10.5281/zenodo.25595558"
+          "accessURL": ""
         }
       ]
     },
     {
       "@type": "dcat:Dataset",
       "identifier": "DD-UK-FT-SUPPLIER-INSOLVENCY",
-      "title": "UK Public Contract Award Suppliers (Find a Tender GBP) x Companies House Statutory Distress v1.1 — Name-Consistency Scored, Previous-Name Aligned, Dual Quality Flags",
+      "title": "UK Find a Tender OCDS Public Suppliers x Companies House Distress & Pro-Rata Framework Feed (v1.2)",
       "description": "Strictly capped 100-row sample (450 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-UK-FT-SUPPLIER-INSOLVENCY",
       "accessLevel": "public",
       "distribution": [
         {
           "@type": "dcat:Distribution",
           "mediaType": "application/vnd.apache.parquet",
-          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-uk-ft-supplier-insolvency"
+          "downloadURL": "https://huggingface.co/datasets/shjkv/uk-find-a-tender-ocds-supplier-distress-pro-rata-v12-sample"
         },
         {
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
-          "accessURL": "https://doi.org/10.5281/zenodo.25595605"
+          "accessURL": ""
         }
       ]
     },
@@ -767,7 +767,7 @@
       "@type": "dcat:Dataset",
       "identifier": "DD-ISLAND5-MAUDE-TORT-01",
       "title": "US FDA MAUDE Device Adverse Events x Orange Book Applicant Surveillance Feed",
-      "description": "Strictly capped 100-row sample (162 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-ISLAND5-MAUDE-TORT-01",
+      "description": "Strictly capped 100-row sample (152 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-ISLAND5-MAUDE-TORT-01",
       "accessLevel": "public",
       "distribution": [
         {
@@ -778,7 +778,7 @@
         {
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
-          "accessURL": "https://doi.org/10.5281/zenodo.25594702"
+          "accessURL": "https://doi.org/10.5281/zenodo.25595974"
         }
       ]
     },
@@ -786,7 +786,7 @@
       "@type": "dcat:Dataset",
       "identifier": "DD-ISLAND5-PHARMA-BD-02",
       "title": "US FDA Orange Book Patent & Exclusivity Cliff x MAUDE Device Burden BD Sniper",
-      "description": "Strictly capped 100-row sample (156 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-ISLAND5-PHARMA-BD-02",
+      "description": "Strictly capped 100-row sample (147 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-ISLAND5-PHARMA-BD-02",
       "accessLevel": "public",
       "distribution": [
         {
@@ -797,15 +797,15 @@
         {
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
-          "accessURL": "https://doi.org/10.5281/zenodo.25594825"
+          "accessURL": "https://doi.org/10.5281/zenodo.25596031"
         }
       ]
     },
     {
       "@type": "dcat:Dataset",
       "identifier": "DD-OMEGA-AUTO-024",
-      "title": "Chilean Entity-Level State, Metric Count, Risk Score, Diversification, and Years Dataset (DD-OMEGA-AUTO-024)",
-      "description": "Strictly capped 100-row sample (1500 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-024",
+      "title": "Chilean Water, Mining, Energy & Industrial Infrastructure Footprint Dataset (DD-OMEGA-AUTO-024)",
+      "description": "Strictly capped 100-row sample (817 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-024",
       "accessLevel": "public",
       "distribution": [
         {
@@ -816,7 +816,7 @@
         {
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
-          "accessURL": "https://doi.org/10.5281/zenodo.25594634"
+          "accessURL": ""
         }
       ]
     }
