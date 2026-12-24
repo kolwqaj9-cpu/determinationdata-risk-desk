@@ -401,6 +401,310 @@
           "accessURL": "https://doi.org/10.5281/zenodo.25586235"
         }
       ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-021",
+      "title": "State Utility Regulatory Filings: Pharmaceutical Infrastructure Utility Metrics and Risk Scores (DD-OMEGA-AUTO-021)",
+      "description": "Strictly capped 100-row sample (2000 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-021",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-021-island-3-pharma-infra--r2-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25587531"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-X2-OFAC-MARINE-FEDCONTRACT",
+      "title": "OFAC Shadow-Fleet Exposure x US Federal Marine Contracts x Payer-Cut Residual (Clean-Substitute Shortlist)",
+      "description": "Strictly capped 100-row sample (76 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-X2-OFAC-MARINE-FEDCONTRACT",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-x2-ofac-marine-fedcontract"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25587549"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-X2-BIS-DESTINATION-FEDTECH",
+      "title": "BIS Entity List Destination-Country Exposure x US Federal Sensitive-Technology Contracts (Clean-Substitute Peers)",
+      "description": "Strictly capped 100-row sample (51 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-X2-BIS-DESTINATION-FEDTECH",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-x2-bis-destination-fedtech"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25587553"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-X2-UFLPA-TRO-CHINA-SUPPLY",
+      "title": "UFLPA Forced-Labor Entity Timeline x Schedule-A TRO Same-City Dockets x US Federal China-Sector Contracts",
+      "description": "Strictly capped 100-row sample (151 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-X2-UFLPA-TRO-CHINA-SUPPLY",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-x2-uflpa-tro-china-supply"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25587569"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-X2-SHADOW-CLUSTER-FEDCONTRACT",
+      "title": "Shadow-Graph Common-Control Clusters x IRS 990 Financials x US Federal Contract Exposure",
+      "description": "Strictly capped 100-row sample (300 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-X2-SHADOW-CLUSTER-FEDCONTRACT",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-x2-shadow-cluster-fedcontract"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25587588"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-NS-DEVICE510K-RECALL",
+      "title": "FDA 510(k) Clearance-to-Recall Product-Code Cliff (Cross-Endpoint Device Safety Pack)",
+      "description": "Strictly capped 100-row sample (123 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-NS-DEVICE510K-RECALL",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-ns-device510k-recall"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25587598"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-NS-FR-DEBARMENT-CONTRACTS",
+      "title": "Federal Register Debarment/Suspension Notices x Federal Contract Agency Exposure",
+      "description": "Strictly capped 100-row sample (28 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-NS-FR-DEBARMENT-CONTRACTS",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-ns-fr-debarment-contracts"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25587607"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-NS-DRUG-APPROVAL-RECALL",
+      "title": "FDA Drug Approval x Enforcement Recall Brand/Sponsor Collision",
+      "description": "Strictly capped 100-row sample (233 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-NS-DRUG-APPROVAL-RECALL",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-ns-drug-approval-recall"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25587619"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-M3V01-P5-PRE-ENFORCEMENT-180D",
+      "title": "M3 VDJ Hypermutation Variant V01: p5 pre enforcement 180d [Time-Lead] — counterparty PLAINTIFF_ENV_COUNSEL_OR_SHORT_SELLER",
+      "description": "Strictly capped 100-row sample (1000 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-M3V01-P5-PRE-ENFORCEMENT-180D",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-m3v01-p5-pre-enforcement-180d"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25587647"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-M3V02-CONTRACTOR-PRIOR-LATE-FILING-ESCALATIO",
+      "title": "M3 VDJ Hypermutation Variant V02: contractor prior late filing escalation [Time-Lead] — counterparty COMPETING_BIDDER_OR_SURETY_SUBSTITUTION",
+      "description": "Strictly capped 100-row sample (22 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-M3V02-CONTRACTOR-PRIOR-LATE-FILING-ESCALATIO",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-m3v02-contractor-prior-late-filing-escalatio"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25587653"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-M3V03-P5-MULTITRACK-RING-CONTAGION",
+      "title": "M3 VDJ Hypermutation Variant V03: p5 multitrack ring contagion [Contagion] — counterparty PLAINTIFF_ENV_COUNSEL_OR_SHORT_SELLER",
+      "description": "Strictly capped 100-row sample (144 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-M3V03-P5-MULTITRACK-RING-CONTAGION",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-m3v03-p5-multitrack-ring-contagion"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25587669"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-M3V04-CONTRACTOR-SINGLE-SOURCE-DOWNSTREAM-PR",
+      "title": "M3 VDJ Hypermutation Variant V04: contractor single source downstream pressure [Contagion] — counterparty COMPETING_BIDDER_OR_SURETY_SUBSTITUTION",
+      "description": "Strictly capped 100-row sample (257 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-M3V04-CONTRACTOR-SINGLE-SOURCE-DOWNSTREAM-PR",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-m3v04-contractor-single-source-downstream-pr"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25587677"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-M3V05-P5-UK-EMISSION-HAZARD-ISOMORPH",
+      "title": "M3 VDJ Hypermutation Variant V05: p5 uk emission hazard isomorph [Cross-Country Isomorph] — counterparty UK_PROJECT_LENDER_OR_REGULATOR",
+      "description": "Strictly capped 100-row sample (1000 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-M3V05-P5-UK-EMISSION-HAZARD-ISOMORPH",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-m3v05-p5-uk-emission-hazard-isomorph"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25587684"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-M3V06-CONTRACTOR-UK-FILING-CONTROL-ISOMORPH",
+      "title": "M3 VDJ Hypermutation Variant V06: contractor uk filing control isomorph [Cross-Country Isomorph] — counterparty UK_INSURER_OR_MA_COUNSEL",
+      "description": "Strictly capped 100-row sample (1000 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-M3V06-CONTRACTOR-UK-FILING-CONTROL-ISOMORPH",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-m3v06-contractor-uk-filing-control-isomorph"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25587709"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-M3V07-P5-OFFENSE-REVERSAL-PRIORITY",
+      "title": "M3 VDJ Hypermutation Variant V07: p5 offense reversal priority [Counterparty Reversal] — counterparty PLAINTIFF_ENV_COUNSEL_OR_SHORT_SELLER",
+      "description": "Strictly capped 100-row sample (76 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-M3V07-P5-OFFENSE-REVERSAL-PRIORITY",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-m3v07-p5-offense-reversal-priority"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25587717"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-M3V08-CONTRACTOR-BID-POACH-REVERSAL",
+      "title": "M3 VDJ Hypermutation Variant V08: contractor bid poach reversal [Counterparty Reversal] — counterparty COMPETING_BIDDER_OR_SURETY_SUBSTITUTION",
+      "description": "Strictly capped 100-row sample (274 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-M3V08-CONTRACTOR-BID-POACH-REVERSAL",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-m3v08-contractor-bid-poach-reversal"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25587722"
+        }
+      ]
     }
   ]
 }
