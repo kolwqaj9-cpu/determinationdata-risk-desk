@@ -1,0 +1,1 @@
+- **[Determination Data — Risk Desk MCP](https://github.com/kolwqaj9-cpu/determinationdata-risk-desk)** - Deterministic read-only MCP server & zero-leak SHA-256 supplier radar across 205 multi-jurisdiction public statutory enforcement, patent-cliff, grid-queue, and federal IP/TRO registers (CC0-1.0 samples, DuckDB macros).
