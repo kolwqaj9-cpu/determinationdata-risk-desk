@@ -1,6 +1,6 @@
 # M5 Forensic Autopsy — Lead-Time Between Pre-Committed Ledger and Real Public Blow-Up
 
-Generated: 2026-12-24T03:29:53.477438+00:00  
+Generated: 2026-12-24T03:33:00.435001+00:00  
 Compliance: aggregation of public government records only; not legal advice; not an FCRA consumer report.
 
 ## 1) Cross-cycle historical lead time (real openFDA device recalls vs linked 510(k) clearances)
