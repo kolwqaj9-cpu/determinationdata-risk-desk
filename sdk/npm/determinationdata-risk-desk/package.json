@@ -1,0 +1,40 @@
+{
+  "name": "determinationdata-risk-desk",
+  "version": "0.3.0",
+  "description": "Zero-upload supplier risk linter (per-record HKDF/AES-256-GCM shards, local hashing, PoW lock, $149 atomic key unlock) with native Node.js CLI and MCP stdio server.",
+  "main": "index.js",
+  "bin": {
+    "determinationdata-risk-desk": "index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "linter_public_manifest.json",
+    "duckdb_linter_macro.sql"
+  ],
+  "scripts": {
+    "test": "node index.js manifest"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "supplier-risk",
+    "compliance",
+    "sanctions-screening",
+    "mcp",
+    "mcp-server",
+    "hkdf",
+    "aes-gcm",
+    "public-records",
+    "procurement",
+    "uk-companies-house"
+  ],
+  "license": "CC0-1.0",
+  "author": "Strata Data LLC (Determination Data) <records@determinationdata.com>",
+  "homepage": "https://determinationdata.com/linter/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk.git"
+  }
+}

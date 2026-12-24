@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "determinationdata-statutory-desk"
+version = "0.3.0"
+description = "Zero-upload supplier risk linter: local SHA-256 hashing, 256 HKDF/AES-256-GCM shards, PoW batch lock, $149 atomic unlock, CLI + MCP stdio server + DuckDB macros."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "CC0-1.0"}
+authors = [{name = "Strata Data LLC (Determination Data)", email = "records@determinationdata.com"}]
+keywords = ["supplier-risk", "sanctions-screening", "mcp", "hkdf", "aes-gcm", "duckdb", "public-records"]
+dependencies = []
+
+[project.scripts]
+determinationdata-statutory-desk = "determinationdata_statutory_desk.linter_cli:main"
+dd-linter = "determinationdata_statutory_desk.linter_cli:main"
+dd-linter-mcp = "determinationdata_statutory_desk.linter_mcp_server:main"
+
+[tool.setuptools]
+packages = ["determinationdata_statutory_desk"]
+
+[tool.setuptools.package-data]
+determinationdata_statutory_desk = ["duckdb_linter_macro.sql", "linter_public_manifest.json"]
