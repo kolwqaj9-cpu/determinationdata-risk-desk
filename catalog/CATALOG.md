@@ -1,5 +1,7 @@
 # Verified Top-10 Industrial, 3-Hop & 4-Hop Risk Samples (Strata Data LLC)
 
+**Start here — self-serve, zero sales calls, zero upload:** [Free zero-upload hash pre-check](https://determinationdata.com/linter/) · [Live seat / vault status](https://determinationdata.com/vault/) · [M5 76-day lead-time autopsy](https://determinationdata.com/m5/)
+
 | SKU | Full Rows | Checkout (HTTP 200) | HuggingFace | Zenodo DOI |
 |---|---|---|---|---|
 | `DD-NS-DECOM-01` | 2,152 | [Checkout](https://determinationdata.com/checkout/mor?sku=DD-NS-DECOM-01) | [HF](https://huggingface.co/datasets/shjkv/northsea-engineering-stress-sample) | [DOI](https://doi.org/10.5281/zenodo.25549820) |
@@ -45,3 +47,9 @@
 | `DD-ISLAND5-MAUDE-TORT-01` | 152 | [Checkout](https://determinationdata.com/checkout/mor?sku=DD-ISLAND5-MAUDE-TORT-01) | [HF](https://huggingface.co/datasets/shjkv/fda-maude-adverse-events-x-orange-book-mass-tort-sample) | [DOI](https://doi.org/10.5281/zenodo.25595974) |
 | `DD-ISLAND5-PHARMA-BD-02` | 147 | [Checkout](https://determinationdata.com/checkout/mor?sku=DD-ISLAND5-PHARMA-BD-02) | [HF](https://huggingface.co/datasets/shjkv/fda-orange-book-patent-cliff-x-maude-bd-sniper-sample) | [DOI](https://doi.org/10.5281/zenodo.25596031) |
 | `DD-OMEGA-AUTO-024` | 817 | [Checkout](https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-024) | [HF](https://huggingface.co/datasets/shjkv/omega-auto-024-island-2-non-us-sovere-r1-sample) | [DOI](https://doi.org/10.5281/zenodo.25596910) |
+| `DD-OMEGA-AUTO-025` | 1,500 | [Checkout](https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-025) | [HF](https://huggingface.co/datasets/shjkv/omega-auto-025-island-2-non-us-sovere-r1-sample) | [DOI](https://doi.org/10.5281/zenodo.25603745) |
+| `DD-OMEGA-AUTO-026` | 1,500 | [Checkout](https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-026) | [HF](https://huggingface.co/datasets/shjkv/omega-auto-026-lens-remediation-ma-sample) | [DOI](https://doi.org/10.5281/zenodo.25603779) |
+| `DD-OMEGA-AUTO-027` | 1,500 | [Checkout](https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-027) | [HF](https://huggingface.co/datasets/shjkv/omega-auto-027-island-2-non-us-sovere-r1-sample) | [DOI](https://doi.org/10.5281/zenodo.25603987) |
+| `DD-OMEGA-AUTO-028` | 1,500 | [Checkout](https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-028) | [HF](https://huggingface.co/datasets/shjkv/omega-auto-028-lens-remediation-ma-sample) | [DOI](https://doi.org/10.5281/zenodo.25604028) |
+| `DD-F2-NO-NORTHSEA-CLIFF-01` | 500 | [Checkout](https://determinationdata.com/checkout/mor?sku=DD-F2-NO-NORTHSEA-CLIFF-01) | [HF](https://huggingface.co/datasets/shjkv/norway-north-sea-licence-expiry-cliff-brreg-decom-sample) | [DOI](https://doi.org/10.5281/zenodo.25604079) |
+| `DD-F2-AU-MINING-ZOPHC-04` | 500 | [Checkout](https://determinationdata.com/checkout/mor?sku=DD-F2-AU-MINING-ZOPHC-04) | [HF](https://huggingface.co/datasets/shjkv/australia-mining-pit-basin-groundwater-zophc-allocation-sample) | Pending |
