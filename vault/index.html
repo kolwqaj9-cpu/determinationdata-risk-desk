@@ -13,42 +13,107 @@ h1{margin:0 0 6px;font-size:22px;letter-spacing:.2px} .sub{color:#9aa7b4;font-si
 .bar{height:8px;background:#1f2937;border-radius:6px;overflow:hidden;margin:8px 0 6px}
 .bar>i{display:block;height:100%;background:linear-gradient(90deg,#22c55e,#eab308,#ef4444)}
 .price{font-size:20px;font-weight:700;color:#fbbf24;margin:6px 0}
-.btn{display:inline-block;margin:6px 6px 0 0;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:600;font-size:13px}
-.buy{background:#f59e0b;color:#111827}.seat{background:#2563eb;color:#fff}.dis{background:#374151;color:#9ca3af;pointer-events:none}
+.btn{display:inline-block;margin:6px 6px 0 0;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:600;font-size:13px;border:0;cursor:pointer}
+.buy{background:#f59e0b;color:#111827}.seat{background:#2563eb;color:#fff}.dis{background:#374151;color:#9ca3af;pointer-events:none;opacity:.6}
 .st{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.4px}
 .ACTIVE{background:#052e16;color:#4ade80;border:1px solid #166534}.SEALED{background:#3b0764;color:#e9d5ff;border:1px solid #6b21a8}.DECLASSIFIED{background:#1e3a8a;color:#bfdbfe;border:1px solid #1d4ed8}
 table{width:100%;border-collapse:collapse;margin-top:10px;font-size:12px} td,th{border-bottom:1px solid #1f2937;padding:6px 5px;text-align:left;vertical-align:top}
 code{background:#0b1220;padding:1px 5px;border-radius:5px;font-size:12px;color:#93c5fd}
 h2{margin-top:30px;font-size:17px} .note{font-size:12px;color:#9aa7b4;margin-top:18px}
+.live{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700;margin-left:8px}
+.on{background:#052e16;color:#4ade80;border:1px solid #166534}.fallback{background:#451a03;color:#fbbf24;border:1px solid #92400e}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#111827;border:1px solid #374151;color:#e6edf3;padding:10px 16px;border-radius:10px;font-size:13px;max-width:92vw;display:none;z-index:9;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+.toast code{color:#93c5fd;word-break:break-all}
 </style></head><body>
 <header><div class="wrap" style="padding-bottom:0"><h1>Strata Alpha-Decay Seat Vault</h1>
-<div class="sub">Atomic D1 seat ledger · ladder $149 → $249 → $349 (step $100) · Buyout &amp; Seal $990 / $1,990 · auto-declassify to public museum at legal-window expiry · checkout carries <code>batch_lock_id</code></div></div></header>
+<div class="sub">Atomic D1 seat ledger · ladder $149 → $249 → $349 (step $100) · Buyout &amp; Seal $990 / $1,990 · auto-declassify to public museum at legal-window expiry · checkout carries <code>batch_lock_id</code> · <b>live state via gateway v77</b></div></div></header>
 <div class="wrap">
+<div id="src" class="meta">Connecting to live ledger…</div>
 <div id="root">Loading live vault state…</div>
 <h2>Declassified Museum (expired windows, now public)</h2><div id="museum"></div>
-<div class="note">Data is an aggregation of public government records. Not legal advice. Not an FCRA consumer report. Seat purchases are reservations pending settlement; the first paid seat unlocks the batch payload for that batch only.</div>
+<div class="note">Data is an aggregation of public government records. Not legal advice. Not an FCRA consumer report. Seat purchases are reservations pending settlement; the first paid seat unlocks the batch payload for that batch only. This page calls <code>https://determinationdata.com/api/vault/live-state</code> in real time; the static <code>vault_state.json</code> is used only as an offline fallback.</div>
 </div>
+<div class="toast" id="toast"></div>
 <script>
+const API = 'https://determinationdata.com';
 const fmt = c => '$' + (c/100).toLocaleString();
-fetch('vault_state.json',{cache:'no-store'}).then(r=>r.json()).then(s=>{
-  const root = document.getElementById('root');
-  root.innerHTML = `<div class="meta">State generated ${s.generated_at} · ${s.batches.length} live batches</div><div class="grid">` + s.batches.map(b=>{
-    const pct = Math.round(100*b.seats_sold/Math.max(1,b.seats_total));
+const $ = id => document.getElementById(id);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let STATE = null;
+
+function toast(html, ms) {
+  const t = $('toast'); t.innerHTML = html; t.style.display = 'block';
+  if (ms) setTimeout(() => { t.style.display = 'none'; }, ms);
+}
+
+function render(s, sourceLabel, isLive) {
+  STATE = s;
+  const root = $('root');
+  $('src').innerHTML = `State generated <code>${esc(s.generated_at)}</code> · ${ (s.batches || []).length} live batches · source <b>${esc(sourceLabel)}</b><span class="live ${isLive ? 'on' : 'fallback'}">${isLive ? 'LIVE API' : 'STATIC FALLBACK'}</span>`;
+  root.innerHTML = `<div class="grid">` + (s.batches || []).map(b => {
+    const pct = Math.round(100 * b.seats_sold / Math.max(1, b.seats_total));
     const st = b.status;
-    const canSeat = st==='ACTIVE' && b.remaining_seats>0;
-    const canBuy = st==='ACTIVE';
-    const prev = (b.preview||[]).slice(0,3).map(r=>'<tr>'+Object.values(r).slice(0,5).map(v=>`<td>${String(v).slice(0,40)}</td>`).join('')+'</tr>').join('');
-    return `<div class="card"><span class="st ${st}">${st}</span> <span class="bid">${b.batch_id}</span>
-      <div class="t">${b.title}</div>
-      <div class="meta">Seats sold <b>${b.seats_sold}/${b.seats_total}</b> · payload rows ${b.payload_count} · window ends ${String(b.legal_window_end).slice(0,19)}Z</div>
+    const canSeat = st === 'ACTIVE' && b.remaining_seats > 0;
+    const canBuy = st === 'ACTIVE';
+    const prev = (b.preview || []).slice(0, 3).map(r => '<tr>' + Object.values(r).slice(0, 5).map(v => `<td>${esc(String(v).slice(0, 40))}</td>`).join('') + '</tr>').join('');
+    return `<div class="card"><span class="st ${esc(st)}">${esc(st)}</span> <span class="bid">${esc(b.batch_id)}</span>
+      <div class="t">${esc(b.title)}</div>
+      <div class="meta">Seats sold <b>${b.seats_sold}/${b.seats_total}</b> · payload rows ${b.payload_count} · window ends ${esc(String(b.legal_window_end).slice(0, 19))}Z</div>
       <div class="bar"><i style="width:${pct}%"></i></div>
-      <div class="price">${b.next_price_cents?('Next seat '+fmt(b.next_price_cents)):'Closed'}</div>
+      <div class="price">${b.next_price_cents ? ('Next seat ' + fmt(b.next_price_cents)) : 'Closed'}</div>
       <div class="meta">Buyout &amp; Seal ${fmt(b.buyout_price_cents)} (closes batch permanently, then museum)</div>
-      <a class="btn seat ${canSeat?'':'dis'}" href="${b.checkout_url}" target="_blank" rel="noopener">Claim next seat</a>
-      <a class="btn buy ${canBuy?'':'dis'}" href="${b.buyout_url}" target="_blank" rel="noopener">Buyout &amp; Seal</a>
-      ${prev?`<table><tr><th>sample</th><th></th><th></th><th></th><th></th></tr>${prev}</table>`:''}
+      <button class="btn seat ${canSeat ? '' : 'dis'}" data-act="seat" data-batch="${esc(b.batch_id)}" ${canSeat ? '' : 'disabled'}>Claim next seat (lock in D1)</button>
+      <button class="btn buy ${canBuy ? '' : 'dis'}" data-act="buyout" data-batch="${esc(b.batch_id)}" ${canBuy ? '' : 'disabled'}>Buyout &amp; Seal (lock in D1)</button>
+      ${prev ? `<table><tr><th>sample</th><th></th><th></th><th></th><th></th></tr>${prev}</table>` : ''}
     </div>`;
   }).join('') + '</div>';
-  document.getElementById('museum').innerHTML = (s.museum||[]).length ? '<table><tr><th>batch</th><th>declassified_at</th><th>rows</th><th>sha256</th></tr>' + s.museum.map(m=>`<tr><td><code>${m.batch_id}</code></td><td>${m.declassified_at}</td><td>${m.payload_count}</td><td><code>${String(m.payload_sha256).slice(0,16)}</code></td></tr>`).join('') + '</table>' : '<div class="meta">No batches declassified yet.</div>';
-}).catch(e=>{document.getElementById('root').textContent='Failed to load vault_state.json: '+e});
+  $('museum').innerHTML = (s.museum || []).length ? '<table><tr><th>batch</th><th>declassified_at</th><th>rows</th><th>sha256</th></tr>' + s.museum.map(m => `<tr><td><code>${esc(m.batch_id)}</code></td><td>${esc(m.declassified_at)}</td><td>${m.payload_count}</td><td><code>${esc(String(m.payload_sha256).slice(0, 16))}</code></td></tr>`).join('') + '</table>' : '<div class="meta">No batches declassified yet.</div>';
+}
+
+async function refreshLive() {
+  try {
+    const r = await fetch(API + '/api/vault/live-state', { cache: 'no-store' });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const s = await r.json();
+    render(s, (s.source || 'd1_live') + ' · gateway ' + (s.gateway_version || '?'), true);
+  } catch (e) {
+    try {
+      const r2 = await fetch('vault_state.json', { cache: 'no-store' });
+      const s2 = await r2.json();
+      render(s2, 'vault_state.json (offline fallback: ' + e + ')', false);
+    } catch (e2) {
+      $('root').textContent = 'Failed to load live state and fallback: ' + e2;
+    }
+  }
+}
+
+document.addEventListener('click', async (ev) => {
+  const btn = ev.target.closest('button[data-act]');
+  if (!btn || btn.disabled) return;
+  const act = btn.dataset.act, batch = btn.dataset.batch;
+  let ref = localStorage.getItem('vault_buyer_ref') || '';
+  if (!ref) {
+    ref = (prompt('Enter a buyer reference (email or handle) to lock the seat in D1:') || '').trim();
+    if (!ref) return;
+    localStorage.setItem('vault_buyer_ref', ref);
+  }
+  const ep = act === 'seat' ? '/api/vault/lock-seat' : '/api/vault/buyout';
+  btn.disabled = true; btn.textContent = 'Locking in D1…';
+  try {
+    const r = await fetch(API + ep, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ batch_id: batch, buyer_ref: ref }) });
+    const j = await r.json();
+    if (!r.ok) throw new Error(j.error || ('HTTP ' + r.status));
+    if (act === 'seat') {
+      toast(`Seat locked: <code>${esc(j.order_id || '')}</code> seat #${esc(j.seat_no || '?')} · <a href="${esc(j.checkout_url)}" target="_blank" rel="noopener" style="color:#fbbf24">open $${esc(j.price_usd || 149)} checkout &rarr;</a>`, 12000);
+    } else {
+      toast(`Buyout locked: batch <code>${esc(batch)}</code> → ${esc(j.status || 'SEALED')} · <a href="${esc(j.checkout_url || '')}" target="_blank" rel="noopener" style="color:#fbbf24">open buyout checkout &rarr;</a>`, 12000);
+    }
+    await refreshLive();
+  } catch (e) {
+    toast('Error: ' + esc(String(e)), 8000);
+    btn.disabled = false;
+  }
+});
+
+refreshLive();
 </script></body></html>
