@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 07:38:56",
+  "updated_at": "2026-12-25 07:42:51",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -82,7 +82,8 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550160",
       "kaggle_ok": true,
-      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-apex-3hop-07"
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-apex-3hop-07",
+      "sample_sha16": "b1bcd9d5065917c0"
     },
     {
       "sku": "DD-UK-4HOP-UBO-08",
@@ -93,7 +94,8 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550561",
       "kaggle_ok": true,
-      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-uk-4hop-ubo-08"
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-uk-4hop-ubo-08",
+      "sample_sha16": "a712119514c62ef6"
     },
     {
       "sku": "DD-US-4HOP-CRASH-09",
@@ -104,7 +106,8 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550543",
       "kaggle_ok": true,
-      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-us-4hop-crash-09"
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-us-4hop-crash-09",
+      "sample_sha16": "03e96c21877a39d0"
     },
     {
       "sku": "DD-OMEGA-3BRAIN-10",
@@ -114,7 +117,7 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-3brain-osha-mcmis-u0-tri-risk-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25555809",
-      "sample_sha16": "9a7f653fe1870c3a",
+      "sample_sha16": "3f3080d1f0d72a82",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-omega-3brain-10"
     },
@@ -127,7 +130,8 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25551001",
       "kaggle_ok": true,
-      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-omega-5hop-spiral-11"
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-omega-5hop-spiral-11",
+      "sample_sha16": "a52dededd8a9f57d"
     },
     {
       "sku": "DD-OMEGA-AUTO-012",
@@ -137,7 +141,7 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-012-epa-dol-osha-mcmis-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25558003",
-      "sample_sha16": "2aa8b3973d5d3677",
+      "sample_sha16": "c4bdf9653fdde4e9",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-omega-auto-012"
     },
@@ -149,7 +153,7 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-013-midtier-oos-revoked-evaders-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25557951",
-      "sample_sha16": "d5e74d82a64dd982",
+      "sample_sha16": "2363395cbc9d9599",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-omega-auto-013"
     },
@@ -161,7 +165,7 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-014-midtier-pension-epa-osha-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25558007",
-      "sample_sha16": "350cb516804fc19a",
+      "sample_sha16": "0e05aeb7a47c44c6",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-omega-auto-014"
     },
@@ -173,7 +177,7 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-015-irs990-payer-vendor-contagion-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25559080",
-      "sample_sha16": "1e529a0577207b50",
+      "sample_sha16": "02de560f95de0282",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-omega-auto-015"
     },
@@ -185,7 +189,7 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-016-dol-2024-2025-yoy-deterioration-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25585111",
-      "sample_sha16": "5d0497968cf14ed1",
+      "sample_sha16": "35ab59cd26b9c595",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-omega-auto-016"
     },
@@ -197,7 +201,7 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-018-epa-multifacility-osha-stress-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25585113",
-      "sample_sha16": "fbf5b5d4637c82cf",
+      "sample_sha16": "11692d920ad2a8d5",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-omega-auto-018"
     },
@@ -209,7 +213,7 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-019-uk-ch-psc-ea-corporate-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25585115",
-      "sample_sha16": "aa32d82350b514ed",
+      "sample_sha16": "2fa232ed6858c26e",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-omega-auto-019"
     },
@@ -223,7 +227,7 @@
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25586187",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-omega-auto-020",
-      "sample_sha16": "e9ae62e6c40021f7"
+      "sample_sha16": "dbdda529c12f65da"
     },
     {
       "sku": "DD-TRO-FREEZE-01",
@@ -236,7 +240,7 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-tro-freeze-01",
-      "sample_sha16": "ef27b48ba7e25851"
+      "sample_sha16": "3ce22fef33a31986"
     },
     {
       "sku": "DD-TRO-COUNSEL-02",
@@ -249,7 +253,7 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-tro-counsel-02",
-      "sample_sha16": "4b64a543b0bfca15"
+      "sample_sha16": "cb70f345c7f49f38"
     },
     {
       "sku": "DD-OMEGA-AUTO-021",
@@ -261,7 +265,7 @@
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587531",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-omega-auto-021",
-      "sample_sha16": "72153089d5cc47b9"
+      "sample_sha16": "4a87072351c3774b"
     },
     {
       "sku": "DD-X2-OFAC-MARINE-FEDCONTRACT",
@@ -460,7 +464,7 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-uk-neso-tec-insolvency",
-      "sample_sha16": "b47936a86e02f3ab"
+      "sample_sha16": "9494ac0f721d10d4"
     },
     {
       "sku": "DD-UK-FT-SUPPLIER-INSOLVENCY",
@@ -473,7 +477,7 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-uk-ft-supplier-insolvency",
-      "sample_sha16": "8ce6d4b7521f4b05"
+      "sample_sha16": "96c089773b209d91"
     },
     {
       "sku": "DD-OMEGA-AUTO-023",
@@ -485,7 +489,7 @@
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25591664",
       "kaggle_ok": false,
       "kaggle_url": "",
-      "sample_sha16": "c642b9bfce1b1998"
+      "sample_sha16": "cfe1b3549613b9b7"
     },
     {
       "sku": "DD-ISLAND5-MAUDE-TORT-01",
@@ -498,7 +502,7 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-island5-maude-tort-01",
-      "sample_sha16": "1914c0a8cec21ac0"
+      "sample_sha16": "2811fe5a6dedc678"
     },
     {
       "sku": "DD-ISLAND5-PHARMA-BD-02",
@@ -511,7 +515,7 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-island5-pharma-bd-02",
-      "sample_sha16": "a0c1db4a63078737"
+      "sample_sha16": "26c4fd8bc97b5000"
     },
     {
       "sku": "DD-OMEGA-AUTO-024",
@@ -524,7 +528,7 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-024",
-      "sample_sha16": "7e9affb13871caf2"
+      "sample_sha16": "73dc839c18b00534"
     },
     {
       "sku": "DD-OMEGA-AUTO-025",
@@ -537,7 +541,7 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-025",
-      "sample_sha16": "4b1540c21f9a2508"
+      "sample_sha16": "b8f79e76598d345a"
     },
     {
       "sku": "DD-OMEGA-AUTO-026",
@@ -550,7 +554,7 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-026",
-      "sample_sha16": "888ee185ebee5536"
+      "sample_sha16": "6457d6e5061cafb8"
     },
     {
       "sku": "DD-OMEGA-AUTO-027",
@@ -563,7 +567,7 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-027",
-      "sample_sha16": "7149e18363287348"
+      "sample_sha16": "bf18889ba11f84ae"
     },
     {
       "sku": "DD-OMEGA-AUTO-028",
@@ -576,7 +580,7 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-028",
-      "sample_sha16": "35f038e0f910c0de"
+      "sample_sha16": "ed10a39f30333c39"
     },
     {
       "sku": "DD-F2-NO-NORTHSEA-CLIFF-01",
@@ -589,7 +593,7 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-f2-no-northsea-cliff-01",
-      "sample_sha16": "6574bb166d324d45"
+      "sample_sha16": "5e43b8d8598bb54f"
     },
     {
       "sku": "DD-F2-AU-MINING-ZOPHC-04",
@@ -602,7 +606,7 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-f2-au-mining-zophc-04",
-      "sample_sha16": "25b83fa3c68fa8b1"
+      "sample_sha16": "6be5a2641d456937"
     },
     {
       "sku": "DD-PROPHET-V3-4TRACK-LEDGER",
@@ -610,7 +614,7 @@
       "title": "Cryptographic Pre-Event Prophet Blindbox V3 — 4-Track Statutory Ledger (DD-PROPHET-V3-4TRACK-LEDGER)",
       "full_rows": 1043,
       "version": "3.0.0",
-      "sample_sha16": "b5c840ba321c9084",
+      "sample_sha16": "7aa33eb55a416b70",
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/statutory-blindbox-prophet-v3-ledger",
       "zenodo_ok": true,
@@ -632,7 +636,7 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-029",
-      "sample_sha16": "d57da1f16fab0c88"
+      "sample_sha16": "3581d7484b13823d"
     },
     {
       "sku": "DD-OMEGA-AUTO-030",
@@ -645,7 +649,7 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-030",
-      "sample_sha16": "28399a20cfeddc96"
+      "sample_sha16": "197668107a2970fe"
     },
     {
       "sku": "DD-OMEGA-AUTO-031",
@@ -658,7 +662,7 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-031",
-      "sample_sha16": "d966cb66b4f96cde"
+      "sample_sha16": "6ea0d3a5ccbcf448"
     },
     {
       "sku": "DD-OMEGA-AUTO-032",
@@ -671,7 +675,7 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-032",
-      "sample_sha16": "7df80d34ba033462"
+      "sample_sha16": "817ae091e93466db"
     },
     {
       "sku": "DD-OMEGA-AUTO-035",
@@ -684,7 +688,7 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-035",
-      "sample_sha16": "efacd26659dd24c1"
+      "sample_sha16": "0ef30a11aa824316"
     },
     {
       "sku": "DD-OMEGA-AUTO-036",
@@ -697,7 +701,7 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-036",
-      "sample_sha16": "09574feeae73d3b6"
+      "sample_sha16": "2f2a535ef3e81a7e"
     },
     {
       "sku": "DD-OMEGA-AUTO-037",
@@ -710,7 +714,20 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-037",
-      "sample_sha16": "3ce5a643307178ea"
+      "sample_sha16": "d9b497d46e245501"
+    },
+    {
+      "sku": "DD-TRO-SERIAL-BRANDS-03",
+      "title": "Federal Schedule-A Serial Plaintiff Brands x USPTO Nice Class & Marketplace Freeze Radar (DD-TRO-SERIAL-BRANDS-03)",
+      "full_rows": 191,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/island4-tro-serial-plaintiff-brands-uspto-class-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25616795",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "54ef80ffb8197d59"
     }
   ]
 }
