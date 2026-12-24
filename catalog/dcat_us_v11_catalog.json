@@ -709,8 +709,8 @@
     {
       "@type": "dcat:Dataset",
       "identifier": "DD-UK-NESO-TEC-INSOLVENCY",
-      "title": "UK Grid Connection Queue (NESO TEC Register MW) x Companies House Statutory Distress v1.1 — Full Queue, Previous-Name Verified, Dual Risk Labels",
-      "description": "Strictly capped 100-row sample (1375 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-UK-NESO-TEC-INSOLVENCY",
+      "title": "UK Grid Connection Queue (NESO TEC Register MW) x Companies House Distress Status (Entity-Hard-Key)",
+      "description": "Strictly capped 100-row sample (140 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-UK-NESO-TEC-INSOLVENCY",
       "accessLevel": "public",
       "distribution": [
         {
@@ -721,21 +721,78 @@
         {
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
-          "accessURL": "https://doi.org/10.5281/zenodo.25591810"
+          "accessURL": "https://doi.org/10.5281/zenodo.25589351"
         }
       ]
     },
     {
       "@type": "dcat:Dataset",
       "identifier": "DD-UK-FT-SUPPLIER-INSOLVENCY",
-      "title": "UK Public Contract Award Suppliers (Find a Tender GBP) x Companies House Statutory Distress v1.1 — Full GB-COH Coverage, Previous-Name Verified, Dual Risk Labels",
-      "description": "Strictly capped 100-row sample (2384 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-UK-FT-SUPPLIER-INSOLVENCY",
+      "title": "UK Public Contract Award Suppliers (Find a Tender GBP) x Companies House Distress Status by GB-COH Number",
+      "description": "Strictly capped 100-row sample (150 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-UK-FT-SUPPLIER-INSOLVENCY",
       "accessLevel": "public",
       "distribution": [
         {
           "@type": "dcat:Distribution",
           "mediaType": "application/vnd.apache.parquet",
           "downloadURL": "https://huggingface.co/datasets/shjkv/dd-uk-ft-supplier-insolvency"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25589365"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-023",
+      "title": "Private Credit Defaults and Government Contract Disruption at Large Multinational Groups (DD-OMEGA-AUTO-023)",
+      "description": "Strictly capped 100-row sample (90 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-023",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-023-dol-2024-2025-yoy-deterioration-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25591664"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-ISLAND5-MAUDE-TORT-01",
+      "title": "US FDA MAUDE Device Adverse Events x Orange Book Applicant Surveillance Feed",
+      "description": "Strictly capped 100-row sample (36 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-ISLAND5-MAUDE-TORT-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/fda-maude-adverse-events-x-orange-book-mass-tort-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": ""
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-ISLAND5-PHARMA-BD-02",
+      "title": "US FDA Orange Book Patent & Exclusivity Cliff x MAUDE Device Burden BD Sniper",
+      "description": "Strictly capped 100-row sample (35 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-ISLAND5-PHARMA-BD-02",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/fda-orange-book-patent-cliff-x-maude-bd-sniper-sample"
         },
         {
           "@type": "dcat:Distribution",
