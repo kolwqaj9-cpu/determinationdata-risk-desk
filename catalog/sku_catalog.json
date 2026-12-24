@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 15:54:55",
+  "updated_at": "2026-12-24 16:50:49",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -490,10 +490,10 @@
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/fda-maude-adverse-events-x-orange-book-mass-tort-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25592416",
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25594702",
       "kaggle_ok": false,
       "kaggle_url": "",
-      "sample_sha16": "38a209ffe9f0c169"
+      "sample_sha16": "1bcb7179b9bcf701"
     },
     {
       "sku": "DD-ISLAND5-PHARMA-BD-02",
@@ -502,22 +502,22 @@
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/fda-orange-book-patent-cliff-x-maude-bd-sniper-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25592466",
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25594825",
       "kaggle_ok": false,
       "kaggle_url": "",
-      "sample_sha16": "bfdfead2f5623897"
+      "sample_sha16": "663a80fc8e511e2c"
     },
     {
       "sku": "DD-OMEGA-AUTO-024",
-      "title": "Cross-Border M&A Due Diligence: Pension Cash-Flow Deterioration Data from Statutory Filings (DD-OMEGA-AUTO-024)",
+      "title": "Chilean Entity-Level State, Metric Count, Risk Score, Diversification, and Years Dataset (DD-OMEGA-AUTO-024)",
       "full_rows": 1500,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-024-island-2-non-us-sovere-r1-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25592480",
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25594634",
       "kaggle_ok": false,
       "kaggle_url": "",
-      "sample_sha16": "dfd507f0a9cb21d8"
+      "sample_sha16": "30cc13944aeaef1e"
     }
   ]
 }
