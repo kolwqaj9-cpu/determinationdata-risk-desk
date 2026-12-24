@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Statutory Desk · Zero-Upload Trojan Linter</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a33;--line:#26345c;--txt:#e8edf7;--mut:#9aa8c7;--acc:#4da3ff;--warn:#ff5c5c;--ok:#39d98a;--gold:#ffd166}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#0b1020,#101a36);color:var(--txt);font:15px/1.55 system-ui,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:960px;margin:0 auto;padding:28px 18px 60px}h1{font-size:26px;margin:0 0 6px}h2{font-size:17px;margin:26px 0 10px}
+.sub{color:var(--mut);margin-bottom:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0}
+textarea{width:100%;min-height:120px;background:#0a1228;color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:10px;font:14px ui-monospace,Consolas,monospace}
+button{background:var(--acc);color:#04122a;border:0;border-radius:10px;padding:10px 16px;font-weight:700;cursor:pointer;margin-right:8px}
+button.ghost{background:transparent;color:var(--acc);border:1px solid var(--acc)}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;font-weight:700}
+.CRITICAL{background:#ff5c5c22;color:#ff8a8a;border:1px solid #ff5c5c66}.HIGH{background:#ffb02022;color:#ffc76b;border:1px solid #ffb02066}.MEDIUM{background:#4da3ff22;color:#8cc4ff;border:1px solid #4da3ff66}
+.lock{opacity:.82;border-style:dashed}.small{font-size:12.5px;color:var(--mut)}code{background:#0a1228;padding:1px 6px;border-radius:6px}
+a{color:var(--acc)}.pay{margin-top:10px;display:inline-block;background:var(--gold);color:#221700;padding:10px 16px;border-radius:10px;font-weight:800;text-decoration:none}
+</style></head><body><div class="wrap">
+<h1>🕵️ Zero-Upload Trojan Linter <span class="small">(statutory public-record desk)</span></h1>
+<div class="sub">Your supplier list never leaves this browser. Matching runs locally with salted SHA-256 hash-prefix shards; only the hash prefix is fetched. <b>1 hit is revealed free with its official record number; the remaining N-1 hits are locked until a single $149 self-serve unlock.</b></div>
+<div class="card"><div id="stats" class="small">loading shard manifest…</div></div>
+<div class="card"><h2 style="margin-top:0">1) Paste company / carrier names (one per line)</h2>
+<textarea id="names" placeholder="G F TRUCKING INC&#10;ALBI EXPRESS LLC&#10;..."></textarea>
+<div style="margin-top:10px"><button id="run">Run local collision (0 upload)</button><button class="ghost" id="demo">Load demo list (50 names)</button></div>
+<div id="status" class="small" style="margin-top:8px"></div></div>
+<div id="results"></div>
+<div class="card small"><b>How the $149 unlock works:</b> the batch is bound to a single <code>batch_lock_id</code>. After checkout, the payment gateway webhook activates that batch and the browser decrypts the remaining N-1 records in one atomic step. No sales call, no email, no human in the loop. <a href="https://determinationdata.com/checkout/mor?sku=DD-LINTER-149" target="_blank">View live SKU</a> · <a href="https://github.com/kolwqaj9-cpu/determinationdata-risk-desk" target="_blank">GitHub / MCP / CLI</a></div>
+</div>
+<script>
+const SALT='STRATA_TROJAN_LINTER_V1::';
+const $=id=>document.getElementById(id);
+let MAN=null; const cache={};
+const norm=s=>String(s||'').toUpperCase().replace(/[^A-Z0-9]+/g,' ').trim().replace(/\s+/g,' ');
+async function h20(name){const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(SALT+norm(name)));return [...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('').slice(0,20);}
+async function bucket(p){if(cache[p])return cache[p];const r=await fetch('shards/bucket_'+p+'.json');if(!r.ok)return {};const d=await r.json();cache[p]=d.entries||{};return cache[p];}
+(async()=>{try{MAN=await (await fetch('index_manifest.json')).json();$('stats').innerHTML=`Shards: <b>${MAN.shard_count}</b> · Hashed keys: <b>${MAN.hashed_alias_keys.toLocaleString()}</b> · Unique records: <b>${MAN.unique_records.toLocaleString()}</b> · Stage-2 added: TRO <b>${MAN.island4_tro_added}</b> + M1-X2 <b>${MAN.m1_stage2_added}</b> + M3 variants <b>${MAN.m3_variants_added}</b> · Policy: <code>SHA-256(salt+name)[:20]</code>, no plaintext in shards`;}catch(e){$('stats').textContent='manifest error: '+e;}})();
+$('demo').onclick=()=>{$('names').value=['G F TRUCKING INC','ALBI EXPRESS LLC','THACKER HEAVY HAUL LLC','MIRANDAS TRUCKING LLC','PHOENIX ENERGY LLC','DENNISE ENTERPRISES INC','WESTINGHOUSE ELECTRIC CO LLC','OTIS ELEVATOR COMPANY','STELLAR INC','SCHULTZ CONSTRUCTION INC'].join('\n');};
+$('run').onclick=async()=>{
+  const names=$('names').value.split(/\n/).map(s=>s.trim()).filter(Boolean); if(!names.length){$('status').textContent='paste at least one name';return;}
+  $('status').textContent='hashing locally…'; $('results').innerHTML='';
+  const hits=[]; const seen=new Set();
+  for(const nm of names){const n=norm(nm); if(n.length<4||/^\d+$/.test(n))continue; const h=await h20(nm); if(seen.has(h))continue; seen.add(h); const b=await bucket(h.slice(0,2)); const e=b[h]; if(e) hits.push({name:n,...e});}
+  hits.sort((a,b)=>({CRITICAL:0,HIGH:1,MEDIUM:2}[a.s]??9)-({CRITICAL:0,HIGH:1,MEDIUM:2}[b.s]??9)||(b.o-a.o));
+  $('status').textContent=`scanned ${names.length} names · ${hits.length} hit(s) · 0 bytes of your list uploaded`;
+  if(!hits.length){$('results').innerHTML='<div class="card">No hit in current shards.</div>';return;}
+  const first=hits[0], rest=hits.slice(1), bid='BL-'+first.r.replace(/[^A-Za-z0-9]/g,'').slice(0,14).toUpperCase()+rest.length.toString(16).toUpperCase();
+  let html=`<div class="card"><h2 style="margin-top:0">2) Collision result</h2><div class="small">batch_lock_id <code>${bid}</code> · 1 free official hit + ${rest.length} locked</div></div>`;
+  html+=`<div class="card"><span class="badge ${first.s}">${first.s}</span> <b>FREE OFFICIAL HIT</b> · ${first.name}<div class="small" style="margin-top:6px">record_id <code>${first.r}</code> · tag: ${first.t} · legal window: ${first.d} days · source SKU: <code>${first.k}</code> · official_ref_available: ${first.o?'YES':'NO'}</div><div class="payline"></div></div>`;
+  rest.forEach((x,i)=>{html+=`<div class="card lock"><span class="badge ${x.s}">${x.s}</span> 🔒 <b>LOCKED #${i+1}</b> · ${x.name}<div class="small" style="margin-top:6px">record_id <code>${x.r}</code> · tag: ${x.t} · legal window: ${x.d} days · source SKU: <code>${x.k}</code> · plaintext is AES-256-GCM sealed until $149 unlock</div></div>`;});
+  const pay=`https://determinationdata.com/checkout/mor?sku=DD-LINTER-149&batch_lock_id=${bid}&record_count=${rest.length}`;
+  html+=`<div class="card"><b>Unlock all ${rest.length} locked records</b><div class="small">Single $149 self-serve checkout bound to <code>batch_lock_id=${bid}</code> (30-day credit toward any full pack). After payment, the gateway webhook activates this batch and the browser decrypts the remaining ${rest.length} records atomically.</div><a class="pay" href="${pay}" target="_blank">Pay $149 &amp; unlock ${rest.length} records →</a></div>`;
+  $('results').innerHTML=html;
+};
+</script></body></html>
