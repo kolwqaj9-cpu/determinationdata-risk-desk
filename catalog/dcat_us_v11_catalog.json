@@ -1028,6 +1028,44 @@
           "accessURL": "https://doi.org/10.5281/zenodo.25608550"
         }
       ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-035",
+      "title": "South Australia Tenement Geology, Tenure and Risk Score Metrics Dataset (DD-OMEGA-AUTO-035)",
+      "description": "Strictly capped 100-row sample (261 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-035",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-035-island-2-non-us-sovere-r1-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25614269"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-036",
+      "title": "South Australia Tenement Geology, Tenure and Risk Score Metrics Dataset — Counterparty Switch & Alternative Sourcing Lens (DD-OMEGA-AUTO-036)",
+      "description": "Strictly capped 100-row sample (261 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-036",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-036-lens-poaching-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25614278"
+        }
+      ]
     }
   ]
 }
