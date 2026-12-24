@@ -1,7 +1,27 @@
 {
   "schema": "STRATA_OMNI_MCP_MANIFEST_V5",
   "version": "0.2.20261224",
-  "generated_at": "2026-12-24 22:24:19",
+  "generated_at": "2026-12-24 22:52:04",
+  "cryptographic_prophet_proof": {
+    "schema": "STRATA_CRYPTOGRAPHIC_PROPHET_PROOF_V3",
+    "vintage_week": "2026-W52",
+    "tracks_sealed": 4,
+    "total_commitments": 907,
+    "track_counts": {
+      "US_CARRIER_OOS_AND_CONTRACTOR_DEFAULT": 500,
+      "UK_SOVEREIGN_GRID_AND_SUPPLIER_INSOLVENCY": 78,
+      "FDA_MAUDE_FAERS_ENFORCEMENT_RECALL": 124,
+      "US_COURTS_SCHEDULE_A_NEXT_WAVE_TRO": 205
+    },
+    "global_merkle_root": "5a48bf6345014d7065fecb926f89c2e876dc66f251d14cf6e9075cb63244aabc",
+    "zenodo_doi_url": "",
+    "huggingface_url": "https://huggingface.co/datasets/shjkv/statutory-blindbox-prophet-v3-ledger",
+    "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/statutory-blindbox-prophet-v3-ledger",
+    "ots_bitcoin_anchor_block": 980846,
+    "v2_parent_git_sha": "63fc829e7a62b029407ce8df41a4812804ac79c4",
+    "verified_out_of_sample_lift_x": 1.65,
+    "m5_forensic_leadtime_cases": 708
+  },
   "tools": [
     {
       "name": "screen_supplier_risk_radar",
@@ -9,7 +29,18 @@
         "entity_name",
         "state"
       ],
-      "source": "178 D1 SKUs + 25 Wideband Prototypes"
+      "source": "178+ D1 SKUs + 32 Wideband Prototypes"
+    },
+    {
+      "name": "verify_prophet_blindbox_v3",
+      "input": [
+        "track_id",
+        "entity_id",
+        "vintage_week",
+        "salt_128bit_hex"
+      ],
+      "global_merkle_root": "5a48bf6345014d7065fecb926f89c2e876dc66f251d14cf6e9075cb63244aabc",
+      "zenodo_doi_url": ""
     },
     {
       "name": "verify_prophet_blindbox_v2",
