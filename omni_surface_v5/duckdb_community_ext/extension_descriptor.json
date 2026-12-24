@@ -1,0 +1,13 @@
+{
+  "name": "strata_risk_macros",
+  "version": "0.2.20261224",
+  "maintainer": "Strata Data LLC <records@determinationdata.com>",
+  "license": "CC0-1.0",
+  "repo": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk",
+  "macros": [
+    "strata_norm_entity",
+    "strata_audit_cliff_95_99",
+    "strata_tro_hotspot_tier"
+  ],
+  "catalog_skus": 178
+}
