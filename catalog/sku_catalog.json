@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 15:05:29",
+  "updated_at": "2026-12-24 15:07:29",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -449,27 +449,63 @@
     },
     {
       "sku": "DD-UK-NESO-TEC-INSOLVENCY",
-      "title": "UK Grid Connection Queue (NESO TEC Register MW) x Companies House Statutory Distress v1.1 — Full Queue, Previous-Name Verified, Dual Risk Labels",
-      "full_rows": 1375,
+      "title": "UK Grid Connection Queue (NESO TEC Register MW) x Companies House Distress Status (Entity-Hard-Key)",
+      "full_rows": 140,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/dd-uk-neso-tec-insolvency",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25591810",
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25589351",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-uk-neso-tec-insolvency",
-      "sample_sha16": "a157bc97e1b9d215"
+      "sample_sha16": "5f2c1e04c933cce0"
     },
     {
       "sku": "DD-UK-FT-SUPPLIER-INSOLVENCY",
-      "title": "UK Public Contract Award Suppliers (Find a Tender GBP) x Companies House Statutory Distress v1.1 — Full GB-COH Coverage, Previous-Name Verified, Dual Risk Labels",
-      "full_rows": 2384,
+      "title": "UK Public Contract Award Suppliers (Find a Tender GBP) x Companies House Distress Status by GB-COH Number",
+      "full_rows": 150,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/dd-uk-ft-supplier-insolvency",
-      "zenodo_ok": false,
-      "zenodo_doi_url": "",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25589365",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-uk-ft-supplier-insolvency",
-      "sample_sha16": "bd909db84552bb4c"
+      "sample_sha16": "a54f284bae6ba9f6"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-023",
+      "title": "Private Credit Defaults and Government Contract Disruption at Large Multinational Groups (DD-OMEGA-AUTO-023)",
+      "full_rows": 90,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-023-dol-2024-2025-yoy-deterioration-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25591664",
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "c642b9bfce1b1998"
+    },
+    {
+      "sku": "DD-ISLAND5-MAUDE-TORT-01",
+      "title": "US FDA MAUDE Device Adverse Events x Orange Book Applicant Surveillance Feed",
+      "full_rows": 36,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/fda-maude-adverse-events-x-orange-book-mass-tort-sample",
+      "zenodo_ok": false,
+      "zenodo_doi_url": "",
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "c84b9787125a250f"
+    },
+    {
+      "sku": "DD-ISLAND5-PHARMA-BD-02",
+      "title": "US FDA Orange Book Patent & Exclusivity Cliff x MAUDE Device Burden BD Sniper",
+      "full_rows": 35,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/fda-orange-book-patent-cliff-x-maude-bd-sniper-sample",
+      "zenodo_ok": false,
+      "zenodo_doi_url": "",
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "a583ccbbf6442b83"
     }
   ]
 }
