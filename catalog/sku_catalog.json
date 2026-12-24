@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 06:00:36",
+  "updated_at": "2026-12-25 07:38:56",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -242,8 +242,8 @@
       "sku": "DD-TRO-COUNSEL-02",
       "title": "US Federal IP/TRO Multi-Defendant Defense Counsel Docket & Brand Velocity Feed",
       "full_rows": 380,
-      "hf_ok": false,
-      "hf_url": "https://huggingface.co/datasets/shjkv/us-federal-ip-tro-defense-counsel-docket-intake-sample",
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-tro-counsel-02",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25614531",
       "zenodo_version_sync_pending": false,
@@ -698,6 +698,19 @@
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-036",
       "sample_sha16": "09574feeae73d3b6"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-037",
+      "title": "German Customs Offices by State: Aggregate Metrics and Clearance Counts (DD-OMEGA-AUTO-037)",
+      "full_rows": 1500,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-037-island-2-non-us-sovere-r1-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25616735",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-037",
+      "sample_sha16": "3ce5a643307178ea"
     }
   ]
 }
