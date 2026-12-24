@@ -709,8 +709,8 @@
     {
       "@type": "dcat:Dataset",
       "identifier": "DD-UK-NESO-TEC-INSOLVENCY",
-      "title": "UK NESO TEC Grid Queue x Companies House 5-Tier Distress & Dormant SPV Feed (v1.2)",
-      "description": "Strictly capped 100-row sample (450 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-UK-NESO-TEC-INSOLVENCY",
+      "title": "UK NESO TEC Grid Queue x Companies House 6-Tier Distress & Dormant SPV Feed (v1.2.1 Full)",
+      "description": "Strictly capped 100-row sample (1375 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-UK-NESO-TEC-INSOLVENCY",
       "accessLevel": "public",
       "distribution": [
         {
@@ -721,15 +721,15 @@
         {
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
-          "accessURL": ""
+          "accessURL": "https://doi.org/10.5281/zenodo.25596652"
         }
       ]
     },
     {
       "@type": "dcat:Dataset",
       "identifier": "DD-UK-FT-SUPPLIER-INSOLVENCY",
-      "title": "UK Find a Tender OCDS Public Suppliers x Companies House Distress & Pro-Rata Framework Feed (v1.2)",
-      "description": "Strictly capped 100-row sample (450 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-UK-FT-SUPPLIER-INSOLVENCY",
+      "title": "UK Find a Tender OCDS Public Suppliers x Companies House Distress & Pro-Rata Framework Feed (v1.2.1 Full)",
+      "description": "Strictly capped 100-row sample (2383 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-UK-FT-SUPPLIER-INSOLVENCY",
       "accessLevel": "public",
       "distribution": [
         {
@@ -740,7 +740,7 @@
         {
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
-          "accessURL": ""
+          "accessURL": "https://doi.org/10.5281/zenodo.25596824"
         }
       ]
     },
@@ -816,7 +816,7 @@
         {
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
-          "accessURL": ""
+          "accessURL": "https://doi.org/10.5281/zenodo.25596910"
         }
       ]
     }
