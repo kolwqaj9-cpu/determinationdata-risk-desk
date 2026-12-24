@@ -7,6 +7,10 @@
 > - **▶ 60-second forensic demo (1080p, public):** https://youtu.be/3HX3Vne4cA4 — watch the statutory audit-line data flow end to end before your first zero-upload hash pre-check
 
 
+<!-- PROPHET_V3_PROOF_START -->
+> **Cryptographic Pre-Event Prophet V3 (`cryptographic_prophet_proof`)**: **`907`** high-risk entities sealed across **4 jurisdictional tracks** (`T1 US Carrier: 500` · `T2 UK Insolvency: 78` · `T3 FDA Recall: 124` · `T4 Federal TRO: 205`) · Master Merkle Root `5a48bf6345014d7065fe...` · Dual-timestamped via **Bitcoin Block `#980846` OTS** & **CERN Zenodo DOI** () · [HuggingFace V3 Ledger](https://huggingface.co/datasets/shjkv/statutory-blindbox-prophet-v3-ledger) · [Kaggle Audit Pack](https://www.kaggle.com/datasets/wqajkol/statutory-blindbox-prophet-v3-ledger) · **`1.65x` Lift & `708` Forensic Lead-Time Cases (14–363d)**
+<!-- PROPHET_V3_PROOF_END -->
+
 **Publisher:** Strata Data LLC (dba Determination Data · Albuquerque, NM, USA) · **Web:** https://determinationdata.com · **Written Desk:** `records@determinationdata.com` (100% asynchronous written onboarding — zero phone or sales calls)
 
 **Install (`0.6.2`):** `pip install determinationdata-risk-desk==0.6.2` · [PyPI (`0.6.2`)](https://pypi.org/project/determinationdata-risk-desk/) · `npx -y @determinationdata/risk-desk@0.6.2` · [npm (`0.6.2`)](https://www.npmjs.com/package/@determinationdata/risk-desk) · **Remote MCP:** `https://determinationdata.com/api/mcp`
