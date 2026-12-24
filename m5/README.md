@@ -1,30 +1,40 @@
-# M5 Forensic Autopsy — Lead-Time Between Pre-Committed Ledger and Real Public Blow-Up
+# M5 Forensic Lead-Time Autopsy — v3 (Stage 3 anti-tautology rebuild)
 
-Generated: 2026-12-24T03:33:00.435001+00:00  
-Compliance: aggregation of public government records only; not legal advice; not an FCRA consumer report.
+Generated: 2026-12-24T04:54:00.000246+00:00
 
-## 1) Cross-cycle historical lead time (real openFDA device recalls vs linked 510(k) clearances)
-- Recalls pulled (initiated 2022-01-01..2026-12-31): **5,000**
-- Distinct linked 510(k) numbers resolved: **1,521**
-- Recall↔510(k) linked pairs with valid dates: **3,489**
-- Lead days (recall initiated − clearance decision): median **3622.0**, P25 **1497.0**, P75 **6939.0**, max **17893**
-- Pairs ≥14 days: **3,488** · ≥30 days: **3,485** · in preferred 14–180 day window: **61** · ≥180 days: **3,427**
+## What changed vs Stage 2
+- Stage 2 computed `recall_date − 510(k)_clearance_date` (median 3,622 days). A 510(k) clearance is a *normal approval milestone*, not a warning signal — that was a tautology and has been removed.
+- v3 accepts only **explicitly negative signals** and **explicitly negative explosions**, linked by an entity-level hard key, with `14 <= t_explosion − t_signal <= 365` days.
 
-### Preferred-window cases (14–180 days), top 15
-| K-number | clearance | recall initiated | lead days | recalling firm |
-|---|---|---|---|---|
-| K242670 | 2025-05-08 | 2025-10-31 | 176 | Philips Ultrasound, LLC |
-| K254173 | 2026-04-24 | 2026-10-14 | 173 | Siemens Medical Solutions USA, Inc |
-| K254173 | 2026-04-24 | 2026-10-14 | 173 | Siemens Medical Solutions USA, Inc |
-| K254173 | 2026-04-24 | 2026-10-14 | 173 | Siemens Medical Solutions USA, Inc |
-| K254173 | 2026-04-24 | 2026-10-14 | 173 | Siemens Medical Solutions USA, Inc |
-| K242519 | 2025-05-15 | 2025-10-31 | 169 | Philips Ultrasound, LLC |
-| K212216 | 2022-04-01 | 2022-09-14 | 166 | Baxter Healthcare Corporation |
-| K212027 | 2021-08-24 | 2022-02-04 | 164 | ev3 Inc. |
-| K212027 | 2021-08-24 | 2022-02-04 | 164 | ev3 Inc. |
-| K220814 | 2022-07-12 | 2022-12-22 | 163 | Siemens Medical Solutions USA, Inc |
-| K253743 | 2026-03-12 | 2026-08-20 | 161 | Medtronic MiniMed, Inc. |
-| K232610 | 2024-03-14 | 2024-08-21 | 160 | Intuitive Surgical, Inc. |
-| K260087 | 2026-03-24 | 2026-08-28 | 157 | GE Medical Systems, LLC |
-| K211867 | 2021-09-08 | 2022-02-11 | 156 | RaySearch America Inc |
-| K254173 | 2026-04-24 | 2026-09-24 | 153 | Siemens Medical Solutions USA, Inc |
+## Chain-level results
+
+| chain | signal (negative) | explosion (negative) | hard key | cases | median lead (d) | hazard lift | perm p |
+|---|---|---|---|---|---|---|---|
+| FDA_DEVICE_MAUDE_TO_RECALL | maude_adverse_event_cluster | openfda_device_recall | firm | 688 | 77.5 | 4.12 | 0.002 |
+| FDA_DRUG_FAERS_TO_CLASS_I_II_RECALL | faers_serious_adverse_event_cluster | drug_Class_II_recall | app | 8 | 87.0 | 1.47 | 0.0399 |
+| NHTSA_COMPLAINT_TO_RECALL | nhtsa_crash_fire_complaint_cluster | nhtsa_safety_recall | nissan|rogue|2021 | 12 | 60.5 | 3.93 | 0.002 |
+
+Combined permutation: cases=708, baseline_mean_hits=165.376, hazard_lift=4.28, p=0.002
+
+Overall lead days: median **76.0**, P25 **41.0**, P75 **177.0**, min **14**, max **363**.
+
+## Top 10 cases with official verification links
+
+| # | lead days | chain | entity | t_signal | t_explosion | signal URL | explosion URL |
+|---|---|---|---|---|---|---|---|
+| 1 | 363 | FDA_DEVICE_MAUDE_TO_RECALL | Boston Scientific Corporation | 2024-08-22 | 2025-08-20 | https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfmaude/detail.cfm?mdrfoi__id=20039908 | https://api.fda.gov/device/recall.json?search=product_res_number:%22Z-0097-2026%22 |
+| 2 | 363 | FDA_DEVICE_MAUDE_TO_RECALL | Boston Scientific Corporation | 2024-08-22 | 2025-08-20 | https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfmaude/detail.cfm?mdrfoi__id=20039908 | https://api.fda.gov/device/recall.json?search=product_res_number:%22Z-0099-2026%22 |
+| 3 | 363 | FDA_DEVICE_MAUDE_TO_RECALL | Boston Scientific Corporation | 2024-08-22 | 2025-08-20 | https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfmaude/detail.cfm?mdrfoi__id=20039908 | https://api.fda.gov/device/recall.json?search=product_res_number:%22Z-0096-2026%22 |
+| 4 | 363 | FDA_DEVICE_MAUDE_TO_RECALL | Boston Scientific Corporation | 2024-08-22 | 2025-08-20 | https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfmaude/detail.cfm?mdrfoi__id=20039908 | https://api.fda.gov/device/recall.json?search=product_res_number:%22Z-0100-2026%22 |
+| 5 | 363 | FDA_DEVICE_MAUDE_TO_RECALL | Boston Scientific Corporation | 2024-08-22 | 2025-08-20 | https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfmaude/detail.cfm?mdrfoi__id=20039908 | https://api.fda.gov/device/recall.json?search=product_res_number:%22Z-0098-2026%22 |
+| 6 | 363 | FDA_DEVICE_MAUDE_TO_RECALL | Boston Scientific Corporation | 2024-08-22 | 2025-08-20 | https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfmaude/detail.cfm?mdrfoi__id=20039908 | https://api.fda.gov/device/recall.json?search=product_res_number:%22Z-0079-2026%22 |
+| 7 | 363 | FDA_DEVICE_MAUDE_TO_RECALL | Boston Scientific Corporation | 2024-08-22 | 2025-08-20 | https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfmaude/detail.cfm?mdrfoi__id=20039908 | https://api.fda.gov/device/recall.json?search=product_res_number:%22Z-0095-2026%22 |
+| 8 | 363 | FDA_DEVICE_MAUDE_TO_RECALL | Boston Scientific Corporation | 2024-08-22 | 2025-08-20 | https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfmaude/detail.cfm?mdrfoi__id=20039908 | https://api.fda.gov/device/recall.json?search=product_res_number:%22Z-0094-2026%22 |
+| 9 | 363 | FDA_DEVICE_MAUDE_TO_RECALL | Boston Scientific Corporation | 2024-08-22 | 2025-08-20 | https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfmaude/detail.cfm?mdrfoi__id=20039908 | https://api.fda.gov/device/recall.json?search=product_res_number:%22Z-0092-2026%22 |
+| 10 | 363 | FDA_DEVICE_MAUDE_TO_RECALL | Boston Scientific Corporation | 2024-08-22 | 2025-08-20 | https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfmaude/detail.cfm?mdrfoi__id=20039908 | https://api.fda.gov/device/recall.json?search=product_res_number:%22Z-0091-2026%22 |
+
+## Methodology
+- **Table A (signal)**: MAUDE adverse-event reports (`date_received`) for the same firm+product code, at least 2 reports inside the 14–365-day pre-recall window; the latest report in that window is `t_signal`. NHTSA crash/fire/injury complaints (`dateComplaintFiled`), at least 2 in-window; FAERS serious reports (`receivedate`), at least 3 in-window.
+- **Table B (explosion)**: openFDA device recall (`event_date_initiated`), NHTSA safety recall (`ReportReceivedDate`), drug enforcement Class I/II recall (`recall_initiation_date`).
+- **Hard keys**: firm token + FDA product code; `make|model|modelYear`; FDA application number. No city / province / country joins.
+- **Hazard lift**: explosion dates permuted across entities 500×, fixed seed 20261224; `lift = observed / mean(permutation hits)`; `p = (1 + #{perm >= obs}) / (1 + 500)`.

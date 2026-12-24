@@ -1,27 +1,37 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>M5 Forensic Lead-Time Bounty — $299 self-serve parameter bet</title>
+<title>M5 Forensic Lead-Time Autopsy v3 — negative signal to negative explosion</title>
 <style>body{margin:0;background:#0b0f14;color:#e6edf3;font:15px/1.6 -apple-system,Segoe UI,Roboto,Arial,sans-serif}
-.wrap{max-width:860px;margin:0 auto;padding:28px 20px 70px}h1{font-size:22px}code{background:#0b1220;padding:1px 5px;border-radius:5px;color:#93c5fd}
+.wrap{max-width:900px;margin:0 auto;padding:28px 20px 70px}h1{font-size:22px}code{background:#0b1220;padding:1px 5px;border-radius:5px;color:#93c5fd}
 .card{background:#111827;border:1px solid #1f2937;border-radius:12px;padding:16px;margin:14px 0}
 label{display:block;margin:10px 0 4px;font-size:13px;color:#9aa7b4}input,select{width:100%;box-sizing:border-box;background:#0b1220;border:1px solid #1f2937;color:#e6edf3;border-radius:8px;padding:9px 10px}
-.btn{display:inline-block;margin-top:14px;padding:11px 16px;border-radius:9px;background:#f59e0b;color:#111827;font-weight:700;text-decoration:none}
+.btn{display:inline-block;margin-top:14px;padding:11px 16px;border-radius:9px;background:#f59e0b;color:#111827;font-weight:700;text-decoration:none;border:0;cursor:pointer}
 pre{background:#0b1220;border:1px solid #1f2937;border-radius:8px;padding:10px;font-size:12px;overflow:auto}table{width:100%;border-collapse:collapse;font-size:12.5px}td,th{border-bottom:1px solid #1f2937;padding:5px;text-align:left}</style></head><body><div class="wrap">
-<h1>M5 Forensic Lead-Time Bounty — $299 self-serve, zero meeting</h1>
-<p>Pick a public-record entity class and a minimum lead-time threshold. We settle against the published forensic table: if the observed lead time ≥ your threshold, payout; otherwise automatic refund (VOID/REFUND).</p>
+<h1>M5 Forensic Lead-Time Autopsy v3 — negative signal → negative explosion</h1>
+<p>Every case links a <b>negative</b> public signal (MAUDE adverse-event cluster / NHTSA crash-fire complaint cluster / FAERS serious cluster) to a <b>negative</b> public explosion (recall) for the same entity, with a lead time of 14–365 days. Stage-2 approval-date tautology is dead.</p>
+<div class="card"><b>708 cases</b> · median lead <b>76.0 days</b> · P25 41.0 · P75 177.0 · combined hazard lift <b>4.28×</b> (perm p=0.002)</div>
 <div class="card">
-<label>Metric</label><select id="metric"><option value="lead_days_510k_to_recall">openFDA 510(k) clearance → linked device recall (lead days)</option></select>
-<label>Minimum lead-time threshold (days)</label><input id="thr" type="number" value="30" min="1" max="3650">
-<label>Entity / product-code filter (optional)</label><input id="flt" placeholder="e.g. product_code=IZL or firm keyword">
+<label>Chain</label><select id="chain"><option value='FDA_DEVICE_MAUDE_TO_RECALL'>FDA_DEVICE_MAUDE_TO_RECALL (688 cases)</option><option value='FDA_DRUG_FAERS_TO_CLASS_I_II_RECALL'>FDA_DRUG_FAERS_TO_CLASS_I_II_RECALL (8 cases)</option><option value='NHTSA_COMPLAINT_TO_RECALL'>NHTSA_COMPLAINT_TO_RECALL (12 cases)</option></select>
+<label>Minimum lead-time threshold (days)</label><input id="thr" type="number" value="30" min="14" max="365">
 <label>Your reference</label><input id="ref" placeholder="email or handle">
-<a class="btn" id="go" href="https://determinationdata.com/checkout/mor?sku=DD-M5-BOUNTY-299">Continue to $299 checkout</a>
-<h3 style="margin-top:18px;font-size:14px">Your bet parameters (passed as bounty_params)</h3><pre id="out"></pre>
+<button class="btn" id="lock">Lock $299 parameter bet (POST /api/m5/bounty-lock)</button>
+<a class="btn" id="go" href="https://determinationdata.com/checkout/mor?sku=DD-M5-BOUNTY-299">Checkout $299</a>
+<h3 style="margin-top:18px;font-size:14px">API response</h3><pre id="out">—</pre>
 </div>
-<h2 style="font-size:16px">Published forensic table</h2>
-<div class="card"><table><tr><th>K-number</th><th>clearance</th><th>recall initiated</th><th>lead days</th><th>recalling firm</th></tr>
-<tr><td>K242670</td><td>2025-05-08</td><td>2025-10-31</td><td>176</td><td>Philips Ultrasound, LLC</td></tr><tr><td>K254173</td><td>2026-04-24</td><td>2026-10-14</td><td>173</td><td>Siemens Medical Solutions USA, Inc</td></tr><tr><td>K254173</td><td>2026-04-24</td><td>2026-10-14</td><td>173</td><td>Siemens Medical Solutions USA, Inc</td></tr><tr><td>K254173</td><td>2026-04-24</td><td>2026-10-14</td><td>173</td><td>Siemens Medical Solutions USA, Inc</td></tr><tr><td>K254173</td><td>2026-04-24</td><td>2026-10-14</td><td>173</td><td>Siemens Medical Solutions USA, Inc</td></tr><tr><td>K242519</td><td>2025-05-15</td><td>2025-10-31</td><td>169</td><td>Philips Ultrasound, LLC</td></tr><tr><td>K212216</td><td>2022-04-01</td><td>2022-09-14</td><td>166</td><td>Baxter Healthcare Corporation</td></tr><tr><td>K212027</td><td>2021-08-24</td><td>2022-02-04</td><td>164</td><td>ev3 Inc.</td></tr><tr><td>K212027</td><td>2021-08-24</td><td>2022-02-04</td><td>164</td><td>ev3 Inc.</td></tr><tr><td>K220814</td><td>2022-07-12</td><td>2022-12-22</td><td>163</td><td>Siemens Medical Solutions USA, Inc</td></tr><tr><td>K253743</td><td>2026-03-12</td><td>2026-08-20</td><td>161</td><td>Medtronic MiniMed, Inc.</td></tr><tr><td>K232610</td><td>2024-03-14</td><td>2024-08-21</td><td>160</td><td>Intuitive Surgical, Inc.</td></tr>
-</table></div>
-<p style="font-size:12px;color:#9aa7b4">Aggregation of public FDA records only. Not legal advice. Not an FCRA consumer report. Checkout carries parameters in <code>bounty_params</code>; settlement is executed by the bounty state machine (CREATED → PAID_OUT_WON / REFUND_AUTO).</p>
+<h2 style="font-size:16px">Top 12 published cases</h2>
+<div class="card"><table><tr><th>lead d</th><th>chain</th><th>entity</th><th>t_signal</th><th>t_explosion</th></tr><tr><td>363</td><td>FDA</td><td>Boston Scientific Corporation</td><td>2024-08-22</td><td>2025-08-20</td></tr><tr><td>363</td><td>FDA</td><td>Boston Scientific Corporation</td><td>2024-08-22</td><td>2025-08-20</td></tr><tr><td>363</td><td>FDA</td><td>Boston Scientific Corporation</td><td>2024-08-22</td><td>2025-08-20</td></tr><tr><td>363</td><td>FDA</td><td>Boston Scientific Corporation</td><td>2024-08-22</td><td>2025-08-20</td></tr><tr><td>363</td><td>FDA</td><td>Boston Scientific Corporation</td><td>2024-08-22</td><td>2025-08-20</td></tr><tr><td>363</td><td>FDA</td><td>Boston Scientific Corporation</td><td>2024-08-22</td><td>2025-08-20</td></tr><tr><td>363</td><td>FDA</td><td>Boston Scientific Corporation</td><td>2024-08-22</td><td>2025-08-20</td></tr><tr><td>363</td><td>FDA</td><td>Boston Scientific Corporation</td><td>2024-08-22</td><td>2025-08-20</td></tr><tr><td>363</td><td>FDA</td><td>Boston Scientific Corporation</td><td>2024-08-22</td><td>2025-08-20</td></tr><tr><td>363</td><td>FDA</td><td>Boston Scientific Corporation</td><td>2024-08-22</td><td>2025-08-20</td></tr><tr><td>363</td><td>FDA</td><td>Boston Scientific Corporation</td><td>2024-08-22</td><td>2025-08-20</td></tr><tr><td>363</td><td>FDA</td><td>Boston Scientific Corporation</td><td>2024-08-22</td><td>2025-08-20</td></tr></table></div>
+<p style="font-size:12px;color:#9aa7b4">Public government records only. Not legal advice. Not an FCRA consumer report. Raw data: <a href="/m5/leadtime_cases.csv" style="color:#93c5fd">leadtime_cases.csv</a> · Notebook: <a href="/m5/forensic_autopsy.ipynb" style="color:#93c5fd">forensic_autopsy.ipynb</a></p>
 </div><script>
-const upd=()=>{const p={metric:document.getElementById('metric').value,threshold_days:+document.getElementById('thr').value,filter:document.getElementById('flt').value,ref:document.getElementById('ref').value};
-document.getElementById('out').textContent=JSON.stringify(p);document.getElementById('go').href='https://determinationdata.com/checkout/mor?sku=DD-M5-BOUNTY-299&bounty_params='+encodeURIComponent(JSON.stringify(p));};
-['metric','thr','flt','ref'].forEach(id=>document.getElementById(id).addEventListener('input',upd));upd();</script></body></html>
+const API='https://determinationdata.com';
+const $=id=>document.getElementById(id);
+const params=()=>({chain:$('chain').value,threshold_days:+$('thr').value,metric:'lead_days',buyer_ref:$('ref').value});
+function refresh(){$('go').href=API+'/checkout/mor?sku=DD-M5-BOUNTY-299&bounty_params='+encodeURIComponent(JSON.stringify(params()));}
+['chain','thr','ref'].forEach(id=>$(id).addEventListener('input',refresh));refresh();
+$('lock').addEventListener('click',async()=>{
+  $('out').textContent='locking...';
+  try{
+    const r=await fetch(API+'/api/m5/bounty-lock',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({params:params()})});
+    const j=await r.json();$('out').textContent=JSON.stringify(j,null,2);
+    if(j.bet_id){$('go').href=API+'/checkout/mor?sku=DD-M5-BOUNTY-299&bounty_bet_id='+encodeURIComponent(j.bet_id);}
+  }catch(e){$('out').textContent='error: '+e;}
+});
+</script></body></html>
