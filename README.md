@@ -4,6 +4,7 @@
 > - **Free zero-upload hash pre-check:** https://determinationdata.com/linter/ (hash your counterparty list locally; see hit count and batch lock before paying)
 > - **Live seat / vault status (real-time):** https://determinationdata.com/vault/
 > - **M5 76-day lead-time autopsy:** https://determinationdata.com/m5/
+> - **▶ 60-second forensic demo (1080p, public):** https://youtu.be/3HX3Vne4cA4 — watch the statutory audit-line data flow end to end before your first zero-upload hash pre-check
 
 
 **Publisher:** Strata Data LLC (dba Determination Data · Albuquerque, NM, USA) · **Web:** https://determinationdata.com · **Written Desk:** `records@determinationdata.com` (100% asynchronous written onboarding — zero phone or sales calls)
