@@ -968,7 +968,7 @@
         {
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
-          "accessURL": ""
+          "accessURL": "https://doi.org/10.5281/zenodo.25605927"
         }
       ]
     },
@@ -988,6 +988,44 @@
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
           "accessURL": "https://doi.org/10.5281/zenodo.25605784"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-031",
+      "title": "Entity, State, Risk Metric, and Patent Exclusivity Counts Dataset (DD-OMEGA-AUTO-031)",
+      "description": "Strictly capped 100-row sample (619 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-031",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-031-island-3-pharma-infra-r1-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25608470"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-032",
+      "title": "Entity, State, Risk Metric, and Patent Exclusivity Counts Dataset — M&A Indemnity & Liability Holdback Lens (DD-OMEGA-AUTO-032)",
+      "description": "Strictly capped 100-row sample (619 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-032",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-032-lens-remediation-ma-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25608550"
         }
       ]
     }
