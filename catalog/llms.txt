@@ -1,6 +1,6 @@
 # Determination Data — Verified Public Sample Catalog (llms.txt)
-> Funnel entries: https://determinationdata.com/linter/ (zero-upload hash pre-check) | https://determinationdata.com/vault/ (live seats) | https://determinationdata.com/m5/ (M5 lead-time autopsy)
 > Self-serve checkout: https://determinationdata.com | records@determinationdata.com
+> Funnel entries: https://determinationdata.com/linter/ (zero-upload hash pre-check) | https://determinationdata.com/vault/ (live seats) | https://determinationdata.com/m5/ (M5 lead-time autopsy)
 
 - DD-NS-DECOM-01 (2152 rows) | Checkout: https://determinationdata.com/checkout/mor?sku=DD-NS-DECOM-01 | HF: https://huggingface.co/datasets/shjkv/northsea-engineering-stress-sample | DOI: https://doi.org/10.5281/zenodo.25549820
 - DD-US-FMCSA-HM-02 (3437 rows) | Checkout: https://determinationdata.com/checkout/mor?sku=DD-US-FMCSA-HM-02 | HF: https://huggingface.co/datasets/shjkv/us-dot-fmcsa-hazmat-fleets-sample | DOI: https://doi.org/10.5281/zenodo.25549827
@@ -45,3 +45,9 @@
 - DD-ISLAND5-MAUDE-TORT-01 (152 rows) | Checkout: https://determinationdata.com/checkout/mor?sku=DD-ISLAND5-MAUDE-TORT-01 | HF: https://huggingface.co/datasets/shjkv/fda-maude-adverse-events-x-orange-book-mass-tort-sample | DOI: https://doi.org/10.5281/zenodo.25595974
 - DD-ISLAND5-PHARMA-BD-02 (147 rows) | Checkout: https://determinationdata.com/checkout/mor?sku=DD-ISLAND5-PHARMA-BD-02 | HF: https://huggingface.co/datasets/shjkv/fda-orange-book-patent-cliff-x-maude-bd-sniper-sample | DOI: https://doi.org/10.5281/zenodo.25596031
 - DD-OMEGA-AUTO-024 (817 rows) | Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-024 | HF: https://huggingface.co/datasets/shjkv/omega-auto-024-island-2-non-us-sovere-r1-sample | DOI: https://doi.org/10.5281/zenodo.25596910
+- DD-OMEGA-AUTO-025 (1500 rows) | Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-025 | HF: https://huggingface.co/datasets/shjkv/omega-auto-025-island-2-non-us-sovere-r1-sample | DOI: https://doi.org/10.5281/zenodo.25603745
+- DD-OMEGA-AUTO-026 (1500 rows) | Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-026 | HF: https://huggingface.co/datasets/shjkv/omega-auto-026-lens-remediation-ma-sample | DOI: https://doi.org/10.5281/zenodo.25603779
+- DD-OMEGA-AUTO-027 (1500 rows) | Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-027 | HF: https://huggingface.co/datasets/shjkv/omega-auto-027-island-2-non-us-sovere-r1-sample | DOI: https://doi.org/10.5281/zenodo.25603987
+- DD-OMEGA-AUTO-028 (1500 rows) | Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-028 | HF: https://huggingface.co/datasets/shjkv/omega-auto-028-lens-remediation-ma-sample | DOI: https://doi.org/10.5281/zenodo.25604028
+- DD-F2-NO-NORTHSEA-CLIFF-01 (500 rows) | Checkout: https://determinationdata.com/checkout/mor?sku=DD-F2-NO-NORTHSEA-CLIFF-01 | HF: https://huggingface.co/datasets/shjkv/norway-north-sea-licence-expiry-cliff-brreg-decom-sample | DOI: https://doi.org/10.5281/zenodo.25604079
+- DD-F2-AU-MINING-ZOPHC-04 (500 rows) | Checkout: https://determinationdata.com/checkout/mor?sku=DD-F2-AU-MINING-ZOPHC-04 | HF: https://huggingface.co/datasets/shjkv/australia-mining-pit-basin-groundwater-zophc-allocation-sample | DOI: N/A
