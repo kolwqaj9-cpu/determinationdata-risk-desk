@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 01:02:45",
+  "updated_at": "2026-12-25 05:00:58",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -668,6 +668,32 @@
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-032",
       "sample_sha16": "7df80d34ba033462"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-035",
+      "title": "South Australia Tenement Geology, Tenure and Risk Score Metrics Dataset (DD-OMEGA-AUTO-035)",
+      "full_rows": 261,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-035-island-2-non-us-sovere-r1-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25614269",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-035",
+      "sample_sha16": "efacd26659dd24c1"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-036",
+      "title": "South Australia Tenement Geology, Tenure and Risk Score Metrics Dataset — Counterparty Switch & Alternative Sourcing Lens (DD-OMEGA-AUTO-036)",
+      "full_rows": 261,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-036-lens-poaching-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25614278",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-036",
+      "sample_sha16": "09574feeae73d3b6"
     }
   ]
 }
