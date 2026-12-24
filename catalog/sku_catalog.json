@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 16:50:49",
+  "updated_at": "2026-12-24 17:23:07",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -449,27 +449,27 @@
     },
     {
       "sku": "DD-UK-NESO-TEC-INSOLVENCY",
-      "title": "UK Grid Connection Queue (NESO TEC Register MW) x Companies House Statutory Distress v1.1.1 — Full Queue, Previous-Name Verified, Dual Risk Labels",
-      "full_rows": 1375,
+      "title": "UK Grid Connection Queue (NESO TEC Register MW) x Companies House Statutory Distress v1.1 — Name-Consistency Scored, Previous-Name Aligned, Dual Quality Flags",
+      "full_rows": 450,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/dd-uk-neso-tec-insolvency",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25593011",
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25595558",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-uk-neso-tec-insolvency",
-      "sample_sha16": "e9006663215b9ed6"
+      "sample_sha16": "bc64a55510d0292b"
     },
     {
       "sku": "DD-UK-FT-SUPPLIER-INSOLVENCY",
-      "title": "UK Public Contract Award Suppliers (Find a Tender GBP) x Companies House Statutory Distress v1.1.1 — Full GB-COH Coverage, Previous-Name Verified, Dual Risk Labels",
-      "full_rows": 2383,
+      "title": "UK Public Contract Award Suppliers (Find a Tender GBP) x Companies House Statutory Distress v1.1 — Name-Consistency Scored, Previous-Name Aligned, Dual Quality Flags",
+      "full_rows": 450,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/dd-uk-ft-supplier-insolvency",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25593145",
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25595605",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-uk-ft-supplier-insolvency",
-      "sample_sha16": "d1a8c17968a1f38e"
+      "sample_sha16": "608991e86c4aecaf"
     },
     {
       "sku": "DD-OMEGA-AUTO-023",
