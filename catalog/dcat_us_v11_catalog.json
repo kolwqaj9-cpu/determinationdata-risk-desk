@@ -819,6 +819,120 @@
           "accessURL": "https://doi.org/10.5281/zenodo.25596910"
         }
       ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-025",
+      "title": "German Public-Sector Entities: Postal Metrics and Risk Scores by State (DD-OMEGA-AUTO-025)",
+      "description": "Strictly capped 100-row sample (1500 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-025",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-025-island-2-non-us-sovere-r1-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25603745"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-026",
+      "title": "German Public-Sector Entities: Postal Metrics and Risk Scores by State — M&A Escrow & Statutory Diligence Lens (DD-OMEGA-AUTO-026)",
+      "description": "Strictly capped 100-row sample (1500 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-026",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-026-lens-remediation-ma-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25603779"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-027",
+      "title": "German Customs Authorities: State-Level Risk Metrics and Federal Treasury Account Counts (DD-OMEGA-AUTO-027)",
+      "description": "Strictly capped 100-row sample (1500 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-027",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-027-island-2-non-us-sovere-r1-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25603987"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-028",
+      "title": "German Customs Authorities: State-Level Risk Metrics and Federal Treasury Account Counts — M&A Escrow & Statutory Diligence Lens (DD-OMEGA-AUTO-028)",
+      "description": "Strictly capped 100-row sample (1500 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-028",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-028-lens-remediation-ma-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25604028"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-F2-NO-NORTHSEA-CLIFF-01",
+      "title": "Norway North Sea Production Licence Expiry Cliff x BrReg Operator Decommissioning Ledger (DD-F2-NO-NORTHSEA-CLIFF-01)",
+      "description": "Strictly capped 100-row sample (500 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-F2-NO-NORTHSEA-CLIFF-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/norway-north-sea-licence-expiry-cliff-brreg-decom-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25604079"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-F2-AU-MINING-ZOPHC-04",
+      "title": "Australia Mining Pit x Basin Groundwater ZoPHC Allocation Chokepoint Feed (DD-F2-AU-MINING-ZOPHC-04)",
+      "description": "Strictly capped 100-row sample (500 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-F2-AU-MINING-ZOPHC-04",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/australia-mining-pit-basin-groundwater-zophc-allocation-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": ""
+        }
+      ]
     }
   ]
 }
