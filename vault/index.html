@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Strata Alpha-Decay Seat Vault — Ladder Seats, Buyout &amp; Seal, Auto-Declassify Museum</title>
+<style>
+body{margin:0;background:#0b0f14;color:#e6edf3;font:15px/1.55 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+header{padding:26px 22px 14px;border-bottom:1px solid #1f2937;background:linear-gradient(180deg,#111827,#0b0f14)}
+h1{margin:0 0 6px;font-size:22px;letter-spacing:.2px} .sub{color:#9aa7b4;font-size:13px}
+.wrap{max-width:1080px;margin:0 auto;padding:18px 22px 60px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px;margin-top:16px}
+.card{background:#111827;border:1px solid #1f2937;border-radius:12px;padding:14px 15px}
+.bid{font-family:ui-monospace,Consolas,monospace;font-size:12px;color:#7dd3fc;word-break:break-all}
+.t{font-weight:600;margin:6px 0 8px;font-size:15px}
+.meta{font-size:12.5px;color:#9aa7b4;margin:2px 0}
+.bar{height:8px;background:#1f2937;border-radius:6px;overflow:hidden;margin:8px 0 6px}
+.bar>i{display:block;height:100%;background:linear-gradient(90deg,#22c55e,#eab308,#ef4444)}
+.price{font-size:20px;font-weight:700;color:#fbbf24;margin:6px 0}
+.btn{display:inline-block;margin:6px 6px 0 0;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:600;font-size:13px}
+.buy{background:#f59e0b;color:#111827}.seat{background:#2563eb;color:#fff}.dis{background:#374151;color:#9ca3af;pointer-events:none}
+.st{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.4px}
+.ACTIVE{background:#052e16;color:#4ade80;border:1px solid #166534}.SEALED{background:#3b0764;color:#e9d5ff;border:1px solid #6b21a8}.DECLASSIFIED{background:#1e3a8a;color:#bfdbfe;border:1px solid #1d4ed8}
+table{width:100%;border-collapse:collapse;margin-top:10px;font-size:12px} td,th{border-bottom:1px solid #1f2937;padding:6px 5px;text-align:left;vertical-align:top}
+code{background:#0b1220;padding:1px 5px;border-radius:5px;font-size:12px;color:#93c5fd}
+h2{margin-top:30px;font-size:17px} .note{font-size:12px;color:#9aa7b4;margin-top:18px}
+</style></head><body>
+<header><div class="wrap" style="padding-bottom:0"><h1>Strata Alpha-Decay Seat Vault</h1>
+<div class="sub">Atomic D1 seat ledger · ladder $149 → $249 → $349 (step $100) · Buyout &amp; Seal $990 / $1,990 · auto-declassify to public museum at legal-window expiry · checkout carries <code>batch_lock_id</code></div></div></header>
+<div class="wrap">
+<div id="root">Loading live vault state…</div>
+<h2>Declassified Museum (expired windows, now public)</h2><div id="museum"></div>
+<div class="note">Data is an aggregation of public government records. Not legal advice. Not an FCRA consumer report. Seat purchases are reservations pending settlement; the first paid seat unlocks the batch payload for that batch only.</div>
+</div>
+<script>
+const fmt = c => '$' + (c/100).toLocaleString();
+fetch('vault_state.json',{cache:'no-store'}).then(r=>r.json()).then(s=>{
+  const root = document.getElementById('root');
+  root.innerHTML = `<div class="meta">State generated ${s.generated_at} · ${s.batches.length} live batches</div><div class="grid">` + s.batches.map(b=>{
+    const pct = Math.round(100*b.seats_sold/Math.max(1,b.seats_total));
+    const st = b.status;
+    const canSeat = st==='ACTIVE' && b.remaining_seats>0;
+    const canBuy = st==='ACTIVE';
+    const prev = (b.preview||[]).slice(0,3).map(r=>'<tr>'+Object.values(r).slice(0,5).map(v=>`<td>${String(v).slice(0,40)}</td>`).join('')+'</tr>').join('');
+    return `<div class="card"><span class="st ${st}">${st}</span> <span class="bid">${b.batch_id}</span>
+      <div class="t">${b.title}</div>
+      <div class="meta">Seats sold <b>${b.seats_sold}/${b.seats_total}</b> · payload rows ${b.payload_count} · window ends ${String(b.legal_window_end).slice(0,19)}Z</div>
+      <div class="bar"><i style="width:${pct}%"></i></div>
+      <div class="price">${b.next_price_cents?('Next seat '+fmt(b.next_price_cents)):'Closed'}</div>
+      <div class="meta">Buyout &amp; Seal ${fmt(b.buyout_price_cents)} (closes batch permanently, then museum)</div>
+      <a class="btn seat ${canSeat?'':'dis'}" href="${b.checkout_url}" target="_blank" rel="noopener">Claim next seat</a>
+      <a class="btn buy ${canBuy?'':'dis'}" href="${b.buyout_url}" target="_blank" rel="noopener">Buyout &amp; Seal</a>
+      ${prev?`<table><tr><th>sample</th><th></th><th></th><th></th><th></th></tr>${prev}</table>`:''}
+    </div>`;
+  }).join('') + '</div>';
+  document.getElementById('museum').innerHTML = (s.museum||[]).length ? '<table><tr><th>batch</th><th>declassified_at</th><th>rows</th><th>sha256</th></tr>' + s.museum.map(m=>`<tr><td><code>${m.batch_id}</code></td><td>${m.declassified_at}</td><td>${m.payload_count}</td><td><code>${String(m.payload_sha256).slice(0,16)}</code></td></tr>`).join('') + '</table>' : '<div class="meta">No batches declassified yet.</div>';
+}).catch(e=>{document.getElementById('root').textContent='Failed to load vault_state.json: '+e});
+</script></body></html>
