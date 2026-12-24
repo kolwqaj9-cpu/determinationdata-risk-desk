@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 15:07:29",
+  "updated_at": "2026-12-24 15:29:48",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -486,26 +486,38 @@
     {
       "sku": "DD-ISLAND5-MAUDE-TORT-01",
       "title": "US FDA MAUDE Device Adverse Events x Orange Book Applicant Surveillance Feed",
-      "full_rows": 36,
+      "full_rows": 162,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/fda-maude-adverse-events-x-orange-book-mass-tort-sample",
-      "zenodo_ok": false,
-      "zenodo_doi_url": "",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25592416",
       "kaggle_ok": false,
       "kaggle_url": "",
-      "sample_sha16": "c84b9787125a250f"
+      "sample_sha16": "38a209ffe9f0c169"
     },
     {
       "sku": "DD-ISLAND5-PHARMA-BD-02",
       "title": "US FDA Orange Book Patent & Exclusivity Cliff x MAUDE Device Burden BD Sniper",
-      "full_rows": 35,
+      "full_rows": 156,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/fda-orange-book-patent-cliff-x-maude-bd-sniper-sample",
-      "zenodo_ok": false,
-      "zenodo_doi_url": "",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25592466",
       "kaggle_ok": false,
       "kaggle_url": "",
-      "sample_sha16": "a583ccbbf6442b83"
+      "sample_sha16": "bfdfead2f5623897"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-024",
+      "title": "Cross-Border M&A Due Diligence: Pension Cash-Flow Deterioration Data from Statutory Filings (DD-OMEGA-AUTO-024)",
+      "full_rows": 1500,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-024-island-2-non-us-sovere-r1-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25592480",
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "dfd507f0a9cb21d8"
     }
   ]
 }
