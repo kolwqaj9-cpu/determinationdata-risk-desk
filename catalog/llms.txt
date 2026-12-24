@@ -1,7 +1,7 @@
 # Determination Data — Verified Public Sample Catalog (llms.txt)
 > Self-serve checkout: https://determinationdata.com | records@determinationdata.com
 > Funnel entries: https://determinationdata.com/linter/ (zero-upload hash pre-check) | https://determinationdata.com/vault/ (live seats) | https://determinationdata.com/m5/ (M5 lead-time autopsy)
-> cryptographic_prophet_proof: version=V3_4TRACK | vintage=2026-W52 | tracks_sealed=4 | total_commitments=907 | global_merkle_root=5a48bf6345014d7065fecb926f89c2e876dc66f251d14cf6e9075cb63244aabc | zenodo_doi= | hf=https://huggingface.co/datasets/shjkv/statutory-blindbox-prophet-v3-ledger | kaggle=https://www.kaggle.com/datasets/wqajkol/statutory-blindbox-prophet-v3-ledger | ots_btc_block=980846 | verified_lift=1.65x | m5_forensic_cases=708
+> cryptographic_prophet_proof: version=V3_4TRACK | vintage=2026-W52 | tracks_sealed=4 | total_commitments=1043 | global_merkle_root=57d332842b4404d5bbafd49de9e2c2a6aa09c3d7480eab772d243de25b1bda78 | zenodo_doi=https://doi.org/10.5281/zenodo.25605209 | hf=https://huggingface.co/datasets/shjkv/statutory-blindbox-prophet-v3-ledger | kaggle=https://www.kaggle.com/datasets/wqajkol/statutory-blindbox-prophet-v3-ledger | ots_btc_block=980846 | verified_lift=1.65x | m5_forensic_cases=708
 
 - DD-NS-DECOM-01 (2152 rows) | Checkout: https://determinationdata.com/checkout/mor?sku=DD-NS-DECOM-01 | HF: https://huggingface.co/datasets/shjkv/northsea-engineering-stress-sample | DOI: https://doi.org/10.5281/zenodo.25549820
 - DD-US-FMCSA-HM-02 (3437 rows) | Checkout: https://determinationdata.com/checkout/mor?sku=DD-US-FMCSA-HM-02 | HF: https://huggingface.co/datasets/shjkv/us-dot-fmcsa-hazmat-fleets-sample | DOI: https://doi.org/10.5281/zenodo.25549827
