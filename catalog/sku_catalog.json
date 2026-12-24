@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 18:23:33",
+  "updated_at": "2026-12-24 22:21:04",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -521,6 +521,84 @@
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-024",
       "sample_sha16": "7e9affb13871caf2"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-025",
+      "title": "German Public-Sector Entities: Postal Metrics and Risk Scores by State (DD-OMEGA-AUTO-025)",
+      "full_rows": 1500,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-025-island-2-non-us-sovere-r1-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25603745",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-025",
+      "sample_sha16": "4b1540c21f9a2508"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-026",
+      "title": "German Public-Sector Entities: Postal Metrics and Risk Scores by State — M&A Escrow & Statutory Diligence Lens (DD-OMEGA-AUTO-026)",
+      "full_rows": 1500,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-026-lens-remediation-ma-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25603779",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-026",
+      "sample_sha16": "888ee185ebee5536"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-027",
+      "title": "German Customs Authorities: State-Level Risk Metrics and Federal Treasury Account Counts (DD-OMEGA-AUTO-027)",
+      "full_rows": 1500,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-027-island-2-non-us-sovere-r1-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25603987",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-027",
+      "sample_sha16": "7149e18363287348"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-028",
+      "title": "German Customs Authorities: State-Level Risk Metrics and Federal Treasury Account Counts — M&A Escrow & Statutory Diligence Lens (DD-OMEGA-AUTO-028)",
+      "full_rows": 1500,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-028-lens-remediation-ma-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25604028",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-028",
+      "sample_sha16": "35f038e0f910c0de"
+    },
+    {
+      "sku": "DD-F2-NO-NORTHSEA-CLIFF-01",
+      "title": "Norway North Sea Production Licence Expiry Cliff x BrReg Operator Decommissioning Ledger (DD-F2-NO-NORTHSEA-CLIFF-01)",
+      "full_rows": 500,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/norway-north-sea-licence-expiry-cliff-brreg-decom-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25604079",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-f2-no-northsea-cliff-01",
+      "sample_sha16": "6574bb166d324d45"
+    },
+    {
+      "sku": "DD-F2-AU-MINING-ZOPHC-04",
+      "title": "Australia Mining Pit x Basin Groundwater ZoPHC Allocation Chokepoint Feed (DD-F2-AU-MINING-ZOPHC-04)",
+      "full_rows": 500,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/australia-mining-pit-basin-groundwater-zophc-allocation-sample",
+      "zenodo_ok": false,
+      "zenodo_doi_url": "",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-f2-au-mining-zophc-04",
+      "sample_sha16": "25b83fa3c68fa8b1"
     }
   ]
 }
