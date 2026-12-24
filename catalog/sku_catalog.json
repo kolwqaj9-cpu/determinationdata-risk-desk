@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 10:10:53",
+  "updated_at": "2026-12-24 11:42:51",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -212,6 +212,198 @@
       "kaggle_ok": false,
       "kaggle_url": "",
       "sample_sha16": "754269145cc87abe"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-021",
+      "title": "State Utility Regulatory Filings: Pharmaceutical Infrastructure Utility Metrics and Risk Scores (DD-OMEGA-AUTO-021)",
+      "full_rows": 2000,
+      "hf_ok": false,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-021-island-3-pharma-infra--r2-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587531",
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "72153089d5cc47b9"
+    },
+    {
+      "sku": "DD-X2-OFAC-MARINE-FEDCONTRACT",
+      "title": "OFAC Shadow-Fleet Exposure x US Federal Marine Contracts x Payer-Cut Residual (Clean-Substitute Shortlist)",
+      "full_rows": 76,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-x2-ofac-marine-fedcontract",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587549",
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "e1f35384b2492239"
+    },
+    {
+      "sku": "DD-X2-BIS-DESTINATION-FEDTECH",
+      "title": "BIS Entity List Destination-Country Exposure x US Federal Sensitive-Technology Contracts (Clean-Substitute Peers)",
+      "full_rows": 51,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-x2-bis-destination-fedtech",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587553",
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "ff58c96d3c93af05"
+    },
+    {
+      "sku": "DD-X2-UFLPA-TRO-CHINA-SUPPLY",
+      "title": "UFLPA Forced-Labor Entity Timeline x Schedule-A TRO Same-City Dockets x US Federal China-Sector Contracts",
+      "full_rows": 151,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-x2-uflpa-tro-china-supply",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587569",
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "0ce27b9df694b2ee"
+    },
+    {
+      "sku": "DD-X2-SHADOW-CLUSTER-FEDCONTRACT",
+      "title": "Shadow-Graph Common-Control Clusters x IRS 990 Financials x US Federal Contract Exposure",
+      "full_rows": 300,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-x2-shadow-cluster-fedcontract",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587588",
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "8c0428ee7317d102"
+    },
+    {
+      "sku": "DD-NS-DEVICE510K-RECALL",
+      "title": "FDA 510(k) Clearance-to-Recall Product-Code Cliff (Cross-Endpoint Device Safety Pack)",
+      "full_rows": 123,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-ns-device510k-recall",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587598",
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "a878b61eb876e250"
+    },
+    {
+      "sku": "DD-NS-FR-DEBARMENT-CONTRACTS",
+      "title": "Federal Register Debarment/Suspension Notices x Federal Contract Agency Exposure",
+      "full_rows": 28,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-ns-fr-debarment-contracts",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587607",
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "e39835aca5be5bdf"
+    },
+    {
+      "sku": "DD-NS-DRUG-APPROVAL-RECALL",
+      "title": "FDA Drug Approval x Enforcement Recall Brand/Sponsor Collision",
+      "full_rows": 233,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-ns-drug-approval-recall",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587619",
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "fb41f70ea246b081"
+    },
+    {
+      "sku": "DD-M3V01-P5-PRE-ENFORCEMENT-180D",
+      "title": "M3 VDJ Hypermutation Variant V01: p5 pre enforcement 180d [Time-Lead] — counterparty PLAINTIFF_ENV_COUNSEL_OR_SHORT_SELLER",
+      "full_rows": 1000,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-m3v01-p5-pre-enforcement-180d",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587647",
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "8587b4a5864ef1bf"
+    },
+    {
+      "sku": "DD-M3V02-CONTRACTOR-PRIOR-LATE-FILING-ESCALATIO",
+      "title": "M3 VDJ Hypermutation Variant V02: contractor prior late filing escalation [Time-Lead] — counterparty COMPETING_BIDDER_OR_SURETY_SUBSTITUTION",
+      "full_rows": 22,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-m3v02-contractor-prior-late-filing-escalatio",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587653",
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "62b3e9d17e6a8e97"
+    },
+    {
+      "sku": "DD-M3V03-P5-MULTITRACK-RING-CONTAGION",
+      "title": "M3 VDJ Hypermutation Variant V03: p5 multitrack ring contagion [Contagion] — counterparty PLAINTIFF_ENV_COUNSEL_OR_SHORT_SELLER",
+      "full_rows": 144,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-m3v03-p5-multitrack-ring-contagion",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587669",
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "0ff4c42c83ab390a"
+    },
+    {
+      "sku": "DD-M3V04-CONTRACTOR-SINGLE-SOURCE-DOWNSTREAM-PR",
+      "title": "M3 VDJ Hypermutation Variant V04: contractor single source downstream pressure [Contagion] — counterparty COMPETING_BIDDER_OR_SURETY_SUBSTITUTION",
+      "full_rows": 257,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-m3v04-contractor-single-source-downstream-pr",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587677",
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "b350469e402398cb"
+    },
+    {
+      "sku": "DD-M3V05-P5-UK-EMISSION-HAZARD-ISOMORPH",
+      "title": "M3 VDJ Hypermutation Variant V05: p5 uk emission hazard isomorph [Cross-Country Isomorph] — counterparty UK_PROJECT_LENDER_OR_REGULATOR",
+      "full_rows": 1000,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-m3v05-p5-uk-emission-hazard-isomorph",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587684",
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "cd2324248949204a"
+    },
+    {
+      "sku": "DD-M3V06-CONTRACTOR-UK-FILING-CONTROL-ISOMORPH",
+      "title": "M3 VDJ Hypermutation Variant V06: contractor uk filing control isomorph [Cross-Country Isomorph] — counterparty UK_INSURER_OR_MA_COUNSEL",
+      "full_rows": 1000,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-m3v06-contractor-uk-filing-control-isomorph",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587709",
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "db74201ed763d5de"
+    },
+    {
+      "sku": "DD-M3V07-P5-OFFENSE-REVERSAL-PRIORITY",
+      "title": "M3 VDJ Hypermutation Variant V07: p5 offense reversal priority [Counterparty Reversal] — counterparty PLAINTIFF_ENV_COUNSEL_OR_SHORT_SELLER",
+      "full_rows": 76,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-m3v07-p5-offense-reversal-priority",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587717",
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "64f47315587a4316"
+    },
+    {
+      "sku": "DD-M3V08-CONTRACTOR-BID-POACH-REVERSAL",
+      "title": "M3 VDJ Hypermutation Variant V08: contractor bid poach reversal [Counterparty Reversal] — counterparty COMPETING_BIDDER_OR_SURETY_SUBSTITUTION",
+      "full_rows": 274,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-m3v08-contractor-bid-poach-reversal",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587722",
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "bc82ff0eccba710c"
     }
   ]
 }
