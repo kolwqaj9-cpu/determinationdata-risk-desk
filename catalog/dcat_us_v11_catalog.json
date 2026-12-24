@@ -1085,6 +1085,25 @@
           "accessURL": "https://doi.org/10.5281/zenodo.25616735"
         }
       ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-TRO-SERIAL-BRANDS-03",
+      "title": "Federal Schedule-A Serial Plaintiff Brands x USPTO Nice Class & Marketplace Freeze Radar (DD-TRO-SERIAL-BRANDS-03)",
+      "description": "Strictly capped 100-row sample (191 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-TRO-SERIAL-BRANDS-03",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/island4-tro-serial-plaintiff-brands-uspto-class-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25616795"
+        }
+      ]
     }
   ]
 }
