@@ -767,7 +767,7 @@
       "@type": "dcat:Dataset",
       "identifier": "DD-ISLAND5-MAUDE-TORT-01",
       "title": "US FDA MAUDE Device Adverse Events x Orange Book Applicant Surveillance Feed",
-      "description": "Strictly capped 100-row sample (36 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-ISLAND5-MAUDE-TORT-01",
+      "description": "Strictly capped 100-row sample (162 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-ISLAND5-MAUDE-TORT-01",
       "accessLevel": "public",
       "distribution": [
         {
@@ -778,7 +778,7 @@
         {
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
-          "accessURL": ""
+          "accessURL": "https://doi.org/10.5281/zenodo.25592416"
         }
       ]
     },
@@ -786,7 +786,7 @@
       "@type": "dcat:Dataset",
       "identifier": "DD-ISLAND5-PHARMA-BD-02",
       "title": "US FDA Orange Book Patent & Exclusivity Cliff x MAUDE Device Burden BD Sniper",
-      "description": "Strictly capped 100-row sample (35 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-ISLAND5-PHARMA-BD-02",
+      "description": "Strictly capped 100-row sample (156 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-ISLAND5-PHARMA-BD-02",
       "accessLevel": "public",
       "distribution": [
         {
@@ -797,7 +797,26 @@
         {
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
-          "accessURL": ""
+          "accessURL": "https://doi.org/10.5281/zenodo.25592466"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-024",
+      "title": "Cross-Border M&A Due Diligence: Pension Cash-Flow Deterioration Data from Statutory Filings (DD-OMEGA-AUTO-024)",
+      "description": "Strictly capped 100-row sample (1500 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-024",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-024-island-2-non-us-sovere-r1-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25592480"
         }
       ]
     }
