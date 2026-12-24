@@ -1,20 +1,20 @@
 {
   "schema": "STRATA_OMNI_MCP_MANIFEST_V5",
   "version": "0.2.20261224",
-  "generated_at": "2026-12-24 22:52:04",
+  "generated_at": "2026-12-24 23:04:34",
   "cryptographic_prophet_proof": {
     "schema": "STRATA_CRYPTOGRAPHIC_PROPHET_PROOF_V3",
     "vintage_week": "2026-W52",
     "tracks_sealed": 4,
-    "total_commitments": 907,
+    "total_commitments": 1043,
     "track_counts": {
       "US_CARRIER_OOS_AND_CONTRACTOR_DEFAULT": 500,
       "UK_SOVEREIGN_GRID_AND_SUPPLIER_INSOLVENCY": 78,
-      "FDA_MAUDE_FAERS_ENFORCEMENT_RECALL": 124,
+      "FDA_MAUDE_FAERS_ENFORCEMENT_RECALL": 260,
       "US_COURTS_SCHEDULE_A_NEXT_WAVE_TRO": 205
     },
-    "global_merkle_root": "5a48bf6345014d7065fecb926f89c2e876dc66f251d14cf6e9075cb63244aabc",
-    "zenodo_doi_url": "",
+    "global_merkle_root": "57d332842b4404d5bbafd49de9e2c2a6aa09c3d7480eab772d243de25b1bda78",
+    "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25605209",
     "huggingface_url": "https://huggingface.co/datasets/shjkv/statutory-blindbox-prophet-v3-ledger",
     "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/statutory-blindbox-prophet-v3-ledger",
     "ots_bitcoin_anchor_block": 980846,
@@ -39,8 +39,8 @@
         "vintage_week",
         "salt_128bit_hex"
       ],
-      "global_merkle_root": "5a48bf6345014d7065fecb926f89c2e876dc66f251d14cf6e9075cb63244aabc",
-      "zenodo_doi_url": ""
+      "global_merkle_root": "57d332842b4404d5bbafd49de9e2c2a6aa09c3d7480eab772d243de25b1bda78",
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25605209"
     },
     {
       "name": "verify_prophet_blindbox_v2",
