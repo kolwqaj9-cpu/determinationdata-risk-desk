@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 23:17:00",
+  "updated_at": "2026-12-25 01:02:45",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -623,8 +623,8 @@
       "full_rows": 909,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-029-island-4-crossborder-t-r1-sample",
-      "zenodo_ok": false,
-      "zenodo_doi_url": "",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25605927",
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-029",
@@ -642,6 +642,32 @@
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-030",
       "sample_sha16": "28399a20cfeddc96"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-031",
+      "title": "Entity, State, Risk Metric, and Patent Exclusivity Counts Dataset (DD-OMEGA-AUTO-031)",
+      "full_rows": 619,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-031-island-3-pharma-infra-r1-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25608470",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-031",
+      "sample_sha16": "d966cb66b4f96cde"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-032",
+      "title": "Entity, State, Risk Metric, and Patent Exclusivity Counts Dataset — M&A Indemnity & Liability Holdback Lens (DD-OMEGA-AUTO-032)",
+      "full_rows": 619,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-032-lens-remediation-ma-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25608550",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-032",
+      "sample_sha16": "7df80d34ba033462"
     }
   ]
 }
