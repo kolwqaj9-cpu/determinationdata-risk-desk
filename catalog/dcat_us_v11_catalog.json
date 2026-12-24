@@ -412,7 +412,7 @@
         {
           "@type": "dcat:Distribution",
           "mediaType": "application/vnd.apache.parquet",
-          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-021-island-3-pharma-infra--r2-sample"
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-021-island-3-pharma-infra-r2-sample"
         },
         {
           "@type": "dcat:Distribution",
@@ -703,6 +703,44 @@
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
           "accessURL": "https://doi.org/10.5281/zenodo.25587722"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-UK-NESO-TEC-INSOLVENCY",
+      "title": "UK Grid Connection Queue (NESO TEC Register MW) x Companies House Distress Status (Entity-Hard-Key)",
+      "description": "Strictly capped 100-row sample (140 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-UK-NESO-TEC-INSOLVENCY",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-uk-neso-tec-insolvency"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25589351"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-UK-FT-SUPPLIER-INSOLVENCY",
+      "title": "UK Public Contract Award Suppliers (Find a Tender GBP) x Companies House Distress Status by GB-COH Number",
+      "description": "Strictly capped 100-row sample (150 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-UK-FT-SUPPLIER-INSOLVENCY",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-uk-ft-supplier-insolvency"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25589365"
         }
       ]
     }
