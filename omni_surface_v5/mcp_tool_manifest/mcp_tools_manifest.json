@@ -1,0 +1,31 @@
+{
+  "schema": "STRATA_OMNI_MCP_MANIFEST_V5",
+  "version": "0.2.20261224",
+  "generated_at": "2026-12-24 10:10:53",
+  "tools": [
+    {
+      "name": "screen_supplier_risk_radar",
+      "input": [
+        "entity_name",
+        "state"
+      ],
+      "source": "178 D1 SKUs + 25 Wideband Prototypes"
+    },
+    {
+      "name": "verify_prophet_blindbox_v2",
+      "input": [
+        "entity_name",
+        "salt_hex"
+      ],
+      "commit_sha": "63fc829e7a62b029407ce8df41a4812804ac79c4"
+    },
+    {
+      "name": "query_island4_tro_dockets",
+      "input": [
+        "plaintiff_brand_stem",
+        "court"
+      ],
+      "rows_indexed": 334
+    }
+  ]
+}
