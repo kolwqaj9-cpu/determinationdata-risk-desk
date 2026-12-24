@@ -1,6 +1,6 @@
 # M5 Forensic Lead-Time Autopsy — v3 (Stage 3 anti-tautology rebuild)
 
-Generated: 2026-12-24T04:53:23.516975+00:00
+Generated: 2026-12-24T04:54:00.000246+00:00
 
 ## What changed vs Stage 2
 - Stage 2 computed `recall_date − 510(k)_clearance_date` (median 3,622 days). A 510(k) clearance is a *normal approval milestone*, not a warning signal — that was a tautology and has been removed.
