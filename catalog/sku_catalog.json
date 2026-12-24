@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 22:24:19",
+  "updated_at": "2026-12-24 23:17:00",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -599,6 +599,49 @@
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-f2-au-mining-zophc-04",
       "sample_sha16": "25b83fa3c68fa8b1"
+    },
+    {
+      "sku": "DD-PROPHET-V3-4TRACK-LEDGER",
+      "slug": "statutory-blindbox-prophet-v3-ledger",
+      "title": "Cryptographic Pre-Event Prophet Blindbox V3 — 4-Track Statutory Ledger (DD-PROPHET-V3-4TRACK-LEDGER)",
+      "full_rows": 1043,
+      "version": "3.0.0",
+      "sample_sha16": "b5c840ba321c9084",
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/statutory-blindbox-prophet-v3-ledger",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25605209",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/statutory-blindbox-prophet-v3-ledger",
+      "d1_http": 200,
+      "published_at": "2026-12-24 23:04:34"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-029",
+      "title": "Entity Interconnection Metrics by State and Submitter (DD-OMEGA-AUTO-029)",
+      "full_rows": 909,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-029-island-4-crossborder-t-r1-sample",
+      "zenodo_ok": false,
+      "zenodo_doi_url": "",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-029",
+      "sample_sha16": "d57da1f16fab0c88"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-030",
+      "title": "Entity Interconnection Metrics by State and Submitter — Competitor Poaching & Backup Switch Lens (DD-OMEGA-AUTO-030)",
+      "full_rows": 909,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-030-lens-poaching-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25605784",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-030",
+      "sample_sha16": "28399a20cfeddc96"
     }
   ]
 }
