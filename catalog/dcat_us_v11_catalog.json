@@ -933,6 +933,63 @@
           "accessURL": "https://doi.org/10.5281/zenodo.25604262"
         }
       ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-PROPHET-V3-4TRACK-LEDGER",
+      "title": "Cryptographic Pre-Event Prophet Blindbox V3 — 4-Track Statutory Ledger (DD-PROPHET-V3-4TRACK-LEDGER)",
+      "description": "Strictly capped 100-row sample (1043 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-PROPHET-V3-4TRACK-LEDGER",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/statutory-blindbox-prophet-v3-ledger"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25605209"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-029",
+      "title": "Entity Interconnection Metrics by State and Submitter (DD-OMEGA-AUTO-029)",
+      "description": "Strictly capped 100-row sample (909 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-029",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-029-island-4-crossborder-t-r1-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": ""
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-030",
+      "title": "Entity Interconnection Metrics by State and Submitter — Competitor Poaching & Backup Switch Lens (DD-OMEGA-AUTO-030)",
+      "description": "Strictly capped 100-row sample (909 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-030",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-030-lens-poaching-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25605784"
+        }
+      ]
     }
   ]
 }
