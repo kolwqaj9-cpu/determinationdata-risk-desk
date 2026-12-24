@@ -778,7 +778,7 @@
         {
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
-          "accessURL": "https://doi.org/10.5281/zenodo.25592416"
+          "accessURL": "https://doi.org/10.5281/zenodo.25594702"
         }
       ]
     },
@@ -797,14 +797,14 @@
         {
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
-          "accessURL": "https://doi.org/10.5281/zenodo.25592466"
+          "accessURL": "https://doi.org/10.5281/zenodo.25594825"
         }
       ]
     },
     {
       "@type": "dcat:Dataset",
       "identifier": "DD-OMEGA-AUTO-024",
-      "title": "Cross-Border M&A Due Diligence: Pension Cash-Flow Deterioration Data from Statutory Filings (DD-OMEGA-AUTO-024)",
+      "title": "Chilean Entity-Level State, Metric Count, Risk Score, Diversification, and Years Dataset (DD-OMEGA-AUTO-024)",
       "description": "Strictly capped 100-row sample (1500 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-024",
       "accessLevel": "public",
       "distribution": [
@@ -816,7 +816,7 @@
         {
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
-          "accessURL": "https://doi.org/10.5281/zenodo.25592480"
+          "accessURL": "https://doi.org/10.5281/zenodo.25594634"
         }
       ]
     }
