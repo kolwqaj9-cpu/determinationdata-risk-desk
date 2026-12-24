@@ -393,7 +393,7 @@
         {
           "@type": "dcat:Distribution",
           "mediaType": "application/vnd.apache.parquet",
-          "downloadURL": "https://huggingface.co/datasets/shjkv/us-federal-ip-tro-defense-counsel-docket-intake-sample"
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-tro-counsel-02"
         },
         {
           "@type": "dcat:Distribution",
@@ -1064,6 +1064,25 @@
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
           "accessURL": "https://doi.org/10.5281/zenodo.25614278"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-037",
+      "title": "German Customs Offices by State: Aggregate Metrics and Clearance Counts (DD-OMEGA-AUTO-037)",
+      "description": "Strictly capped 100-row sample (1500 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-037",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-037-island-2-non-us-sovere-r1-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25616735"
         }
       ]
     }
