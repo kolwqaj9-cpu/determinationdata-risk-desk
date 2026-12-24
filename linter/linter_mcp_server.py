@@ -1,30 +1,81 @@
 #!/usr/bin/env python3
-"""MCP stdio server: screen_supplier_list (local hash shards; buyer list never uploaded)."""
-import json, sys, pathlib, hashlib, re
-SALT='STRATA_TROJAN_LINTER_V1::'; SH=pathlib.Path(__file__).parent/'shards'
-def norm(s): return re.sub(r'\s+',' ',re.sub(r'[^A-Z0-9]+',' ',str(s or '').upper())).strip()
-def h20(s): return hashlib.sha256((SALT+norm(s)).encode()).hexdigest()[:20]
-def screen(names):
-    out=[]
-    for nm in names:
-        n=norm(nm)
-        if len(n)<4 or n.isdigit(): continue
-        h=h20(n); p=SH/f'bucket_{h[:2]}.json'
-        if not p.exists(): continue
-        e=json.loads(p.read_text(encoding='utf-8')).get('entries',{}).get(h)
-        if e: out.append({'submitted_name':n,'hash20':h,**e})
-    out.sort(key=lambda x:({'CRITICAL':0,'HIGH':1,'MEDIUM':2}.get(x['s'],9),-int(x.get('o',0))))
-    return out
+# -*- coding: utf-8 -*-
+"""strata-linter MCP server (stdio JSON-RPC 2.0). Tools:
+  screen_supplier_list(names: string[]) -> local hash screen, 1 free decrypted hit, N-1 sealed with $149 checkout URL
+  claim_paid_keys(batch_lock_id: string) -> unlock remaining records after payment
+  linter_manifest() -> public shard/crypto manifest
+Zero upload: only SHA-256 hash prefixes and hit hashes ever leave the process."""
+from __future__ import annotations
+import json, sys
+import linter_cli as C
+
+TOOLS = [
+    {"name": "screen_supplier_list", "description": "Zero-upload supplier screening: hash names locally, fetch hash-prefix shards, return 1 free decrypted official hit and $149 unlock link for the rest.",
+     "inputSchema": {"type": "object", "properties": {"names": {"type": "array", "items": {"type": "string"}}}, "required": ["names"]}},
+    {"name": "claim_paid_keys", "description": "After $149 payment, fetch per-record decryption keys for the remaining sealed hits of a batch_lock_id.",
+     "inputSchema": {"type": "object", "properties": {"batch_lock_id": {"type": "string"}}, "required": ["batch_lock_id"]}},
+    {"name": "linter_manifest", "description": "Return public manifest (shard count, crypto policy, hash policy).", "inputSchema": {"type": "object", "properties": {}}},
+]
+
+
+def call_tool(name, args):
+    if name == 'linter_manifest':
+        return C.http_json(C.DEFAULT_SHARDS + '/index_manifest.json')
+    if name == 'screen_supplier_list':
+        names = [str(x) for x in (args.get('names') or []) if len(str(x).strip()) >= 3]
+        hashes = {}
+        for n in names:
+            hashes.setdefault(C.h20(n), []).append(n)
+        hits, entries = [], {}
+        for h in hashes:
+            e = (C.fetch_shard(C.DEFAULT_SHARDS, h[:2]).get('entries') or {}).get(h)
+            if e:
+                hits.append(h); entries[h] = e
+        if not hits:
+            return {'screened': len(names), 'hits': 0, 'raw_list_uploaded': False}
+        hits.sort()
+        import hashlib
+        bid = hashlib.sha256(','.join(hits).encode()).hexdigest()[:32]
+        nonce = C.pow_nonce(bid)
+        j = C.http_json(f'{C.DEFAULT_API}/api/linter/lock-and-reveal-first', {'batch_lock_id': bid, 'hits': hits, 'nonce': str(nonce)})
+        first = C.decrypt_record(hits[0], j['revealed']['record_key_hex'], entries[hits[0]])
+        return {'screened': len(names), 'hits': len(hits), 'batch_lock_id': bid, 'sealed_count': j['sealed_count'],
+                'first_free_hit': {'hash': hits[0], 'record': first}, 'checkout_url': j['checkout_url'], 'raw_list_uploaded': False}
+    if name == 'claim_paid_keys':
+        j = C.http_json(f'{C.DEFAULT_API}/api/linter/claim-paid-keys?batch_lock_id={args.get("batch_lock_id","")}')
+        return {'batch_lock_id': j['batch_lock_id'], 'status': j['status'], 'unlocked_count': j['unlocked_count'], 'keys': j['keys']}
+    raise ValueError('unknown tool ' + str(name))
+
+
 def main():
-    for ln in sys.stdin:
-        try: req=json.loads(ln)
-        except Exception: continue
-        m=req.get('method'); i=req.get('id')
-        if m=='initialize': res={'protocolVersion':'2024-11-05','serverInfo':{'name':'strata-trojan-linter','version':'2.0.0'},'capabilities':{'tools':{}}}
-        elif m=='tools/list': res={'tools':[{'name':'screen_supplier_list','description':'Local zero-upload collision against 256 salted hash-prefix shards. Buyer list is never uploaded.','inputSchema':{'type':'object','properties':{'names':{'type':'array','items':{'type':'string'}}},'required':['names']}}]}
-        elif m=='tools/call':
-            args=(req.get('params') or {}).get('arguments') or {}; hits=screen(args.get('names') or [])
-            res={'content':[{'type':'text','text':json.dumps({'hit_count':len(hits),'hits':hits,'network_calls':0,'buyer_list_uploaded':False},ensure_ascii=False)}]}
-        else: continue
-        sys.stdout.write(json.dumps({'jsonrpc':'2.0','id':i,'result':res},ensure_ascii=False)+'\n'); sys.stdout.flush()
-if __name__=='__main__': main()
+    for line in sys.stdin:
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            req = json.loads(line)
+        except Exception:
+            continue
+        mid = req.get('id')
+        method = req.get('method')
+        if method == 'initialize':
+            res = {'protocolVersion': '2024-11-05', 'capabilities': {'tools': {}}, 'serverInfo': {'name': 'strata-linter', 'version': '3.0.0'}}
+        elif method == 'tools/list':
+            res = {'tools': TOOLS}
+        elif method == 'tools/call':
+            pr = req.get('params') or {}
+            try:
+                out = call_tool(pr.get('name'), pr.get('arguments') or {})
+                res = {'content': [{'type': 'text', 'text': json.dumps(out, ensure_ascii=False)}], 'isError': False}
+            except Exception as e:
+                res = {'content': [{'type': 'text', 'text': 'ERROR: ' + str(e)[:300]}], 'isError': True}
+        elif method and method.startswith('notifications/'):
+            continue
+        else:
+            res = {}
+        sys.stdout.write(json.dumps({'jsonrpc': '2.0', 'id': mid, 'result': res}, ensure_ascii=False) + '\n')
+        sys.stdout.flush()
+
+
+if __name__ == '__main__':
+    main()
