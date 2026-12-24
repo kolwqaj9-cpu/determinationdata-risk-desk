@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 22:21:04",
+  "updated_at": "2026-12-24 22:24:19",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -593,8 +593,8 @@
       "full_rows": 500,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/australia-mining-pit-basin-groundwater-zophc-allocation-sample",
-      "zenodo_ok": false,
-      "zenodo_doi_url": "",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25604262",
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-f2-au-mining-zophc-04",
