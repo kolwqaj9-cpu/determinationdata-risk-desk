@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 11:42:51",
+  "updated_at": "2026-12-24 13:09:02",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -9,7 +9,9 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/northsea-engineering-stress-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25549820",
-      "zenodo_note": ""
+      "zenodo_note": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-ns-decom-01"
     },
     {
       "sku": "DD-US-FMCSA-HM-02",
@@ -19,7 +21,9 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/us-dot-fmcsa-hazmat-fleets-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25549827",
-      "zenodo_note": ""
+      "zenodo_note": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-us-fmcsa-hm-02"
     },
     {
       "sku": "DD-UK-EA-HAZARD-03",
@@ -29,7 +33,9 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/uk-ea-corporate-permits-enforcement-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25549992",
-      "zenodo_note": ""
+      "zenodo_note": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-uk-ea-hazard-03"
     },
     {
       "sku": "DD-NO-SODIR-4D-04",
@@ -39,7 +45,9 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/no-sodir-northsea-4d-cliff-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25549994",
-      "zenodo_note": ""
+      "zenodo_note": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-no-sodir-4d-04"
     },
     {
       "sku": "DD-UK-NESO-GRID-05",
@@ -49,7 +57,9 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/uk-neso-grid-queue-ea-hazard-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550004",
-      "zenodo_note": ""
+      "zenodo_note": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-uk-neso-grid-05"
     },
     {
       "sku": "DD-UK-EMIS-MISMATCH-06",
@@ -59,7 +69,9 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/uk-emission-hazard-mismatch-gen3-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550008",
-      "zenodo_note": ""
+      "zenodo_note": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-uk-emis-mismatch-06"
     },
     {
       "sku": "DD-APEX-3HOP-07",
@@ -68,7 +80,9 @@
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-apex-uk-3hop-grid-hazard-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550160"
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550160",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-apex-3hop-07"
     },
     {
       "sku": "DD-UK-4HOP-UBO-08",
@@ -77,7 +91,9 @@
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/uk-4hop-grid-ea-ch-psc-ubo-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550561"
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550561",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-uk-4hop-ubo-08"
     },
     {
       "sku": "DD-US-4HOP-CRASH-09",
@@ -86,7 +102,9 @@
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/us-4hop-fmcsa-mcmis-u0-gleif-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550543"
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25550543",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-us-4hop-crash-09"
     },
     {
       "sku": "DD-OMEGA-3BRAIN-10",
@@ -96,7 +114,9 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-3brain-osha-mcmis-u0-tri-risk-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25555809",
-      "sample_sha16": "9a7f653fe1870c3a"
+      "sample_sha16": "9a7f653fe1870c3a",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-omega-3brain-10"
     },
     {
       "sku": "DD-OMEGA-5HOP-SPIRAL-11",
@@ -105,7 +125,9 @@
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-5hop-dol-osha-mcmis-u0-u7-spiral-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25551001"
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25551001",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-omega-5hop-spiral-11"
     },
     {
       "sku": "DD-OMEGA-AUTO-012",
@@ -115,7 +137,9 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-012-epa-dol-osha-mcmis-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25558003",
-      "sample_sha16": "2aa8b3973d5d3677"
+      "sample_sha16": "2aa8b3973d5d3677",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-omega-auto-012"
     },
     {
       "sku": "DD-OMEGA-AUTO-013",
@@ -125,7 +149,9 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-013-midtier-oos-revoked-evaders-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25557951",
-      "sample_sha16": "d5e74d82a64dd982"
+      "sample_sha16": "d5e74d82a64dd982",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-omega-auto-013"
     },
     {
       "sku": "DD-OMEGA-AUTO-014",
@@ -135,7 +161,9 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-014-midtier-pension-epa-osha-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25558007",
-      "sample_sha16": "350cb516804fc19a"
+      "sample_sha16": "350cb516804fc19a",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-omega-auto-014"
     },
     {
       "sku": "DD-OMEGA-AUTO-015",
@@ -145,7 +173,9 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-015-irs990-payer-vendor-contagion-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25559080",
-      "sample_sha16": "1e529a0577207b50"
+      "sample_sha16": "1e529a0577207b50",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-omega-auto-015"
     },
     {
       "sku": "DD-OMEGA-AUTO-016",
@@ -155,7 +185,9 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-016-dol-2024-2025-yoy-deterioration-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25585111",
-      "sample_sha16": "5d0497968cf14ed1"
+      "sample_sha16": "5d0497968cf14ed1",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-omega-auto-016"
     },
     {
       "sku": "DD-OMEGA-AUTO-018",
@@ -165,7 +197,9 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-018-epa-multifacility-osha-stress-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25585113",
-      "sample_sha16": "fbf5b5d4637c82cf"
+      "sample_sha16": "fbf5b5d4637c82cf",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-omega-auto-018"
     },
     {
       "sku": "DD-OMEGA-AUTO-019",
@@ -175,7 +209,9 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-019-uk-ch-psc-ea-corporate-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25585115",
-      "sample_sha16": "aa32d82350b514ed"
+      "sample_sha16": "aa32d82350b514ed",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-omega-auto-019"
     },
     {
       "sku": "DD-OMEGA-AUTO-020",
@@ -185,8 +221,8 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-020-irs990-payer-vendor-contagion-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25586187",
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-omega-auto-020",
       "sample_sha16": "e9ae62e6c40021f7"
     },
     {
@@ -197,8 +233,8 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/us-federal-schedule-a-tro-seller-freeze-shield-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25586215",
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-tro-freeze-01",
       "sample_sha16": "ef27b48ba7e25851"
     },
     {
@@ -209,20 +245,20 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/us-federal-ip-tro-defense-counsel-docket-intake-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25586235",
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-tro-counsel-02",
       "sample_sha16": "754269145cc87abe"
     },
     {
       "sku": "DD-OMEGA-AUTO-021",
       "title": "State Utility Regulatory Filings: Pharmaceutical Infrastructure Utility Metrics and Risk Scores (DD-OMEGA-AUTO-021)",
       "full_rows": 2000,
-      "hf_ok": false,
-      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-021-island-3-pharma-infra--r2-sample",
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-021-island-3-pharma-infra-r2-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587531",
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-omega-auto-021",
       "sample_sha16": "72153089d5cc47b9"
     },
     {
@@ -233,8 +269,8 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/dd-x2-ofac-marine-fedcontract",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587549",
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-x2-ofac-marine-fedcontract",
       "sample_sha16": "e1f35384b2492239"
     },
     {
@@ -245,9 +281,12 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/dd-x2-bis-destination-fedtech",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587553",
-      "kaggle_ok": false,
-      "kaggle_url": "",
-      "sample_sha16": "ff58c96d3c93af05"
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-x2-bis-destination-fedtech",
+      "sample_sha16": "ff58c96d3c93af05",
+      "active": false,
+      "retired": true,
+      "retired_reason": "M1-I5 proxy join removed (city/country/NAICS); 0 entity-level hard-key matches"
     },
     {
       "sku": "DD-X2-UFLPA-TRO-CHINA-SUPPLY",
@@ -257,9 +296,12 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/dd-x2-uflpa-tro-china-supply",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587569",
-      "kaggle_ok": false,
-      "kaggle_url": "",
-      "sample_sha16": "0ce27b9df694b2ee"
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-x2-uflpa-tro-china-supply",
+      "sample_sha16": "0ce27b9df694b2ee",
+      "active": false,
+      "retired": true,
+      "retired_reason": "M1-I5 proxy join removed (city/country/NAICS); 0 entity-level hard-key matches"
     },
     {
       "sku": "DD-X2-SHADOW-CLUSTER-FEDCONTRACT",
@@ -269,8 +311,8 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/dd-x2-shadow-cluster-fedcontract",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587588",
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-x2-shadow-cluster-fedcontract",
       "sample_sha16": "8c0428ee7317d102"
     },
     {
@@ -281,8 +323,8 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/dd-ns-device510k-recall",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587598",
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-ns-device510k-recall",
       "sample_sha16": "a878b61eb876e250"
     },
     {
@@ -293,8 +335,8 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/dd-ns-fr-debarment-contracts",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587607",
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-ns-fr-debarment-contracts",
       "sample_sha16": "e39835aca5be5bdf"
     },
     {
@@ -305,8 +347,8 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/dd-ns-drug-approval-recall",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587619",
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-ns-drug-approval-recall",
       "sample_sha16": "fb41f70ea246b081"
     },
     {
@@ -317,8 +359,8 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/dd-m3v01-p5-pre-enforcement-180d",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587647",
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-m3v01-p5-pre-enforcement-180d",
       "sample_sha16": "8587b4a5864ef1bf"
     },
     {
@@ -329,8 +371,8 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/dd-m3v02-contractor-prior-late-filing-escalatio",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587653",
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-m3v02-contractor-prior-late-filing-escalati",
       "sample_sha16": "62b3e9d17e6a8e97"
     },
     {
@@ -341,8 +383,8 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/dd-m3v03-p5-multitrack-ring-contagion",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587669",
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-m3v03-p5-multitrack-ring-contagion",
       "sample_sha16": "0ff4c42c83ab390a"
     },
     {
@@ -353,8 +395,8 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/dd-m3v04-contractor-single-source-downstream-pr",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587677",
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-m3v04-contractor-single-source-downstream-p",
       "sample_sha16": "b350469e402398cb"
     },
     {
@@ -365,8 +407,8 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/dd-m3v05-p5-uk-emission-hazard-isomorph",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587684",
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-m3v05-p5-uk-emission-hazard-isomorph",
       "sample_sha16": "cd2324248949204a"
     },
     {
@@ -377,8 +419,8 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/dd-m3v06-contractor-uk-filing-control-isomorph",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587709",
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-m3v06-contractor-uk-filing-control-isomorph",
       "sample_sha16": "db74201ed763d5de"
     },
     {
@@ -389,8 +431,8 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/dd-m3v07-p5-offense-reversal-priority",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587717",
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-m3v07-p5-offense-reversal-priority",
       "sample_sha16": "64f47315587a4316"
     },
     {
@@ -401,9 +443,33 @@
       "hf_url": "https://huggingface.co/datasets/shjkv/dd-m3v08-contractor-bid-poach-reversal",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587722",
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-m3v08-contractor-bid-poach-reversal",
       "sample_sha16": "bc82ff0eccba710c"
+    },
+    {
+      "sku": "DD-UK-NESO-TEC-INSOLVENCY",
+      "title": "UK Grid Connection Queue (NESO TEC Register MW) x Companies House Distress Status (Entity-Hard-Key)",
+      "full_rows": 140,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-uk-neso-tec-insolvency",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25589351",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-uk-neso-tec-insolvency",
+      "sample_sha16": "5f2c1e04c933cce0"
+    },
+    {
+      "sku": "DD-UK-FT-SUPPLIER-INSOLVENCY",
+      "title": "UK Public Contract Award Suppliers (Find a Tender GBP) x Companies House Distress Status by GB-COH Number",
+      "full_rows": 150,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-uk-ft-supplier-insolvency",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25589365",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-uk-ft-supplier-insolvency",
+      "sample_sha16": "a54f284bae6ba9f6"
     }
   ]
 }
