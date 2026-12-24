@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 17:23:07",
+  "updated_at": "2026-12-24 17:41:49",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -449,27 +449,27 @@
     },
     {
       "sku": "DD-UK-NESO-TEC-INSOLVENCY",
-      "title": "UK Grid Connection Queue (NESO TEC Register MW) x Companies House Statutory Distress v1.1 — Name-Consistency Scored, Previous-Name Aligned, Dual Quality Flags",
+      "title": "UK NESO TEC Grid Queue x Companies House 5-Tier Distress & Dormant SPV Feed (v1.2)",
       "full_rows": 450,
       "hf_ok": true,
-      "hf_url": "https://huggingface.co/datasets/shjkv/dd-uk-neso-tec-insolvency",
-      "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25595558",
+      "hf_url": "https://huggingface.co/datasets/shjkv/uk-neso-tec-grid-queue-x-companies-house-distress-v12-sample",
+      "zenodo_ok": false,
+      "zenodo_doi_url": "",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-uk-neso-tec-insolvency",
-      "sample_sha16": "bc64a55510d0292b"
+      "sample_sha16": "859084ccb0382ed7"
     },
     {
       "sku": "DD-UK-FT-SUPPLIER-INSOLVENCY",
-      "title": "UK Public Contract Award Suppliers (Find a Tender GBP) x Companies House Statutory Distress v1.1 — Name-Consistency Scored, Previous-Name Aligned, Dual Quality Flags",
+      "title": "UK Find a Tender OCDS Public Suppliers x Companies House Distress & Pro-Rata Framework Feed (v1.2)",
       "full_rows": 450,
       "hf_ok": true,
-      "hf_url": "https://huggingface.co/datasets/shjkv/dd-uk-ft-supplier-insolvency",
-      "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25595605",
+      "hf_url": "https://huggingface.co/datasets/shjkv/uk-find-a-tender-ocds-supplier-distress-pro-rata-v12-sample",
+      "zenodo_ok": false,
+      "zenodo_doi_url": "",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-uk-ft-supplier-insolvency",
-      "sample_sha16": "608991e86c4aecaf"
+      "sample_sha16": "44270e132d55bc9c"
     },
     {
       "sku": "DD-OMEGA-AUTO-023",
@@ -486,38 +486,38 @@
     {
       "sku": "DD-ISLAND5-MAUDE-TORT-01",
       "title": "US FDA MAUDE Device Adverse Events x Orange Book Applicant Surveillance Feed",
-      "full_rows": 162,
+      "full_rows": 152,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/fda-maude-adverse-events-x-orange-book-mass-tort-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25594702",
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25595974",
       "kaggle_ok": false,
       "kaggle_url": "",
-      "sample_sha16": "1bcb7179b9bcf701"
+      "sample_sha16": "1914c0a8cec21ac0"
     },
     {
       "sku": "DD-ISLAND5-PHARMA-BD-02",
       "title": "US FDA Orange Book Patent & Exclusivity Cliff x MAUDE Device Burden BD Sniper",
-      "full_rows": 156,
+      "full_rows": 147,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/fda-orange-book-patent-cliff-x-maude-bd-sniper-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25594825",
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25596031",
       "kaggle_ok": false,
       "kaggle_url": "",
-      "sample_sha16": "663a80fc8e511e2c"
+      "sample_sha16": "9797fc9dcb442a98"
     },
     {
       "sku": "DD-OMEGA-AUTO-024",
-      "title": "Chilean Entity-Level State, Metric Count, Risk Score, Diversification, and Years Dataset (DD-OMEGA-AUTO-024)",
-      "full_rows": 1500,
+      "title": "Chilean Water, Mining, Energy & Industrial Infrastructure Footprint Dataset (DD-OMEGA-AUTO-024)",
+      "full_rows": 817,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-024-island-2-non-us-sovere-r1-sample",
-      "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25594634",
+      "zenodo_ok": false,
+      "zenodo_doi_url": "",
       "kaggle_ok": false,
       "kaggle_url": "",
-      "sample_sha16": "30cc13944aeaef1e"
+      "sample_sha16": "7e9affb13871caf2"
     }
   ]
 }
