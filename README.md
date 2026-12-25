@@ -92,3 +92,11 @@ print(df)
 - **Zenodo Archival DOIs:** [10.5281/zenodo.25285373](https://doi.org/10.5281/zenodo.25285373) · [10.5281/zenodo.25310704](https://doi.org/10.5281/zenodo.25310704)
 - **Hugging Face Datasets:** https://huggingface.co/shjkv
 - **Compliance & Dispute Process:** Public federal, state, and international statutory filings compiled at corporate legal-entity / facility level only. Not an FCRA consumer report; zero consumer credit headers or natural-person PII. Correction & dispute desk: https://determinationdata.com/dispute.html · Privacy: https://determinationdata.com/privacy.html · Terms: https://determinationdata.com/terms.html.
+
+
+## 1-Click Interactive Google Colab Showcases (Zero Local Setup)
+
+- [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/notebooks/strata-m5-fda-maude-leadtime-showcase.ipynb) **FDA MAUDE 708-Case Pre-Event Lead-Time & Patent Cliff** (`DD-US-FDA-MAUDE-PATENT-CLIFF-01`)
+- [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/notebooks/strata-uk-tender-gazette-insolvency-showcase.ipynb) **UK Public Framework Contractors x Gazette & GLEIF LEI** (`DD-UK-TENDER-GAZETTE-LEI-02`)
+- [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/notebooks/strata-us-schedule-a-tro-velocity-showcase.ipynb) **US Federal Schedule-A TRO Serial Plaintiff Velocity** (`DD-TRO-SERIAL-BRANDS-03`)
+- [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/notebooks/strata-us-issuers-pit-surveillance-showcase.ipynb) **US 237 Public Issuers Point-in-Time Statutory Risk** (`PS-01`)
