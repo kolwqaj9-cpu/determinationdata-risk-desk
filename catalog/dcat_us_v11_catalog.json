@@ -368,7 +368,7 @@
       "@type": "dcat:Dataset",
       "identifier": "DD-TRO-FREEZE-01",
       "title": "US Federal Schedule-A IP/TRO Seller Escrow Freeze Early-Warning Radar",
-      "description": "Strictly capped 100-row sample (380 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-TRO-FREEZE-01",
+      "description": "Strictly capped 100-row sample (390 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-TRO-FREEZE-01",
       "accessLevel": "public",
       "distribution": [
         {
@@ -379,7 +379,7 @@
         {
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
-          "accessURL": "https://doi.org/10.5281/zenodo.25586215"
+          "accessURL": "https://doi.org/10.5281/zenodo.25641350"
         }
       ]
     },
@@ -387,18 +387,18 @@
       "@type": "dcat:Dataset",
       "identifier": "DD-TRO-COUNSEL-02",
       "title": "US Federal IP/TRO Multi-Defendant Defense Counsel Docket & Brand Velocity Feed",
-      "description": "Strictly capped 100-row sample (380 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-TRO-COUNSEL-02",
+      "description": "Strictly capped 100-row sample (390 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-TRO-COUNSEL-02",
       "accessLevel": "public",
       "distribution": [
         {
           "@type": "dcat:Distribution",
           "mediaType": "application/vnd.apache.parquet",
-          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-tro-counsel-02"
+          "downloadURL": "https://huggingface.co/datasets/shjkv/us-federal-ip-tro-defense-counsel-docket-intake-sample"
         },
         {
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
-          "accessURL": "https://doi.org/10.5281/zenodo.25614531"
+          "accessURL": "https://doi.org/10.5281/zenodo.25641353"
         }
       ]
     },
