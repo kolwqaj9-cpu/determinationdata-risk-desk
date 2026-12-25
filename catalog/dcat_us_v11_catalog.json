@@ -1256,6 +1256,44 @@
           "accessURL": "https://doi.org/10.5281/zenodo.25619471"
         }
       ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-US-FDA-MAUDE-PATENT-CLIFF-01",
+      "title": "FDA MAUDE Injury Clusters Joined to Orange Book Patents and GLEIF US Parent LEIs",
+      "description": "Strictly capped 100-row sample (152 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-US-FDA-MAUDE-PATENT-CLIFF-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-us-fda-maude-patent-cliff-01"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25620662"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-UK-TENDER-GAZETTE-LEI-02",
+      "title": "UK Find-a-Tender Contractors Joined to Companies House, Gazette and GLEIF GB LEIs",
+      "description": "Strictly capped 100-row sample (350 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-UK-TENDER-GAZETTE-LEI-02",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-uk-tender-gazette-lei-02"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25620683"
+        }
+      ]
     }
   ]
 }
