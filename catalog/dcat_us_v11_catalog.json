@@ -1180,6 +1180,44 @@
           "accessURL": "https://doi.org/10.5281/zenodo.25618504"
         }
       ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-CA-CER-PIPELINE-CHOKE-01",
+      "title": "Canada CER Pipeline Toll Schedules x GLEIF LEI Status (DD-CA-CER-PIPELINE-CHOKE-01)",
+      "description": "Strictly capped 100-row sample (500 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-CA-CER-PIPELINE-CHOKE-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-ca-cer-pipeline-choke-01"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25618999"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-DE-ZOLL-CUSTOMS-CLIFF-01",
+      "title": "Germany Zollamt Customs Hubs & PLZ Coverage x GLEIF LEI Lapsed/Retired Density (DD-DE-ZOLL-CUSTOMS-CLIFF-01)",
+      "description": "Strictly capped 100-row sample (500 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-DE-ZOLL-CUSTOMS-CLIFF-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-de-zoll-customs-cliff-01"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25619013"
+        }
+      ]
     }
   ]
 }
