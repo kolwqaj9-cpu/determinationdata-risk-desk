@@ -1104,6 +1104,44 @@
           "accessURL": "https://doi.org/10.5281/zenodo.25616795"
         }
       ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-038",
+      "title": "Supplier Payment Risk and Pension Cash Flow Stress (DD-OMEGA-AUTO-038)",
+      "description": "Strictly capped 100-row sample (4253 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-038",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-038-irs990-payer-vendor-contagion-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25617337"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-039",
+      "title": "Supplier Payment Risk and Pension Cash Flow Stress — M&A Escrow & Statutory Diligence Lens (DD-OMEGA-AUTO-039)",
+      "description": "Strictly capped 100-row sample (4253 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-039",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-039-lens-remediation-ma-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25617343"
+        }
+      ]
     }
   ]
 }
