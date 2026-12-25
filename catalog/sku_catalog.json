@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 12:55:46",
+  "updated_at": "2026-12-25 13:12:26",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -817,8 +817,8 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25619464",
       "zenodo_version_sync_pending": false,
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-us-carrier-poach-corridor-01",
       "sample_sha16": "68ccead3af3adf11"
     },
     {
@@ -843,8 +843,8 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25620662",
       "zenodo_version_sync_pending": false,
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-us-fda-maude-patent-cliff-01",
       "sample_sha16": "6bc598b52b5d1a07"
     },
     {
@@ -856,9 +856,35 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25620683",
       "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-uk-tender-gazette-lei-02",
+      "sample_sha16": "c6cd132262b3f9e3"
+    },
+    {
+      "sku": "DD-CL-SOVEREIGN-HEAVY-LEI-02",
+      "title": "Chile MMA RETC Hazardous Waste to GLEIF LEI Join",
+      "full_rows": 25,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-cl-sovereign-heavy-lei-02",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25620908",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-cl-sovereign-heavy-lei-02",
+      "sample_sha16": "2732d3b47af485ff"
+    },
+    {
+      "sku": "DD-NO-MARITIME-OPS-BRREG-LEI-03",
+      "title": "Norway Sodir Offshore Operators to GLEIF LEI Joi",
+      "full_rows": 300,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-no-maritime-ops-brreg-lei-03",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25620920",
+      "zenodo_version_sync_pending": false,
       "kaggle_ok": false,
       "kaggle_url": "",
-      "sample_sha16": "c6cd132262b3f9e3"
+      "sample_sha16": "694e7e40e0cbf400"
     }
   ]
 }
