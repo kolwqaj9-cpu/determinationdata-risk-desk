@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 08:33:50",
+  "updated_at": "2026-12-25 10:06:57",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -277,7 +277,7 @@
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587549",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-x2-ofac-marine-fedcontract",
-      "sample_sha16": "e1f35384b2492239"
+      "sample_sha16": "06b766f950afa98b"
     },
     {
       "sku": "DD-X2-BIS-DESTINATION-FEDTECH",
@@ -289,7 +289,7 @@
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587553",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-x2-bis-destination-fedtech",
-      "sample_sha16": "ff58c96d3c93af05",
+      "sample_sha16": "03664632cebd3a8d",
       "active": false,
       "retired": true,
       "retired_reason": "M1-I5 proxy join removed (city/country/NAICS); 0 entity-level hard-key matches"
@@ -304,7 +304,7 @@
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587569",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-x2-uflpa-tro-china-supply",
-      "sample_sha16": "0ce27b9df694b2ee",
+      "sample_sha16": "677837ecd9c468e8",
       "active": false,
       "retired": true,
       "retired_reason": "M1-I5 proxy join removed (city/country/NAICS); 0 entity-level hard-key matches"
@@ -319,7 +319,7 @@
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587588",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-x2-shadow-cluster-fedcontract",
-      "sample_sha16": "8c0428ee7317d102"
+      "sample_sha16": "b4f5ffac88491c96"
     },
     {
       "sku": "DD-NS-DEVICE510K-RECALL",
@@ -331,7 +331,7 @@
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587598",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-ns-device510k-recall",
-      "sample_sha16": "a878b61eb876e250"
+      "sample_sha16": "7bcb3f2b7760a6bb"
     },
     {
       "sku": "DD-NS-FR-DEBARMENT-CONTRACTS",
@@ -343,7 +343,7 @@
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587607",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-ns-fr-debarment-contracts",
-      "sample_sha16": "e39835aca5be5bdf"
+      "sample_sha16": "eab6e6861b4549ab"
     },
     {
       "sku": "DD-NS-DRUG-APPROVAL-RECALL",
@@ -355,7 +355,7 @@
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587619",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-ns-drug-approval-recall",
-      "sample_sha16": "fb41f70ea246b081"
+      "sample_sha16": "cc385baca4c26180"
     },
     {
       "sku": "DD-M3V01-P5-PRE-ENFORCEMENT-180D",
@@ -367,7 +367,7 @@
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587647",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-m3v01-p5-pre-enforcement-180d",
-      "sample_sha16": "8587b4a5864ef1bf"
+      "sample_sha16": "1cafafe327af785c"
     },
     {
       "sku": "DD-M3V02-CONTRACTOR-PRIOR-LATE-FILING-ESCALATIO",
@@ -379,7 +379,7 @@
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587653",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-m3v02-contractor-prior-late-filing-escalati",
-      "sample_sha16": "62b3e9d17e6a8e97"
+      "sample_sha16": "d24ac03137e15383"
     },
     {
       "sku": "DD-M3V03-P5-MULTITRACK-RING-CONTAGION",
@@ -391,7 +391,7 @@
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587669",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-m3v03-p5-multitrack-ring-contagion",
-      "sample_sha16": "0ff4c42c83ab390a"
+      "sample_sha16": "ce1d381900e669dd"
     },
     {
       "sku": "DD-M3V04-CONTRACTOR-SINGLE-SOURCE-DOWNSTREAM-PR",
@@ -403,7 +403,7 @@
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587677",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-m3v04-contractor-single-source-downstream-p",
-      "sample_sha16": "b350469e402398cb"
+      "sample_sha16": "c54d1122f6f751d6"
     },
     {
       "sku": "DD-M3V05-P5-UK-EMISSION-HAZARD-ISOMORPH",
@@ -415,7 +415,7 @@
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587684",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-m3v05-p5-uk-emission-hazard-isomorph",
-      "sample_sha16": "cd2324248949204a"
+      "sample_sha16": "0d8363e0a31a1851"
     },
     {
       "sku": "DD-M3V06-CONTRACTOR-UK-FILING-CONTROL-ISOMORPH",
@@ -427,7 +427,7 @@
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587709",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-m3v06-contractor-uk-filing-control-isomorph",
-      "sample_sha16": "db74201ed763d5de"
+      "sample_sha16": "ec9dce7f551a9575"
     },
     {
       "sku": "DD-M3V07-P5-OFFENSE-REVERSAL-PRIORITY",
@@ -439,7 +439,7 @@
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587717",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-m3v07-p5-offense-reversal-priority",
-      "sample_sha16": "64f47315587a4316"
+      "sample_sha16": "f33a05574e7324e7"
     },
     {
       "sku": "DD-M3V08-CONTRACTOR-BID-POACH-REVERSAL",
@@ -451,7 +451,7 @@
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25587722",
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/dd-m3v08-contractor-bid-poach-reversal",
-      "sample_sha16": "bc82ff0eccba710c"
+      "sample_sha16": "f2f965758430a02e"
     },
     {
       "sku": "DD-UK-NESO-TEC-INSOLVENCY",
@@ -464,7 +464,7 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-uk-neso-tec-insolvency",
-      "sample_sha16": "9494ac0f721d10d4"
+      "sample_sha16": "b47936a86e02f3ab"
     },
     {
       "sku": "DD-UK-FT-SUPPLIER-INSOLVENCY",
@@ -477,7 +477,7 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-uk-ft-supplier-insolvency",
-      "sample_sha16": "96c089773b209d91"
+      "sample_sha16": "8ce6d4b7521f4b05"
     },
     {
       "sku": "DD-OMEGA-AUTO-023",
@@ -725,9 +725,10 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25616795",
       "zenodo_version_sync_pending": false,
-      "kaggle_ok": false,
-      "kaggle_url": "",
-      "sample_sha16": "54ef80ffb8197d59"
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/island4-tro-serial-plaintiff-brands-uspto-class",
+      "sample_sha16": "54ef80ffb8197d59",
+      "d1_http": 200
     },
     {
       "sku": "DD-OMEGA-AUTO-038",
@@ -740,7 +741,7 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-038",
-      "sample_sha16": "069fc5655855e516"
+      "sample_sha16": "644c7e5228bf8d46"
     },
     {
       "sku": "DD-OMEGA-AUTO-039",
@@ -753,7 +754,33 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-039",
-      "sample_sha16": "5e6582e6a8da1950"
+      "sample_sha16": "80188c2cd489f888"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-040",
+      "title": "UK Company Dissolution and Liquidation Status Dataset (DD-OMEGA-AUTO-040)",
+      "full_rows": 1500,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-040-island-2-non-us-sovere-r1-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25618491",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-040",
+      "sample_sha16": "101b5cff66a14d0c"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-041",
+      "title": "UK Company Dissolution and Liquidation Status Dataset — M&A Escrow & Statutory Diligence Lens (DD-OMEGA-AUTO-041)",
+      "full_rows": 1500,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-041-lens-remediation-ma-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25618504",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-041",
+      "sample_sha16": "fbdf4fa24fd1a8b6"
     }
   ]
 }
