@@ -1408,6 +1408,63 @@
           "accessURL": "https://doi.org/10.5281/zenodo.25622662"
         }
       ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-PARENT-SHOCKWAVE-01",
+      "title": "Listed Parent & Sovereign Prime Shockwave x 1:3 Clean-Peer Substitution Pack",
+      "description": "Strictly capped 100-row sample (150 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-PARENT-SHOCKWAVE-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/parent-prime-shockwave-1to3-clean-peers"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25623322"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-UK-EA-ENFORCEMENT-MORTGAGE-LEI-01",
+      "title": "UK Environment Agency Corporate Permit and Enforcement Operators with Mortgage Charges and GLEIF LEIs",
+      "description": "Strictly capped 100-row sample (300 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-UK-EA-ENFORCEMENT-MORTGAGE-LEI-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-uk-ea-enforcement-mortgage-lei-01"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25623386"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-US-EPA-JUDICIAL-EXPOSURE-LEI-01",
+      "title": "US EPA Judicial and Administrative Enforcement Defendant Corporations with GLEIF Parent LEIs",
+      "description": "Strictly capped 100-row sample (300 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-US-EPA-JUDICIAL-EXPOSURE-LEI-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-us-epa-judicial-exposure-lei-01"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25623415"
+        }
+      ]
     }
   ]
 }
