@@ -1336,7 +1336,7 @@
     {
       "@type": "dcat:Dataset",
       "identifier": "DD-AU-RESOURCE-TENEMENT-LEI-01",
-      "title": "DD-AU-RESOURCE-TENEMENT-LEI-01: Australian Mining, Mineral & Energy Entities with Lapsed or Retired GLEIF AU LEI Status",
+      "title": "Australian Mining, Mineral & Energy Entities with Lapsed or Retired GLEIF AU LEI Status",
       "description": "Strictly capped 100-row sample (200 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-AU-RESOURCE-TENEMENT-LEI-01",
       "accessLevel": "public",
       "distribution": [
@@ -1355,7 +1355,7 @@
     {
       "@type": "dcat:Dataset",
       "identifier": "DD-US-SEC-EX21-FDA-RECALL-01",
-      "title": "DD-US-SEC-EX21-FDA-RECALL-01: SEC Exhibit 21 Subsidiaries Joined to FDA MAUDE & 2026 openFDA Recall Surveillance",
+      "title": "SEC Exhibit 21 Subsidiaries Joined to FDA MAUDE & 2026 openFDA Recall Surveillance",
       "description": "Strictly capped 100-row sample (237 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-US-SEC-EX21-FDA-RECALL-01",
       "accessLevel": "public",
       "distribution": [
@@ -1368,6 +1368,44 @@
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
           "accessURL": "https://doi.org/10.5281/zenodo.25621306"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-UK-HMRC-TARIFF-INSOLVENCY-01",
+      "title": "Lapsed GB LEI UK Trade Importers Screening List with Insolvency Watch Flags",
+      "description": "Strictly capped 100-row sample (250 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-UK-HMRC-TARIFF-INSOLVENCY-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-uk-hmrc-tariff-insolvency-01"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25622641"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-DE-PROCUREMENT-INSOLVENCY-LEI-02",
+      "title": "Lapsed DE LEI German Industrial Energy Logistics Counterparties with Customs Exposure",
+      "description": "Strictly capped 100-row sample (250 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-DE-PROCUREMENT-INSOLVENCY-LEI-02",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-de-procurement-insolvency-lei-02"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25622662"
         }
       ]
     }
