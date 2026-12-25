@@ -1,6 +1,6 @@
 # Cryptographic Pre-Event Proof Card — M5 Lead-Time Backtest & Prophet V3 Blind-Box Ledger
 
-> **Last Verified**: `2026-12-25 08:10:55` | **Public Exposed Salts**: `0` (verified across `1,543` offline 128-bit salts) | **Prophet V3 DOI**: https://doi.org/10.5281/zenodo.25605209
+> **Last Verified**: `2026-12-25 08:26:17` | **Public Exposed Salts**: `0` (verified across `1,543` offline 128-bit salts) | **Prophet V3 DOI**: https://doi.org/10.5281/zenodo.25605209
 > **Zero-Upload Pre-Check**: https://determinationdata.com/linter/?src=rss_forensic | **Interactive Radar**: https://kolwqaj9-cpu.github.io/determinationdata-risk-desk/radar.html
 
 | Verification Pillar | Verified Metric | Cryptographic Anchor | Scope & Methodology |
@@ -11,6 +11,6 @@
 
 ### Live Exact-Match RSS Enforcement Monitor
 
-> **Status**: `0` exact full-entity matches in the latest `2` official enforcement releases (checked `2026-12-25 08:10:55`, matcher `v2_strict_exact_entity_only`). Prefix/generic-word matching is permanently disabled to guarantee zero false positives.
+> **Status**: `0` exact full-entity matches in the latest `2` official enforcement releases (checked `2026-12-25 08:26:17`, matcher `v2_strict_exact_entity_only`). Prefix/generic-word matching is permanently disabled to guarantee zero false positives.
 
 *Objective aggregation and cryptographic timestamping of public statutory records. Not a consumer credit report (non-FCRA).*
