@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 11:18:13",
+  "updated_at": "2026-12-25 12:55:46",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -833,6 +833,32 @@
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-no-northsea-ma-cliff-02",
       "sample_sha16": "c1fdc2668c370732"
+    },
+    {
+      "sku": "DD-US-FDA-MAUDE-PATENT-CLIFF-01",
+      "title": "FDA MAUDE Injury Clusters Joined to Orange Book Patents and GLEIF US Parent LEIs",
+      "full_rows": 152,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-us-fda-maude-patent-cliff-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25620662",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "6bc598b52b5d1a07"
+    },
+    {
+      "sku": "DD-UK-TENDER-GAZETTE-LEI-02",
+      "title": "UK Find-a-Tender Contractors Joined to Companies House, Gazette and GLEIF GB LEIs",
+      "full_rows": 350,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-uk-tender-gazette-lei-02",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25620683",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "c6cd132262b3f9e3"
     }
   ]
 }
