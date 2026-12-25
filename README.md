@@ -1,3 +1,12 @@
+<!-- OMNI_SURFACE_V6_START -->
+> **Omni-Surface V6 — Institutional Quickstart (Zero Sales Calls, Zero Upload):**
+> - **Browser-Local Zero-Upload Batch Screener:** https://determinationdata.com/#blind-screener | **60s Forensic Demo:** https://youtu.be/3HX3Vne4cA4
+> - **1-Click Remote MCP (`Claude` / `Cursor`, 5 Tools):** `https://determinationdata.com/api/mcp`
+> - **M5 Empirical Odds (`4.28x` lift, `708` cases, median `76d` lead):** https://determinationdata.com/api/v1/empirical-odds
+> - **SSCG-55 Dual-Timestamp Replay Proof (OTS #980,846):** `curl -s https://determinationdata.com/api/v1/sscg/replay-certificate`
+> - **Self-Serve Red/Green P-Card SKUs:** [$149 Evaluation Slice](https://determinationdata.com/checkout/mor?sku=DD-LINTER-149&rail=card) | [$149 Safe-Harbor Clean Attestation](https://determinationdata.com/checkout/mor?sku=DD-SAFE-HARBOR-149&rail=card) | [$1,980 Workpaper + 1:3 Clean Peers](https://determinationdata.com/checkout/mor?sku=PS-01&rail=card) | [$1,980 Clean CapEx Whitelist (4,030)](https://determinationdata.com/checkout/mor?sku=DD-CLEAN-CAPEX-1980&rail=card)
+<!-- OMNI_SURFACE_V6_END -->
+
 # determinationdata-risk-desk — U.S. & Multinational Corporate Statutory Filing Clearinghouse (`SDK 0.6.2`)
 
 > **Start here — self-serve, zero sales calls, zero upload:**
