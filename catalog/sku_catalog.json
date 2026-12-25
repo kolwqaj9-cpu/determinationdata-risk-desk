@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 07:42:51",
+  "updated_at": "2026-12-25 08:33:50",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -728,6 +728,32 @@
       "kaggle_ok": false,
       "kaggle_url": "",
       "sample_sha16": "54ef80ffb8197d59"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-038",
+      "title": "Supplier Payment Risk and Pension Cash Flow Stress (DD-OMEGA-AUTO-038)",
+      "full_rows": 4253,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-038-irs990-payer-vendor-contagion-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25617337",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-038",
+      "sample_sha16": "069fc5655855e516"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-039",
+      "title": "Supplier Payment Risk and Pension Cash Flow Stress — M&A Escrow & Statutory Diligence Lens (DD-OMEGA-AUTO-039)",
+      "full_rows": 4253,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-039-lens-remediation-ma-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25617343",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-039",
+      "sample_sha16": "5e6582e6a8da1950"
     }
   ]
 }
