@@ -1,0 +1,27 @@
+{
+  "schema": "STRATA_OMNI_SURFACE_V6",
+  "mcp_endpoint": "https://determinationdata.com/api/mcp",
+  "mcp_tools": [
+    "blind_probe",
+    "unlock_statutory_evidence",
+    "statutory_screen_entities",
+    "sscg_replay_certificate",
+    "renewal_window_calendar"
+  ],
+  "youtube_60s_demo": "https://youtu.be/3HX3Vne4cA4",
+  "empirical_odds": {
+    "lift": "4.28x",
+    "cases": 708,
+    "median_lead_days": 76,
+    "url": "https://determinationdata.com/api/v1/empirical-odds"
+  },
+  "sscg_replay_cmd": "curl -s https://determinationdata.com/api/v1/sscg/replay-certificate",
+  "renewal_calendar_url": "https://determinationdata.com/api/v1/windows/renewal-calendar",
+  "browser_local_screener": "https://determinationdata.com/#blind-screener",
+  "skus": {
+    "DD-LINTER-149": "https://determinationdata.com/checkout/mor?sku=DD-LINTER-149&rail=card",
+    "PS-01": "https://determinationdata.com/checkout/mor?sku=PS-01&rail=card",
+    "DD-SAFE-HARBOR-149": "https://determinationdata.com/checkout/mor?sku=DD-SAFE-HARBOR-149&rail=card",
+    "DD-CLEAN-CAPEX-1980": "https://determinationdata.com/checkout/mor?sku=DD-CLEAN-CAPEX-1980&rail=card"
+  }
+}
