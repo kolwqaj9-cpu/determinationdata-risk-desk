@@ -1465,6 +1465,63 @@
           "accessURL": "https://doi.org/10.5281/zenodo.25623415"
         }
       ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-US-CARRIER-REVOCATION-CONTRACTOR-CONTAGION-01",
+      "title": "FMCSA Prior-Revocation Freight Carriers Linked to DOL Form 5500 and GLEIF LEIs",
+      "description": "Strictly capped 100-row sample (300 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-US-CARRIER-REVOCATION-CONTRACTOR-CONTAGION-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-us-carrier-revocation-contractor-contagion-01"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25624012"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-UK-GRID-MORTGAGE-INSOLVENCY-LEI-01",
+      "title": "UK NESO Transmission Queue Developers Linked to Companies House and GLEIF LEIs",
+      "description": "Strictly capped 100-row sample (300 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-UK-GRID-MORTGAGE-INSOLVENCY-LEI-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-uk-grid-mortgage-insolvency-lei-01"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25624070"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-UK-INSOLVENCY-CLIFF-PUBLIC-CONTRACTS-LEI-01",
+      "title": "UK Find a Tender Contractors Linked to Companies House Insolvency and GLEIF LEIs",
+      "description": "Strictly capped 100-row sample (300 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-UK-INSOLVENCY-CLIFF-PUBLIC-CONTRACTS-LEI-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-uk-insolvency-cliff-public-contracts-lei-01"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25624104"
+        }
+      ]
     }
   ]
 }
