@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 10:48:29",
+  "updated_at": "2026-12-25 11:18:13",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -807,6 +807,32 @@
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-de-zoll-customs-cliff-01",
       "sample_sha16": "5f7930ba5a27bd3c"
+    },
+    {
+      "sku": "DD-US-CARRIER-POACH-CORRIDOR-01",
+      "title": "US High-Risk Carrier Poach Corridor: FMCSA Out-of-Service to NAICS 484 Replacements",
+      "full_rows": 200,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-us-carrier-poach-corridor-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25619464",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "68ccead3af3adf11"
+    },
+    {
+      "sku": "DD-NO-NORTHSEA-MA-CLIFF-02",
+      "title": "Norway North Sea Licence Expiry and Decommissioning Cliff with BrReg and GLEIF LEI",
+      "full_rows": 500,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-no-northsea-ma-cliff-02",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25619471",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-no-northsea-ma-cliff-02",
+      "sample_sha16": "c1fdc2668c370732"
     }
   ]
 }
