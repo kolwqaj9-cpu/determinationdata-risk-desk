@@ -1218,6 +1218,44 @@
           "accessURL": "https://doi.org/10.5281/zenodo.25619013"
         }
       ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-US-CARRIER-POACH-CORRIDOR-01",
+      "title": "US High-Risk Carrier Poach Corridor: FMCSA Out-of-Service to NAICS 484 Replacements",
+      "description": "Strictly capped 100-row sample (200 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-US-CARRIER-POACH-CORRIDOR-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-us-carrier-poach-corridor-01"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25619464"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-NO-NORTHSEA-MA-CLIFF-02",
+      "title": "Norway North Sea Licence Expiry and Decommissioning Cliff with BrReg and GLEIF LEI",
+      "description": "Strictly capped 100-row sample (500 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-NO-NORTHSEA-MA-CLIFF-02",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-no-northsea-ma-cliff-02"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25619471"
+        }
+      ]
     }
   ]
 }
