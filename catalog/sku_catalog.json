@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 05:21:17",
+  "updated_at": "2026-12-26 06:00:25",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -246,7 +246,7 @@
       "sku": "DD-TRO-COUNSEL-02",
       "title": "US Federal IP/TRO Multi-Defendant Defense Counsel Docket & Brand Velocity Feed",
       "full_rows": 390,
-      "hf_ok": false,
+      "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/us-federal-ip-tro-defense-counsel-docket-intake-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25641353",
@@ -498,11 +498,11 @@
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/fda-maude-adverse-events-x-orange-book-mass-tort-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25595974",
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25641967",
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-island5-maude-tort-01",
-      "sample_sha16": "2811fe5a6dedc678"
+      "sample_sha16": "1914c0a8cec21ac0"
     },
     {
       "sku": "DD-ISLAND5-PHARMA-BD-02",
@@ -511,11 +511,11 @@
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/fda-orange-book-patent-cliff-x-maude-bd-sniper-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25615203",
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25641983",
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-island5-pharma-bd-02",
-      "sample_sha16": "26c4fd8bc97b5000"
+      "sample_sha16": "ed77475f65a3ffeb"
     },
     {
       "sku": "DD-OMEGA-AUTO-024",
