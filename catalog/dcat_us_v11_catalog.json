@@ -1294,6 +1294,44 @@
           "accessURL": "https://doi.org/10.5281/zenodo.25620683"
         }
       ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-CL-SOVEREIGN-HEAVY-LEI-02",
+      "title": "Chile MMA RETC Hazardous Waste to GLEIF LEI Join",
+      "description": "Strictly capped 100-row sample (25 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-CL-SOVEREIGN-HEAVY-LEI-02",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-cl-sovereign-heavy-lei-02"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25620908"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-NO-MARITIME-OPS-BRREG-LEI-03",
+      "title": "Norway Sodir Offshore Operators to GLEIF LEI Joi",
+      "description": "Strictly capped 100-row sample (300 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-NO-MARITIME-OPS-BRREG-LEI-03",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-no-maritime-ops-brreg-lei-03"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25620920"
+        }
+      ]
     }
   ]
 }
