@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 10:06:57",
+  "updated_at": "2026-12-25 10:48:29",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -781,6 +781,32 @@
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-041",
       "sample_sha16": "fbdf4fa24fd1a8b6"
+    },
+    {
+      "sku": "DD-CA-CER-PIPELINE-CHOKE-01",
+      "title": "Canada CER Pipeline Toll Schedules x GLEIF LEI Status (DD-CA-CER-PIPELINE-CHOKE-01)",
+      "full_rows": 500,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-ca-cer-pipeline-choke-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25618999",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-ca-cer-pipeline-choke-01",
+      "sample_sha16": "feaff488fa3d0b74"
+    },
+    {
+      "sku": "DD-DE-ZOLL-CUSTOMS-CLIFF-01",
+      "title": "Germany Zollamt Customs Hubs & PLZ Coverage x GLEIF LEI Lapsed/Retired Density (DD-DE-ZOLL-CUSTOMS-CLIFF-01)",
+      "full_rows": 500,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-de-zoll-customs-cliff-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25619013",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-de-zoll-customs-cliff-01",
+      "sample_sha16": "5f7930ba5a27bd3c"
     }
   ]
 }
