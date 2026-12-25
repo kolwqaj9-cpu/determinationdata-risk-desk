@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 14:51:24",
+  "updated_at": "2026-12-25 15:23:36",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -921,8 +921,8 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25622641",
       "zenodo_version_sync_pending": false,
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-uk-hmrc-tariff-insolvency-01",
       "sample_sha16": "404fab1f7a6fd020"
     },
     {
@@ -934,9 +934,48 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25622662",
       "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-de-procurement-insolvency-lei-02",
+      "sample_sha16": "79da34e4a9b7a09e"
+    },
+    {
+      "sku": "DD-PARENT-SHOCKWAVE-01",
+      "title": "Listed Parent & Sovereign Prime Shockwave x 1:3 Clean-Peer Substitution Pack",
+      "full_rows": 150,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/parent-prime-shockwave-1to3-clean-peers",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25623322",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-parent-shockwave-01",
+      "sample_sha16": "7451b60f8eec1c20"
+    },
+    {
+      "sku": "DD-UK-EA-ENFORCEMENT-MORTGAGE-LEI-01",
+      "title": "UK Environment Agency Corporate Permit and Enforcement Operators with Mortgage Charges and GLEIF LEIs",
+      "full_rows": 300,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-uk-ea-enforcement-mortgage-lei-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25623386",
+      "zenodo_version_sync_pending": false,
       "kaggle_ok": false,
       "kaggle_url": "",
-      "sample_sha16": "79da34e4a9b7a09e"
+      "sample_sha16": "e405837ccecdc19e"
+    },
+    {
+      "sku": "DD-US-EPA-JUDICIAL-EXPOSURE-LEI-01",
+      "title": "US EPA Judicial and Administrative Enforcement Defendant Corporations with GLEIF Parent LEIs",
+      "full_rows": 300,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-us-epa-judicial-exposure-lei-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25623415",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "8a15a42d87834423"
     }
   ]
 }
