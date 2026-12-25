@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 15:57:28",
+  "updated_at": "2026-12-26 05:21:17",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -232,28 +232,28 @@
     {
       "sku": "DD-TRO-FREEZE-01",
       "title": "US Federal Schedule-A IP/TRO Seller Escrow Freeze Early-Warning Radar",
-      "full_rows": 380,
+      "full_rows": 390,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/us-federal-schedule-a-tro-seller-freeze-shield-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25586215",
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25641350",
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-tro-freeze-01",
-      "sample_sha16": "3ce22fef33a31986"
+      "sample_sha16": "ef27b48ba7e25851"
     },
     {
       "sku": "DD-TRO-COUNSEL-02",
       "title": "US Federal IP/TRO Multi-Defendant Defense Counsel Docket & Brand Velocity Feed",
-      "full_rows": 380,
-      "hf_ok": true,
-      "hf_url": "https://huggingface.co/datasets/shjkv/dd-tro-counsel-02",
+      "full_rows": 390,
+      "hf_ok": false,
+      "hf_url": "https://huggingface.co/datasets/shjkv/us-federal-ip-tro-defense-counsel-docket-intake-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25614531",
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25641353",
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-tro-counsel-02",
-      "sample_sha16": "cb70f345c7f49f38"
+      "sample_sha16": "c0268054bab0221e"
     },
     {
       "sku": "DD-OMEGA-AUTO-021",
@@ -999,8 +999,8 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25624070",
       "zenodo_version_sync_pending": false,
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-uk-grid-mortgage-insolvency-lei-01",
       "sample_sha16": "2af12c34e7e602e1"
     },
     {
