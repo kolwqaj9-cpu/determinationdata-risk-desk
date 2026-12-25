@@ -1142,6 +1142,44 @@
           "accessURL": "https://doi.org/10.5281/zenodo.25617343"
         }
       ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-040",
+      "title": "UK Company Dissolution and Liquidation Status Dataset (DD-OMEGA-AUTO-040)",
+      "description": "Strictly capped 100-row sample (1500 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-040",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-040-island-2-non-us-sovere-r1-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25618491"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-041",
+      "title": "UK Company Dissolution and Liquidation Status Dataset — M&A Escrow & Statutory Diligence Lens (DD-OMEGA-AUTO-041)",
+      "description": "Strictly capped 100-row sample (1500 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-041",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-041-lens-remediation-ma-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25618504"
+        }
+      ]
     }
   ]
 }
