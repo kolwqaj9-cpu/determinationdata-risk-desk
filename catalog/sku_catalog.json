@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 15:23:36",
+  "updated_at": "2026-12-25 15:57:28",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -960,8 +960,8 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25623386",
       "zenodo_version_sync_pending": false,
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-uk-ea-enforcement-mortgage-lei-01",
       "sample_sha16": "e405837ccecdc19e"
     },
     {
@@ -973,9 +973,48 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25623415",
       "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-us-epa-judicial-exposure-lei-01",
+      "sample_sha16": "8a15a42d87834423"
+    },
+    {
+      "sku": "DD-US-CARRIER-REVOCATION-CONTRACTOR-CONTAGION-01",
+      "title": "FMCSA Prior-Revocation Freight Carriers Linked to DOL Form 5500 and GLEIF LEIs",
+      "full_rows": 300,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-us-carrier-revocation-contractor-contagion-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25624012",
+      "zenodo_version_sync_pending": false,
       "kaggle_ok": false,
       "kaggle_url": "",
-      "sample_sha16": "8a15a42d87834423"
+      "sample_sha16": "7e7b466a871d9563"
+    },
+    {
+      "sku": "DD-UK-GRID-MORTGAGE-INSOLVENCY-LEI-01",
+      "title": "UK NESO Transmission Queue Developers Linked to Companies House and GLEIF LEIs",
+      "full_rows": 300,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-uk-grid-mortgage-insolvency-lei-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25624070",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "2af12c34e7e602e1"
+    },
+    {
+      "sku": "DD-UK-INSOLVENCY-CLIFF-PUBLIC-CONTRACTS-LEI-01",
+      "title": "UK Find a Tender Contractors Linked to Companies House Insolvency and GLEIF LEIs",
+      "full_rows": 300,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-uk-insolvency-cliff-public-contracts-lei-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25624104",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "a6a1d9295c28e852"
     }
   ]
 }
