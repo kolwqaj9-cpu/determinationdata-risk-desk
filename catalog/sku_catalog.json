@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 13:44:22",
+  "updated_at": "2026-12-25 14:51:24",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -888,20 +888,20 @@
     },
     {
       "sku": "DD-AU-RESOURCE-TENEMENT-LEI-01",
-      "title": "DD-AU-RESOURCE-TENEMENT-LEI-01: Australian Mining, Mineral & Energy Entities with Lapsed or Retired GLEIF AU LEI Status",
+      "title": "Australian Mining, Mineral & Energy Entities with Lapsed or Retired GLEIF AU LEI Status",
       "full_rows": 200,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/dd-au-resource-tenement-lei-01",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25621239",
       "zenodo_version_sync_pending": false,
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-au-resource-tenement-lei-01",
       "sample_sha16": "40f9cfe7e902dd66"
     },
     {
       "sku": "DD-US-SEC-EX21-FDA-RECALL-01",
-      "title": "DD-US-SEC-EX21-FDA-RECALL-01: SEC Exhibit 21 Subsidiaries Joined to FDA MAUDE & 2026 openFDA Recall Surveillance",
+      "title": "SEC Exhibit 21 Subsidiaries Joined to FDA MAUDE & 2026 openFDA Recall Surveillance",
       "full_rows": 237,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/dd-us-sec-ex21-fda-recall-01",
@@ -911,6 +911,32 @@
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-us-sec-ex21-fda-recall-01",
       "sample_sha16": "f5b180043778e0f7"
+    },
+    {
+      "sku": "DD-UK-HMRC-TARIFF-INSOLVENCY-01",
+      "title": "Lapsed GB LEI UK Trade Importers Screening List with Insolvency Watch Flags",
+      "full_rows": 250,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-uk-hmrc-tariff-insolvency-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25622641",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "404fab1f7a6fd020"
+    },
+    {
+      "sku": "DD-DE-PROCUREMENT-INSOLVENCY-LEI-02",
+      "title": "Lapsed DE LEI German Industrial Energy Logistics Counterparties with Customs Exposure",
+      "full_rows": 250,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-de-procurement-insolvency-lei-02",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25622662",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "79da34e4a9b7a09e"
     }
   ]
 }
