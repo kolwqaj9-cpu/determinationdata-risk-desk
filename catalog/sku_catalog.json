@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 17:00:58",
+  "updated_at": "2026-12-26 20:04:13",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -1051,8 +1051,8 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25652246",
       "zenodo_version_sync_pending": false,
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-forced-seller-hard-assets-01",
       "sample_sha16": "ea593834a0cad3a5"
     },
     {
@@ -1064,9 +1064,74 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25652311",
       "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-statutory-bid-disqualify-01",
+      "sample_sha16": "2a4ded4f3a2eb020"
+    },
+    {
+      "sku": "DD-OMEGA5-SUPPLY-3HOP-01",
+      "title": "Three-Hop Cross-Agency Supply Chain Statutory Contagion Graph",
+      "full_rows": 500,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-omega5-supply-3hop-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25655920",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega5-supply-3hop-01",
+      "sample_sha16": "7da6402d3cf94369"
+    },
+    {
+      "sku": "DD-OMEGA5-SOVEREIGN-PSC-3HOP-01",
+      "title": "Sovereign Beneficial Ownership & Cross-Border Statutory Contagion Chains",
+      "full_rows": 350,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-omega5-sovereign-psc-3hop-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25655975",
+      "zenodo_version_sync_pending": false,
       "kaggle_ok": false,
       "kaggle_url": "",
-      "sample_sha16": "2a4ded4f3a2eb020"
+      "sample_sha16": "a1630b3c6273052f"
+    },
+    {
+      "sku": "DD-OMEGA5-TRO-LIEN-CREDIT-3HOP-01",
+      "title": "Federal TRO Docket, Tax Lien & Commercial Credit Contagion Graph",
+      "full_rows": 399,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-omega5-tro-lien-credit-3hop-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25656036",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "1a3a54ae91075114"
+    },
+    {
+      "sku": "DD-US-NY-TAX-WARRANT-CONTAGION-01",
+      "title": "New York Corporate Tax Warrant & Federal Benefit/LEI Contagion Ledger",
+      "full_rows": 482,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-us-ny-tax-warrant-contagion-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25656116",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "78097a81556b9a5c"
+    },
+    {
+      "sku": "DD-GLOBAL-OFAC-OFSI-IMO-VESSEL-01",
+      "title": "Trilateral OFAC, UK OFSI & Canada SEMA Sanctioned Vessel & Corporate Crosswalk",
+      "full_rows": 556,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-global-ofac-ofsi-imo-vessel-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25656187",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "7c8ae3777c95770b"
     }
   ]
 }
