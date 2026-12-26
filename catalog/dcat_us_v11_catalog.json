@@ -1598,6 +1598,101 @@
           "accessURL": "https://doi.org/10.5281/zenodo.25652311"
         }
       ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA5-SUPPLY-3HOP-01",
+      "title": "Three-Hop Cross-Agency Supply Chain Statutory Contagion Graph",
+      "description": "Strictly capped 100-row sample (500 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA5-SUPPLY-3HOP-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-omega5-supply-3hop-01"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25655920"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA5-SOVEREIGN-PSC-3HOP-01",
+      "title": "Sovereign Beneficial Ownership & Cross-Border Statutory Contagion Chains",
+      "description": "Strictly capped 100-row sample (350 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA5-SOVEREIGN-PSC-3HOP-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-omega5-sovereign-psc-3hop-01"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25655975"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA5-TRO-LIEN-CREDIT-3HOP-01",
+      "title": "Federal TRO Docket, Tax Lien & Commercial Credit Contagion Graph",
+      "description": "Strictly capped 100-row sample (399 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA5-TRO-LIEN-CREDIT-3HOP-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-omega5-tro-lien-credit-3hop-01"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25656036"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-US-NY-TAX-WARRANT-CONTAGION-01",
+      "title": "New York Corporate Tax Warrant & Federal Benefit/LEI Contagion Ledger",
+      "description": "Strictly capped 100-row sample (482 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-US-NY-TAX-WARRANT-CONTAGION-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-us-ny-tax-warrant-contagion-01"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25656116"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-GLOBAL-OFAC-OFSI-IMO-VESSEL-01",
+      "title": "Trilateral OFAC, UK OFSI & Canada SEMA Sanctioned Vessel & Corporate Crosswalk",
+      "description": "Strictly capped 100-row sample (556 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-OFAC-OFSI-IMO-VESSEL-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-global-ofac-ofsi-imo-vessel-01"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25656187"
+        }
+      ]
     }
   ]
 }
