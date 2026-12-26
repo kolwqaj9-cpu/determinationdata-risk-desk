@@ -1526,7 +1526,7 @@
     {
       "@type": "dcat:Dataset",
       "identifier": "DD-OMEGA-AUTO-042",
-      "title": "Chile Entity Registry Records by State and CIIU4 Classification, Including Record Metrics and Risk S (DD-OMEGA-AUTO-042)",
+      "title": "Chile Sovereign Entity Risk Scores by State and CIIU-4 Classification",
       "description": "Strictly capped 100-row sample (738 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-042",
       "accessLevel": "public",
       "distribution": [
@@ -1545,7 +1545,7 @@
     {
       "@type": "dcat:Dataset",
       "identifier": "DD-OMEGA-AUTO-043",
-      "title": "Chile Entity Registry Records by State and CIIU4 Classification, Including Record Metrics and Risk S — Competitor Poaching & Backup Switch Lens (DD-OMEGA-AUTO-043)",
+      "title": "Chile Sovereign Entity Risk Scores by CIIU-4 — Competitor Poaching Lens",
       "description": "Strictly capped 100-row sample (738 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-043",
       "accessLevel": "public",
       "distribution": [
@@ -1558,6 +1558,44 @@
           "@type": "dcat:Distribution",
           "mediaType": "text/html",
           "accessURL": "https://doi.org/10.5281/zenodo.25644207"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-FORCED-SELLER-HARD-ASSETS-01",
+      "title": "Distressed Hard-Asset Forced-Seller Map: Grid MW & Offshore Licenses",
+      "description": "Strictly capped 100-row sample (300 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-FORCED-SELLER-HARD-ASSETS-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-forced-seller-hard-assets-01"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25652246"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-STATUTORY-BID-DISQUALIFICATION-01",
+      "title": "Active Public Contractors with Disqualification Triggers & 1:3 Clean Peers",
+      "description": "Strictly capped 100-row sample (300 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-STATUTORY-BID-DISQUALIFICATION-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-statutory-bid-disqualification-01"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25652311"
         }
       ]
     }
