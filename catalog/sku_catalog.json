@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 20:41:58",
+  "updated_at": "2026-12-27 05:20:26",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -233,6 +233,8 @@
       "sku": "DD-TRO-FREEZE-01",
       "title": "US Federal Schedule-A IP/TRO Seller Escrow Freeze Early-Warning Radar",
       "full_rows": 390,
+      "d1_http": 200,
+      "d1_ok": true,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/us-federal-schedule-a-tro-seller-freeze-shield-sample",
       "zenodo_ok": true,
@@ -246,6 +248,8 @@
       "sku": "DD-TRO-COUNSEL-02",
       "title": "US Federal IP/TRO Multi-Defendant Defense Counsel Docket & Brand Velocity Feed",
       "full_rows": 390,
+      "d1_http": 200,
+      "d1_ok": true,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/us-federal-ip-tro-defense-counsel-docket-intake-sample",
       "zenodo_ok": true,
@@ -1154,8 +1158,8 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25656729",
       "zenodo_version_sync_pending": false,
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-au-wa-mining-tenement-01",
       "sample_sha16": "3a934c1c442e4ef7"
     },
     {
@@ -1169,8 +1173,8 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25656786",
       "zenodo_version_sync_pending": false,
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-us-orphan-well-spill-01",
       "sample_sha16": "d530cf97e34dd1e6"
     },
     {
@@ -1184,8 +1188,8 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25656813",
       "zenodo_version_sync_pending": false,
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-us-ust-superfund-parcel-01",
       "sample_sha16": "c1cbdc052ccc6799"
     },
     {
@@ -1199,8 +1203,8 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25656876",
       "zenodo_version_sync_pending": false,
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-fr-inpi-bodacc-insolvency-01",
       "sample_sha16": "7eda92ff420450e5"
     },
     {
@@ -1214,8 +1218,8 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25656940",
       "zenodo_version_sync_pending": false,
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-us-txdot-bid-surety-01",
       "sample_sha16": "89b8459d2a3d2acf"
     }
   ]
