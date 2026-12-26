@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 20:14:21",
+  "updated_at": "2026-12-26 20:41:58",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -1079,7 +1079,9 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega5-supply-3hop-01",
-      "sample_sha16": "7da6402d3cf94369"
+      "sample_sha16": "7da6402d3cf94369",
+      "d1_http": 200,
+      "d1_ok": true
     },
     {
       "sku": "DD-OMEGA5-SOVEREIGN-PSC-3HOP-01",
@@ -1092,7 +1094,9 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": false,
       "kaggle_url": "",
-      "sample_sha16": "a1630b3c6273052f"
+      "sample_sha16": "a1630b3c6273052f",
+      "d1_http": 200,
+      "d1_ok": true
     },
     {
       "sku": "DD-OMEGA5-TRO-LIEN-CREDIT-3HOP-01",
@@ -1105,7 +1109,9 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": false,
       "kaggle_url": "",
-      "sample_sha16": "1a3a54ae91075114"
+      "sample_sha16": "1a3a54ae91075114",
+      "d1_http": 200,
+      "d1_ok": true
     },
     {
       "sku": "DD-US-NY-TAX-WARRANT-CONTAGION-01",
@@ -1118,7 +1124,9 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": false,
       "kaggle_url": "",
-      "sample_sha16": "78097a81556b9a5c"
+      "sample_sha16": "78097a81556b9a5c",
+      "d1_http": 200,
+      "d1_ok": true
     },
     {
       "sku": "DD-GLOBAL-OFAC-OFSI-IMO-VESSEL-01",
@@ -1131,7 +1139,84 @@
       "zenodo_version_sync_pending": false,
       "kaggle_ok": false,
       "kaggle_url": "",
-      "sample_sha16": "7c8ae3777c95770b"
+      "sample_sha16": "7c8ae3777c95770b",
+      "d1_http": 200,
+      "d1_ok": true
+    },
+    {
+      "sku": "DD-AU-WA-MINING-TENEMENT-CLIFF-01",
+      "title": "Western Australia Mining Tenement Expiry Cliff & GLEIF Crosswalk",
+      "full_rows": 500,
+      "d1_http": 200,
+      "d1_ok": true,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-au-wa-mining-tenement-cliff-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25656729",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "3a934c1c442e4ef7"
+    },
+    {
+      "sku": "DD-US-ORPHAN-WELL-SPILL-LIABILITY-01",
+      "title": "US Orphaned Well Clusters & Texas TCEQ Environmental Spill Liability Ledger",
+      "full_rows": 500,
+      "d1_http": 200,
+      "d1_ok": true,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-us-orphan-well-spill-liability-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25656786",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "d530cf97e34dd1e6"
+    },
+    {
+      "sku": "DD-US-INDUSTRIAL-PARCEL-UST-SUPERFUND-01",
+      "title": "Industrial Underground Storage Tank, PA eFACTS & EPA Superfund Site Ledger",
+      "full_rows": 500,
+      "d1_http": 200,
+      "d1_ok": true,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-us-industrial-parcel-ust-superfund-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25656813",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "c1cbdc052ccc6799"
+    },
+    {
+      "sku": "DD-FR-INPI-FINANCE-BODACC-INSOLVENCY-01",
+      "title": "France INPI Solvency Ratios, BODACC Judicial Insolvency & GLEIF SIREN Ledger",
+      "full_rows": 450,
+      "d1_http": 200,
+      "d1_ok": true,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-fr-inpi-finance-bodacc-insolvency-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25656876",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "7eda92ff420450e5"
+    },
+    {
+      "sku": "DD-US-TXDOT-BID-SURETY-DISQUALIFICATION-01",
+      "title": "Texas DOT Highway Bid Tabulations, Regulatory Risk & 1:3 Clean Peer Matrix",
+      "full_rows": 346,
+      "d1_http": 200,
+      "d1_ok": true,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-us-txdot-bid-surety-disqualification-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25656940",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "89b8459d2a3d2acf"
     }
   ]
 }
