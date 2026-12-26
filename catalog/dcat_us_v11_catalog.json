@@ -1522,6 +1522,44 @@
           "accessURL": "https://doi.org/10.5281/zenodo.25624104"
         }
       ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-042",
+      "title": "Chile Entity Registry Records by State and CIIU4 Classification, Including Record Metrics and Risk S (DD-OMEGA-AUTO-042)",
+      "description": "Strictly capped 100-row sample (738 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-042",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-042-island-2-non-us-sovere-r1-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25644195"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-OMEGA-AUTO-043",
+      "title": "Chile Entity Registry Records by State and CIIU4 Classification, Including Record Metrics and Risk S — Competitor Poaching & Backup Switch Lens (DD-OMEGA-AUTO-043)",
+      "description": "Strictly capped 100-row sample (738 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-OMEGA-AUTO-043",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/omega-auto-043-lens-poaching-sample"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25644207"
+        }
+      ]
     }
   ]
 }
