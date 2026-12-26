@@ -109,3 +109,8 @@ print(df)
 - [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/notebooks/strata-uk-tender-gazette-insolvency-showcase.ipynb) **UK Public Framework Contractors x Gazette & GLEIF LEI** (`DD-UK-TENDER-GAZETTE-LEI-02`)
 - [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/notebooks/strata-us-schedule-a-tro-velocity-showcase.ipynb) **US Federal Schedule-A TRO Serial Plaintiff Velocity** (`DD-TRO-SERIAL-BRANDS-03`)
 - [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/notebooks/strata-us-issuers-pit-surveillance-showcase.ipynb) **US 237 Public Issuers Point-in-Time Statutory Risk** (`PS-01`)
+
+## Offline Python Risk Linter (`statutory-risk-linter` Wheel)
+- **Direct Wheel Download (`v0.2.20261225`):** [https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/releases/download/v0.2.20261225/statutory_risk_linter-0.1.0-py3-none-any.whl](https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/releases/download/v0.2.20261225/statutory_risk_linter-0.1.0-py3-none-any.whl)
+- **Install:** `pip install https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/releases/download/v0.2.20261225/statutory_risk_linter-0.1.0-py3-none-any.whl`
+- **Zero-Plaintext Local ERP Screening:** Pairs directly with [`strata_omni_radar_hash_index.parquet`](https://determinationdata.com/samples/strata_omni_radar_hash_index.parquet) and the remote MCP tollbooth (`https://determinationdata.com/api/mcp`).
