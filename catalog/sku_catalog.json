@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 09:02:57",
+  "updated_at": "2026-12-26 17:00:58",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -986,8 +986,8 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25624012",
       "zenodo_version_sync_pending": false,
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-us-carrier-revocation-lei-01",
       "sample_sha16": "7e7b466a871d9563"
     },
     {
@@ -1012,13 +1012,13 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25624104",
       "zenodo_version_sync_pending": false,
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-uk-insolvency-contracts-lei-01",
       "sample_sha16": "a6a1d9295c28e852"
     },
     {
       "sku": "DD-OMEGA-AUTO-042",
-      "title": "Chile Entity Registry Records by State and CIIU4 Classification, Including Record Metrics and Risk S (DD-OMEGA-AUTO-042)",
+      "title": "Chile Sovereign Entity Risk Scores by State and CIIU-4 Classification",
       "full_rows": 738,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-042-island-2-non-us-sovere-r1-sample",
@@ -1031,7 +1031,7 @@
     },
     {
       "sku": "DD-OMEGA-AUTO-043",
-      "title": "Chile Entity Registry Records by State and CIIU4 Classification, Including Record Metrics and Risk S — Competitor Poaching & Backup Switch Lens (DD-OMEGA-AUTO-043)",
+      "title": "Chile Sovereign Entity Risk Scores by CIIU-4 — Competitor Poaching Lens",
       "full_rows": 738,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-043-lens-poaching-sample",
@@ -1041,6 +1041,32 @@
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-043",
       "sample_sha16": "677d1a4fb5079270"
+    },
+    {
+      "sku": "DD-FORCED-SELLER-HARD-ASSETS-01",
+      "title": "Distressed Hard-Asset Forced-Seller Map: Grid MW & Offshore Licenses",
+      "full_rows": 300,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-forced-seller-hard-assets-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25652246",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "ea593834a0cad3a5"
+    },
+    {
+      "sku": "DD-STATUTORY-BID-DISQUALIFICATION-01",
+      "title": "Active Public Contractors with Disqualification Triggers & 1:3 Clean Peers",
+      "full_rows": 300,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-statutory-bid-disqualification-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25652311",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "2a4ded4f3a2eb020"
     }
   ]
 }
