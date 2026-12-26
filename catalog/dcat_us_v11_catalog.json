@@ -1693,6 +1693,101 @@
           "accessURL": "https://doi.org/10.5281/zenodo.25656399"
         }
       ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-AU-WA-MINING-TENEMENT-CLIFF-01",
+      "title": "Western Australia Mining Tenement Expiry Cliff & GLEIF Crosswalk",
+      "description": "Strictly capped 100-row sample (500 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-AU-WA-MINING-TENEMENT-CLIFF-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-au-wa-mining-tenement-cliff-01"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25656729"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-US-ORPHAN-WELL-SPILL-LIABILITY-01",
+      "title": "US Orphaned Well Clusters & Texas TCEQ Environmental Spill Liability Ledger",
+      "description": "Strictly capped 100-row sample (500 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-US-ORPHAN-WELL-SPILL-LIABILITY-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-us-orphan-well-spill-liability-01"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25656786"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-US-INDUSTRIAL-PARCEL-UST-SUPERFUND-01",
+      "title": "Industrial Underground Storage Tank, PA eFACTS & EPA Superfund Site Ledger",
+      "description": "Strictly capped 100-row sample (500 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-US-INDUSTRIAL-PARCEL-UST-SUPERFUND-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-us-industrial-parcel-ust-superfund-01"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25656813"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-FR-INPI-FINANCE-BODACC-INSOLVENCY-01",
+      "title": "France INPI Solvency Ratios, BODACC Judicial Insolvency & GLEIF SIREN Ledger",
+      "description": "Strictly capped 100-row sample (450 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-FR-INPI-FINANCE-BODACC-INSOLVENCY-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-fr-inpi-finance-bodacc-insolvency-01"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25656876"
+        }
+      ]
+    },
+    {
+      "@type": "dcat:Dataset",
+      "identifier": "DD-US-TXDOT-BID-SURETY-DISQUALIFICATION-01",
+      "title": "Texas DOT Highway Bid Tabulations, Regulatory Risk & 1:3 Clean Peer Matrix",
+      "description": "Strictly capped 100-row sample (346 entities full). Checkout: https://determinationdata.com/checkout/mor?sku=DD-US-TXDOT-BID-SURETY-DISQUALIFICATION-01",
+      "accessLevel": "public",
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "application/vnd.apache.parquet",
+          "downloadURL": "https://huggingface.co/datasets/shjkv/dd-us-txdot-bid-surety-disqualification-01"
+        },
+        {
+          "@type": "dcat:Distribution",
+          "mediaType": "text/html",
+          "accessURL": "https://doi.org/10.5281/zenodo.25656940"
+        }
+      ]
     }
   ]
 }
