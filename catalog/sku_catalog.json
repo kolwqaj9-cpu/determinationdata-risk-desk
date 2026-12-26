@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 05:20:26",
+  "updated_at": "2026-12-27 06:04:11",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -499,27 +499,31 @@
       "sku": "DD-ISLAND5-MAUDE-TORT-01",
       "title": "US FDA MAUDE Device Adverse Events x Orange Book Applicant Surveillance Feed",
       "full_rows": 152,
+      "d1_http": 200,
+      "d1_ok": true,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/fda-maude-adverse-events-x-orange-book-mass-tort-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25641967",
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25669259",
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-island5-maude-tort-01",
-      "sample_sha16": "1914c0a8cec21ac0"
+      "sample_sha16": "6211676b8a362ccf"
     },
     {
       "sku": "DD-ISLAND5-PHARMA-BD-02",
       "title": "US FDA Orange Book Patent & Exclusivity Cliff x MAUDE Device Burden BD Sniper",
       "full_rows": 147,
+      "d1_http": 200,
+      "d1_ok": true,
       "hf_ok": true,
       "hf_url": "https://huggingface.co/datasets/shjkv/fda-orange-book-patent-cliff-x-maude-bd-sniper-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25641983",
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25669276",
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-island5-pharma-bd-02",
-      "sample_sha16": "ed77475f65a3ffeb"
+      "sample_sha16": "8ac13aeaa06a0dd6"
     },
     {
       "sku": "DD-OMEGA-AUTO-024",
