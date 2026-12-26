@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 06:00:25",
+  "updated_at": "2026-12-26 09:02:57",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -1015,6 +1015,32 @@
       "kaggle_ok": false,
       "kaggle_url": "",
       "sample_sha16": "a6a1d9295c28e852"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-042",
+      "title": "Chile Entity Registry Records by State and CIIU4 Classification, Including Record Metrics and Risk S (DD-OMEGA-AUTO-042)",
+      "full_rows": 738,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-042-island-2-non-us-sovere-r1-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25644195",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-042",
+      "sample_sha16": "0af24c953afabbb5"
+    },
+    {
+      "sku": "DD-OMEGA-AUTO-043",
+      "title": "Chile Entity Registry Records by State and CIIU4 Classification, Including Record Metrics and Risk S — Competitor Poaching & Backup Switch Lens (DD-OMEGA-AUTO-043)",
+      "full_rows": 738,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/omega-auto-043-lens-poaching-sample",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25644207",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-omega-auto-043",
+      "sample_sha16": "677d1a4fb5079270"
     }
   ]
 }
