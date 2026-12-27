@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 08:12:39",
+  "updated_at": "2026-12-28 05:20:45",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -232,7 +232,7 @@
     {
       "sku": "DD-TRO-FREEZE-01",
       "title": "US Federal Schedule-A IP/TRO Seller Escrow Freeze Early-Warning Radar",
-      "full_rows": 390,
+      "full_rows": 393,
       "d1_http": 200,
       "d1_ok": true,
       "hf_ok": true,
@@ -247,7 +247,7 @@
     {
       "sku": "DD-TRO-COUNSEL-02",
       "title": "US Federal IP/TRO Multi-Defendant Defense Counsel Docket & Brand Velocity Feed",
-      "full_rows": 390,
+      "full_rows": 393,
       "d1_http": 200,
       "d1_ok": true,
       "hf_ok": true,
@@ -1237,8 +1237,8 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25671455",
       "zenodo_version_sync_pending": false,
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-fr-liquidation-capex-01",
       "sample_sha16": "08bb1325038df26b"
     },
     {
@@ -1252,8 +1252,8 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25671531",
       "zenodo_version_sync_pending": false,
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-global-privilege-hazard-01",
       "sample_sha16": "159c9e3850034ba0"
     },
     {
@@ -1267,8 +1267,8 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25671536",
       "zenodo_version_sync_pending": false,
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-global-3mine-contagion-01",
       "sample_sha16": "1f3dc3769422ad86"
     },
     {
@@ -1282,8 +1282,8 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25671590",
       "zenodo_version_sync_pending": false,
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-ca-energy-well-lei-01",
       "sample_sha16": "bf454218221bd591"
     },
     {
@@ -1297,8 +1297,8 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25671610",
       "zenodo_version_sync_pending": false,
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-eu-pharma-shortage-mah-01",
       "sample_sha16": "c3f714e52c6f221a"
     },
     {
@@ -1312,8 +1312,8 @@
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25671631",
       "zenodo_version_sync_pending": false,
-      "kaggle_ok": false,
-      "kaggle_url": "",
+      "kaggle_ok": true,
+      "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-sovereign-debarment-100",
       "sample_sha16": "a388d5826f756125"
     }
   ]
