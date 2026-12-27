@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 06:04:11",
+  "updated_at": "2026-12-27 08:12:39",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -1225,6 +1225,96 @@
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-us-txdot-bid-surety-01",
       "sample_sha16": "89b8459d2a3d2acf"
+    },
+    {
+      "sku": "DD-FR-LIQUIDATION-INDUSTRIAL-CAPEX-01",
+      "title": "France Judicial Liquidation Industrial CapEx & INPI SIREN Asset Ledger",
+      "full_rows": 450,
+      "d1_http": 200,
+      "d1_ok": true,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-fr-liquidation-industrial-capex-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25671455",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "08bb1325038df26b"
+    },
+    {
+      "sku": "DD-GLOBAL-PRIVILEGE-VS-HAZARD-01",
+      "title": "Global Government Privilege Holders with Concurrent Statutory Hazards",
+      "full_rows": 600,
+      "d1_http": 200,
+      "d1_ok": true,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-global-privilege-vs-hazard-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25671531",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "159c9e3850034ba0"
+    },
+    {
+      "sku": "DD-GLOBAL-3MINE-EXPOSURE-CONTAGION-01",
+      "title": "Global Tri-Mine Hard-Collision Corporate Contagion & Dollar Exposure Ledger",
+      "full_rows": 600,
+      "d1_http": 200,
+      "d1_ok": true,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-global-3mine-exposure-contagion-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25671536",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "1f3dc3769422ad86"
+    },
+    {
+      "sku": "DD-CA-ENERGY-WELL-ENFORCEMENT-LEI-01",
+      "title": "Canada Energy Pipeline, Oil & Gas Tenure & GLEIF LEI Compliance Ledger",
+      "full_rows": 450,
+      "d1_http": 200,
+      "d1_ok": true,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-ca-energy-well-enforcement-lei-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25671590",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "bf454218221bd591"
+    },
+    {
+      "sku": "DD-EU-PHARMA-SHORTAGE-MAH-LEI-01",
+      "title": "European & Global Pharma MAH Drug Supply Compliance & GLEIF Parent Ledger",
+      "full_rows": 450,
+      "d1_http": 200,
+      "d1_ok": true,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-eu-pharma-shortage-mah-lei-01",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25671610",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "c3f714e52c6f221a"
+    },
+    {
+      "sku": "DD-SOVEREIGN-PROCUREMENT-DEBARMENT-100",
+      "title": "Sovereign Procurement Debarment, Sanctions & 1:3 Clean Peer Replacement Matrix",
+      "full_rows": 515,
+      "d1_http": 200,
+      "d1_ok": true,
+      "hf_ok": true,
+      "hf_url": "https://huggingface.co/datasets/shjkv/dd-sovereign-procurement-debarment-100",
+      "zenodo_ok": true,
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25671631",
+      "zenodo_version_sync_pending": false,
+      "kaggle_ok": false,
+      "kaggle_url": "",
+      "sample_sha16": "a388d5826f756125"
     }
   ]
 }
