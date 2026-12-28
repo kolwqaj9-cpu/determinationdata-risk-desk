@@ -1,8 +1,8 @@
 {
   "$schema": "https://determinationdata.com/schemas/mcp-manifest-v1.json",
   "name": "determination-data-statutory-desk",
-  "title": "Determination Data \u2014 Zero-Upload Bloom & HTTP-402 Metered Statutory Desk",
-  "version": "2.4.0",
+  "title": "Determination Data — Zero-Upload Bloom & HTTP-402 Metered Statutory Desk",
+  "version": "2.5.0",
   "protocol": "mcp",
   "transport": "streamable-http",
   "url": "https://determinationdata.com/api/mcp",
@@ -29,6 +29,12 @@
         "required": [
           "tokens"
         ]
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
       }
     },
     {
@@ -50,7 +56,16 @@
         "required": [
           "entity_hash"
         ]
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
       }
     }
-  ]
+  ],
+  "homepage": "https://determinationdata.com",
+  "repository": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk",
+  "icon": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/assets/icon.svg"
 }
