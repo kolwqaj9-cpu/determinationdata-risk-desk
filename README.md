@@ -7,7 +7,7 @@
 > - **Self-Serve Red/Green P-Card SKUs:** [$149 Evaluation Slice](https://determinationdata.com/checkout/mor?sku=DD-LINTER-149&rail=card) | [$149 Safe-Harbor Clean Attestation](https://determinationdata.com/checkout/mor?sku=DD-SAFE-HARBOR-149&rail=card) | [$1,980 Workpaper + 1:3 Clean Peers](https://determinationdata.com/checkout/mor?sku=PS-01&rail=card) | [$1,980 Clean CapEx Whitelist (4,030)](https://determinationdata.com/checkout/mor?sku=DD-CLEAN-CAPEX-1980&rail=card)
 <!-- OMNI_SURFACE_V6_END -->
 
-# determinationdata-risk-desk — U.S. & Multinational Corporate Statutory Filing Clearinghouse (`SDK 0.6.2`)
+# determinationdata-risk-desk — U.S. & Multinational Corporate Statutory Filing Clearinghouse (`SDK 0.7.0`)
 
 > **Start here — self-serve, zero sales calls, zero upload:**
 > - **Free zero-upload hash pre-check:** https://determinationdata.com/linter/ (hash your counterparty list locally; see hit count and batch lock before paying)
@@ -42,7 +42,7 @@
 
 ---
 
-## Agent, MCP & Cloud Data-Warehouse Surfaces (`V2.0` · `SDK 0.6.2`)
+## Agent, MCP & Cloud Data-Warehouse Surfaces (`V2.0` · `SDK 0.7.0`)
 
 | Surface | Live Endpoint | Notes |
 | :--- | :--- | :--- |
@@ -76,6 +76,23 @@ print(df)
 # 2) Corporate 3-unit live API trial (corporate/law-firm/fund work domain; 100% async, zero sales calls)
 # trial = apply_corporate_trial("analyst@yourfirm.com", company="Your Firm LP", tier="OMEGA_SLICE_1980")
 ```
+
+### Quickstart: Docker (lightweight MCP stdio container, 0.7.0)
+
+```bash
+docker build -t determinationdata-risk-desk:0.7.0 .
+docker run --rm -i determinationdata-risk-desk:0.7.0          # MCP stdio (initialize / tools/list / tools/call)
+docker run --rm determinationdata-risk-desk:0.7.0 python scripts/mcp_selfcheck.py
+```
+
+### Free-Tier Statutory Metadata on Every Hit (0.7.0)
+
+Screening hits (`lookup_entity`, `entities_by_state`, `blind_probe`, `screen_supplier_list`,
+`local_bloom_blind_probe`) now return `hit_count` plus `free_statutory_metadata`:
+`jurisdictions`, `risk_categories`, `statutory_record_year_range` (2019–2024) and
+`examples_plaintext` (10 real non-natural-person organisations from public statutory filings, also
+mirrored in `statutory-desk/data/sd_free_metadata_10_examples.json`). Multi-hop controller
+penetration, same-address shell clustering and the full offline DuckDB/XLSX dossier remain paid.
 
 ### Quickstart: Claude Desktop / Cursor / Windsurf MCP Config
 

@@ -104,6 +104,23 @@ Compiled exclusively from public statutory filings: Form 990, Form 5500 and its 
 
 Statutory Data Desk, publications SD-01, SD-02 and SD-03. Strata Data LLC, 2026. https://determinationdata.com/statutory-desk/
 
+## 8. Free-tier screening metadata (2026-12-28)
+
+Any hit from the free blind screen (`local_bloom_blind_probe` / `blind_probe` /
+`screen_supplier_list`) returns, in addition to the HIT count:
+
+- `jurisdictions` — two-letter U.S. state / territory codes present in the matched slice;
+- `risk_categories` — violation / risk class labels (ERISA Schedule H audit gap, PACA / CBP
+  super-priority lien exposure, PBGC pension-shrinkage / peer-review gap, Form 5500 late
+  participant remittance);
+- `statutory_record_year_range` — public filing period covered by the current snapshot
+  (2019–2024);
+- `examples_plaintext` — 10 real non-natural-person organisation rows (legal name, jurisdiction,
+  risk category, statutory sources), mirrored in `data/sd_free_metadata_10_examples.json`.
+
+Multi-hop controller penetration, same-address shell clustering and the full offline
+DuckDB / XLSX dossier remain in the paid tier.
+
 ## The eight volumes (0.2.0)
 
 | Code | Reconciliation | Tier-1 entities | Verified union |

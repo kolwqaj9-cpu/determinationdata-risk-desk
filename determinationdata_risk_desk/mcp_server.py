@@ -15,71 +15,113 @@ import urllib.error
 import urllib.request
 from typing import Any
 
-from . import client
+from . import client, free_metadata
 
 PROTOCOL_VERSION = "2024-11-05"
 SERVER_INFO = {"name": "determinationdata-risk-desk", "version": client.__version__}
 APEX_BASE = "https://determinationdata.com"
 
+_FREE_META_DESC = (
+    "Free-tier statutory public metadata returned on any hit: jurisdiction(s), risk/violation "
+    "category, statutory record year range and 10 real non-natural-person plaintext example rows. "
+    "Multi-hop controller penetration, same-address shell clustering and the full offline "
+    "DuckDB/XLSX dossier remain locked in the paid tier."
+)
+
 TOOLS: list[dict[str, Any]] = [
     {
         "name": "lookup_entity",
+        "title": "Entity lookup (public sample)",
         "description": (
             "Look up U.S. organisations in the Determination Data late-remittance register by legal "
             "name. Returns outstanding Form 5500 Schedule H late participant remittance, the "
-            "cross-registry risk indicator, within-state percentile, and pre-built OSHA / USAspending "
-            "verification links. Covers the free 1,000-row public sample, not the full register."
+            "cross-registry risk indicator, within-state percentile, pre-built OSHA / USAspending "
+            "verification links, and free-tier statutory public metadata (jurisdiction, risk "
+            "category, record year range, 10 plaintext non-natural-person examples). Covers the "
+            "free 1,000-row public sample, not the full register."
         ),
+        "annotations": {
+            "title": "Entity lookup (public sample)",
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": False,
+        },
         "inputSchema": {
             "type": "object",
             "properties": {
-                "name": {"type": "string", "description": "Legal name or fragment, case-insensitive."},
-                "state": {"type": "string", "description": "Optional two-letter state filter, e.g. NY."},
-                "limit": {"type": "integer", "minimum": 1, "maximum": 50, "description": "Max rows, default 20."},
+                "name": {"type": "string", "description": "Legal name or fragment to match, case-insensitive substring against normalised organisation names, e.g. 'COLBY'."},
+                "state": {"type": "string", "description": "Optional two-letter U.S. state filter, e.g. NY; omit to search all jurisdictions."},
+                "limit": {"type": "integer", "minimum": 1, "maximum": 50, "description": "Maximum rows to return, sorted by outstanding late remittance descending. Default 20, max 50."},
             },
             "required": ["name"],
         },
     },
     {
         "name": "entities_by_state",
+        "title": "Largest late-remittance filers by state",
         "description": (
             "List the largest outstanding late-remittance filers in one U.S. jurisdiction from the "
-            "public sample."
+            "public sample, with free-tier statutory public metadata (jurisdiction, risk category, "
+            "record year range, 10 plaintext non-natural-person examples)."
         ),
+        "annotations": {
+            "title": "Largest late-remittance filers by state",
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": False,
+        },
         "inputSchema": {
             "type": "object",
             "properties": {
-                "state": {"type": "string", "description": "Two-letter state code, e.g. TX."},
-                "limit": {"type": "integer", "minimum": 1, "maximum": 50, "description": "Max rows, default 25."},
+                "state": {"type": "string", "minLength": 2, "maxLength": 2, "description": "Two-letter U.S. state or territory code, e.g. TX or CA."},
+                "limit": {"type": "integer", "minimum": 1, "maximum": 50, "description": "Maximum rows to return, largest outstanding balance first. Default 25, max 50."},
             },
             "required": ["state"],
         },
     },
     {
         "name": "sample_info",
+        "title": "Public sample metadata",
         "description": (
             "Describe the dataset: row count, columns, snapshot date and compliance position of the "
-            "public extract."
+            "public extract, plus the free-tier metadata fields available on hits."
         ),
-        "inputSchema": {"type": "object", "properties": {}},
+        "annotations": {
+            "title": "Public sample metadata",
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": False,
+        },
+        "inputSchema": {"type": "object", "properties": {} },
     },
     {
         "name": "blind_probe",
+        "title": "Blind probe (hash-only screening)",
         "description": (
             "Blind-screen up to 1,000 SHA-256 entity tokens (32-64 hex) against the OpenTimestamps "
             "Bitcoin-attested Strata vintage book. Returns matched_total, hit counts by family, empirical and "
-            "empirical-Bayes shrunk lift, the vintage Merkle root, lock date and an unlock URL. No API key "
-            "required; discloses no names, case files or identifiers."
+            "empirical-Bayes shrunk lift, the vintage Merkle root, lock date and an unlock URL. On any "
+            f"hit it also returns free-tier statutory public metadata: {_FREE_META_DESC} No API key required."
         ),
+        "annotations": {
+            "title": "Blind probe (hash-only screening)",
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": True,
+        },
         "inputSchema": {
             "type": "object",
             "properties": {
                 "tokens": {
                     "type": "array",
-                    "items": {"type": "string"},
+                    "items": {"type": "string", "pattern": "^[0-9a-fA-F]{32,64}$", "description": "One SHA-256 hex entity token (32-64 hex characters, lowercase or uppercase)."},
                     "minItems": 1,
                     "maxItems": 1000,
-                    "description": "SHA-256 blind entity tokens (hex).",
+                    "description": "Array of 1-1,000 SHA-256 blind entity tokens (hex). Tokens are hashed identifiers; plaintext entity names are never uploaded.",
                 }
             },
             "required": ["tokens"],
@@ -87,23 +129,33 @@ TOOLS: list[dict[str, Any]] = [
     },
     {
         "name": "unlock_statutory_evidence",
+        "title": "Unlock paid statutory evidence",
         "description": (
-            "Unlock redacted statutory case references, contagion hop, evidence digest, rounded measured-exposure "
-            "band and vintage Merkle reference for up to 100 blind tokens, using a paid st_live_ API token. "
+            "Paid tier: unlock redacted statutory case references, multi-hop contagion chain, same-address "
+            "shell clustering, evidence digest, rounded measured-exposure band, vintage Merkle reference and "
+            "full offline DuckDB/XLSX dossier slices for up to 100 blind tokens, using a paid st_live_ API token. "
             "Response carries quota_charged, idempotent_replays, billing_fingerprint_sha256_12, ledger mode, "
             "quota_remaining, token_refresh and per-unit evidence fields. Billing is idempotent per "
             "(token, blind_uid_sha256): transport/5xx retries are safe and never double-charge. Pass token_refresh "
             "as the token of the next call."
         ),
+        "annotations": {
+            "title": "Unlock paid statutory evidence",
+            "readOnlyHint": False,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": True,
+        },
         "inputSchema": {
             "type": "object",
             "properties": {
-                "token": {"type": "string", "description": "st_live_... API token."},
+                "token": {"type": "string", "description": "Paid st_live_ API token (bearer credential). Required; never logged or echoed back."},
                 "tokens": {
                     "type": "array",
-                    "items": {"type": "string"},
+                    "items": {"type": "string", "pattern": "^[0-9a-fA-F]{32,64}$", "description": "One SHA-256 hex blind entity token to unlock."},
+                    "minItems": 1,
                     "maxItems": 100,
-                    "description": "SHA-256 blind entity tokens to unlock.",
+                    "description": "Array of 1-100 SHA-256 blind entity tokens to unlock; billing is per unique (token, blind entity) pair and idempotent on retry.",
                 },
             },
             "required": ["token", "tokens"],
@@ -111,31 +163,47 @@ TOOLS: list[dict[str, Any]] = [
     },
     {
         "name": "apply_corporate_trial",
+        "title": "Apply for corporate trial",
         "description": (
             "Apply for the self-serve corporate trial: 3 unlock units (st_live_ token, 14 days) plus a signed "
             "proforma invoice, for corporate / fund / law-firm work e-mail domains only (one trial per "
             "registrable domain per 30 days; public mailboxes receive a consultation receipt). Fully "
             "asynchronous; no call is scheduled. Idempotent for the same email + company + tier."
         ),
+        "annotations": {
+            "title": "Apply for corporate trial",
+            "readOnlyHint": False,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": True,
+        },
         "inputSchema": {
             "type": "object",
             "properties": {
-                "email": {"type": "string", "description": "Work e-mail address (corporate domain)."},
-                "company": {"type": "string", "description": "Organisation name (optional)."},
-                "tier": {"type": "string", "description": "Tier of interest: API_PACK (default), QUANT_TICKER_FEED, OEM_ANNUAL, CAPEX_INTENT_FEED."},
-                "ref": {"type": "string", "description": "Optional attribution ref code, e.g. sdk_python."},
+                "email": {"type": "string", "format": "email", "description": "Work e-mail address on a corporate domain (public mailboxes get a consultation receipt only)."},
+                "company": {"type": "string", "description": "Organisation name (optional); used together with email and tier for idempotency."},
+                "tier": {"type": "string", "enum": ["API_PACK", "QUANT_TICKER_FEED", "OEM_ANNUAL", "CAPEX_INTENT_FEED"], "description": "Tier of interest: API_PACK (default), QUANT_TICKER_FEED, OEM_ANNUAL or CAPEX_INTENT_FEED."},
+                "ref": {"type": "string", "description": "Optional attribution ref code, e.g. sdk_python or sdk_mcp."},
             },
             "required": ["email"],
         },
     },
     {
         "name": "pit_panel_sample",
+        "title": "PIT panel Parquet sample",
         "description": (
             "Describe the public 5-year point-in-time (PIT) panel Parquet sample: HTTPS URL, 13 columns, "
             "2,697 rows (40 top parents x 60 months + latest month for all 237 listed parents), and the "
             "ready-to-run remote DuckDB query example."
         ),
-        "inputSchema": {"type": "object", "properties": {}},
+        "annotations": {
+            "title": "PIT panel Parquet sample",
+            "readOnlyHint": True,
+            "destructiveHint": False,
+            "idempotentHint": True,
+            "openWorldHint": False,
+        },
+        "inputSchema": {"type": "object", "properties": {} },
     },
 ]
 
@@ -160,20 +228,59 @@ def call_tool(name: str, args: dict[str, Any]) -> dict[str, Any]:
                 "is drawn by a stable hash, so absence here does not mean absence from the "
                 f"57,013-entity register. Check the full sample at {client.SAMPLE_URL}."
             )
-        return _text({"matches": len(rows), "rows": rows, "notice": COMPLIANCE_NOTE})
+        return _text({
+            "matches": len(rows),
+            "hit_count": len(rows),
+            "free_statutory_metadata": free_metadata.summarize_free_metadata(len(rows), rows),
+            "rows": rows,
+            "notice": COMPLIANCE_NOTE,
+        })
 
     if name == "entities_by_state":
         state = args.get("state", "")
         rows = client.entities_by_state(state, int(args.get("limit", 25)))
         if not rows:
             return _text(f'No sample rows for state "{state}".')
-        return _text({"state": state, "rows": len(rows), "entities": rows, "notice": COMPLIANCE_NOTE})
+        return _text({
+            "state": state,
+            "rows": len(rows),
+            "hit_count": len(rows),
+            "free_statutory_metadata": free_metadata.summarize_free_metadata(len(rows), rows),
+            "entities": rows,
+            "notice": COMPLIANCE_NOTE,
+        })
 
     if name == "sample_info":
-        return _text(client.sample_info())
+        info = client.sample_info()
+        if isinstance(info, dict):
+            info["free_tier_metadata_fields"] = [
+                "hit_count", "jurisdictions", "risk_categories", "statutory_record_year_range",
+                "examples_plaintext (10 real non-natural-person rows)", "locked_paid_layer",
+            ]
+        return _text(info)
 
     if name == "blind_probe":
-        return _text(_apex_post("/api/v1/blind-probe", {"tokens": args.get("tokens") or []}))
+        res = _apex_post("/api/v1/blind-probe", {"tokens": args.get("tokens") or []})
+        if isinstance(res, dict):
+            hit_n = 0
+            for k in ("matched_total", "hits", "hit_count", "matched"):
+                try:
+                    if res.get(k) is not None:
+                        hit_n = int(res.get(k))
+                        break
+                except (TypeError, ValueError):
+                    continue
+            if hit_n > 0:
+                # awesome-osint resubmission: free tier now returns baseline statutory public metadata
+                # (jurisdiction, risk category, record years, 10 plaintext non-natural-person examples)
+                # alongside HIT counts; controller penetration / shell clustering / DuckDB dossier stay paid.
+                res["free_statutory_metadata"] = free_metadata.summarize_free_metadata(hit_n)
+            else:
+                res["free_statutory_metadata"] = {
+                    "hit_count": 0,
+                    "note": "No hit: baseline statutory public metadata is shown only when matched_total > 0.",
+                }
+        return _text(res)
 
     if name == "unlock_statutory_evidence":
         tok = str(args.get("token") or "").strip()

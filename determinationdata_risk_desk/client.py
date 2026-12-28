@@ -16,7 +16,7 @@ import urllib.error
 import urllib.request
 from typing import Any, Iterable
 
-__version__ = "0.6.2"
+__version__ = "0.7.0"
 
 BASE_URL = "https://determinationdata.com"
 SAMPLE_URL = f"{BASE_URL}/sample/determinationdata_sample_1000.csv"

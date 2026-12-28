@@ -9,12 +9,30 @@ from __future__ import annotations
 import json, sys
 import linter_cli as C
 
+try:  # free-tier statutory public metadata preview (shared with determinationdata-risk-desk)
+    from determinationdata_risk_desk.free_metadata import summarize_free_metadata as _summarize_free_metadata
+except Exception:  # pragma: no cover - linter can still run standalone
+    def _summarize_free_metadata(hit_count, matched_rows=None, max_examples=10):
+        return {"hit_count": int(hit_count)}
+
 TOOLS = [
-    {"name": "screen_supplier_list", "description": "Zero-upload supplier screening: hash names locally, fetch hash-prefix shards, return 1 free decrypted official hit and $149 unlock link for the rest.",
-     "inputSchema": {"type": "object", "properties": {"names": {"type": "array", "items": {"type": "string"}}}, "required": ["names"]}},
-    {"name": "claim_paid_keys", "description": "After $149 payment, fetch per-record decryption keys for the remaining sealed hits of a batch_lock_id.",
-     "inputSchema": {"type": "object", "properties": {"batch_lock_id": {"type": "string"}}, "required": ["batch_lock_id"]}},
-    {"name": "linter_manifest", "description": "Return public manifest (shard count, crypto policy, hash policy).", "inputSchema": {"type": "object", "properties": {}}},
+    {"name": "screen_supplier_list", "title": "Zero-upload supplier screening",
+     "description": "Zero-upload supplier screening: hash names locally on-device, fetch hash-prefix shards, return the HIT count, 1 free decrypted official hit, a $149 checkout link for the remaining sealed hits and free-tier statutory public metadata (jurisdictions, risk categories, record year range, 10 plaintext non-natural-person examples).",
+     "annotations": {"title": "Zero-upload supplier screening", "readOnlyHint": False, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True},
+     "inputSchema": {"type": "object", "properties": {
+         "names": {"type": "array", "minItems": 1, "maxItems": 500, "items": {"type": "string", "minLength": 3, "description": "One supplier / organisation legal name (>= 3 characters) to hash and screen locally."},
+                   "description": "Array of supplier organisation names to screen; names are hashed to SHA-256 prefixes locally and the raw list never leaves the process."}},
+         "required": ["names"]}},
+    {"name": "claim_paid_keys", "title": "Claim paid decryption keys",
+     "description": "After $149 payment, fetch per-record decryption keys for the remaining sealed hits of a batch_lock_id returned by screen_supplier_list.",
+     "annotations": {"title": "Claim paid decryption keys", "readOnlyHint": False, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True},
+     "inputSchema": {"type": "object", "properties": {
+         "batch_lock_id": {"type": "string", "minLength": 8, "description": "32-hex batch lock identifier returned by screen_supplier_list for the paid batch."}},
+         "required": ["batch_lock_id"]}},
+    {"name": "linter_manifest", "title": "Linter public manifest",
+     "description": "Return the public linter manifest (shard count, crypto policy, hash policy) used by the zero-upload supplier screening tools.",
+     "annotations": {"title": "Linter public manifest", "readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True},
+     "inputSchema": {"type": "object", "properties": {}}},
 ]
 
 
@@ -39,8 +57,9 @@ def call_tool(name, args):
         nonce = C.pow_nonce(bid)
         j = C.http_json(f'{C.DEFAULT_API}/api/linter/lock-and-reveal-first', {'batch_lock_id': bid, 'hits': hits, 'nonce': str(nonce)})
         first = C.decrypt_record(hits[0], j['revealed']['record_key_hex'], entries[hits[0]])
-        return {'screened': len(names), 'hits': len(hits), 'batch_lock_id': bid, 'sealed_count': j['sealed_count'],
-                'first_free_hit': {'hash': hits[0], 'record': first}, 'checkout_url': j['checkout_url'], 'raw_list_uploaded': False}
+        return {'screened': len(names), 'hits': len(hits), 'hit_count': len(hits), 'batch_lock_id': bid, 'sealed_count': j['sealed_count'],
+                'first_free_hit': {'hash': hits[0], 'record': first}, 'checkout_url': j['checkout_url'], 'raw_list_uploaded': False,
+                'free_statutory_metadata': _summarize_free_metadata(len(hits))}
     if name == 'claim_paid_keys':
         j = C.http_json(f'{C.DEFAULT_API}/api/linter/claim-paid-keys?batch_lock_id={args.get("batch_lock_id","")}')
         return {'batch_lock_id': j['batch_lock_id'], 'status': j['status'], 'unlocked_count': j['unlocked_count'], 'keys': j['keys']}

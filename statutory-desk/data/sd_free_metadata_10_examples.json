@@ -1,0 +1,167 @@
+{
+  "schema": "STRATA_FREE_METADATA_10_EXAMPLES_V1",
+  "generated_for": "awesome-osint resubmission + mcptry",
+  "statutory_record_year_range": {
+    "min": 2019,
+    "max": 2024,
+    "label": "2019-2024",
+    "basis": "Public filing periods covered by the current reconciliation snapshot (Form 990, Form 5500 schedule H, FDD / PACA / CBP lien, PBGC / ERISA peer-review filings)."
+  },
+  "free_tier_policy": "Free results disclose hit counts plus baseline statutory public metadata only: jurisdiction, risk/violation category, statutory record year range and 10 plaintext non-natural-person example rows. No per-token entity linkage is disclosed; blind tokens stay blind.",
+  "locked_paid_layer": [
+    "multi_hop_controller_penetration",
+    "same_address_shell_entity_clustering",
+    "full_offline_duckdb_xlsx_dossier"
+  ],
+  "rows": [
+    {
+      "entity_name": "THE PRESIDENT & TRUSTEES OF COLBY COLLEGE",
+      "entity_type": "non_natural_person_organization",
+      "jurisdiction": "ME",
+      "risk_category": "institutional_payer_erisa_audit_gap",
+      "risk_category_label": "Institutional payer / ERISA Schedule H audit gap",
+      "violation_or_risk_class": "ERISA Schedule H Level-2 audit intersection",
+      "publication": "SD-01",
+      "statutory_sources": [
+        "payer_990",
+        "schedule_h_level2"
+      ],
+      "statutory_record_year_start": 2019,
+      "statutory_record_year_end": 2024
+    },
+    {
+      "entity_name": "SANSUM CLINIC",
+      "entity_type": "non_natural_person_organization",
+      "jurisdiction": "CA",
+      "risk_category": "institutional_payer_erisa_audit_gap",
+      "risk_category_label": "Institutional payer / ERISA Schedule H audit gap",
+      "violation_or_risk_class": "ERISA Schedule H Level-2 audit intersection",
+      "publication": "SD-01",
+      "statutory_sources": [
+        "payer_990",
+        "schedule_h_level2"
+      ],
+      "statutory_record_year_start": 2019,
+      "statutory_record_year_end": 2024
+    },
+    {
+      "entity_name": "ILLINOIS VALLEY ECONOMIC DEVELOPMENT CORPORATION",
+      "entity_type": "non_natural_person_organization",
+      "jurisdiction": "IL",
+      "risk_category": "institutional_payer_erisa_audit_gap",
+      "risk_category_label": "Institutional payer / ERISA Schedule H audit gap",
+      "violation_or_risk_class": "ERISA Schedule H Level-2 audit intersection",
+      "publication": "SD-01",
+      "statutory_sources": [
+        "payer_990",
+        "schedule_h_level2"
+      ],
+      "statutory_record_year_start": 2019,
+      "statutory_record_year_end": 2024
+    },
+    {
+      "entity_name": "REISER GROUP SONIC MANAGEMENT CO, LLC",
+      "entity_type": "non_natural_person_organization",
+      "jurisdiction": "LA",
+      "risk_category": "super_priority_lien_distressed_credit",
+      "risk_category_label": "Super-priority lien & distressed credit screen",
+      "violation_or_risk_class": "FDD lender / PACA floating trust & CBP customs-lien exposure",
+      "publication": "SD-02",
+      "statutory_sources": [
+        "fdd_lender",
+        "paca_cbp_lien"
+      ],
+      "statutory_record_year_start": 2019,
+      "statutory_record_year_end": 2024
+    },
+    {
+      "entity_name": "NEMJ INC.",
+      "entity_type": "non_natural_person_organization",
+      "jurisdiction": "NJ",
+      "risk_category": "super_priority_lien_distressed_credit",
+      "risk_category_label": "Super-priority lien & distressed credit screen",
+      "violation_or_risk_class": "FDD lender / PACA floating trust & CBP customs-lien exposure",
+      "publication": "SD-02",
+      "statutory_sources": [
+        "fdd_lender",
+        "paca_cbp_lien"
+      ],
+      "statutory_record_year_start": 2019,
+      "statutory_record_year_end": 2024
+    },
+    {
+      "entity_name": "BLACK ANGUS STEAKHOUSES, LLC",
+      "entity_type": "non_natural_person_organization",
+      "jurisdiction": "CA",
+      "risk_category": "super_priority_lien_distressed_credit",
+      "risk_category_label": "Super-priority lien & distressed credit screen",
+      "violation_or_risk_class": "FDD lender / PACA floating trust & CBP customs-lien exposure",
+      "publication": "SD-02",
+      "statutory_sources": [
+        "fdd_lender",
+        "paca_cbp_lien"
+      ],
+      "statutory_record_year_start": 2019,
+      "statutory_record_year_end": 2024
+    },
+    {
+      "entity_name": "ARTSTOCK",
+      "entity_type": "non_natural_person_organization",
+      "jurisdiction": "ME",
+      "risk_category": "cpa_peer_review_pbgc_shrinkage",
+      "risk_category_label": "CPA peer-review / PBGC pension-shrinkage dossier",
+      "violation_or_risk_class": "PBGC pension-shrinkage sponsor in ERISA Level-3 adverse/qualified registry",
+      "publication": "SD-03",
+      "statutory_sources": [
+        "pbgc_shrinkage",
+        "level3_registry"
+      ],
+      "statutory_record_year_start": 2019,
+      "statutory_record_year_end": 2024
+    },
+    {
+      "entity_name": "BJC HEALTH SYSTEM",
+      "entity_type": "non_natural_person_organization",
+      "jurisdiction": "MO",
+      "risk_category": "cpa_peer_review_pbgc_shrinkage",
+      "risk_category_label": "CPA peer-review / PBGC pension-shrinkage dossier",
+      "violation_or_risk_class": "PBGC pension-shrinkage sponsor in ERISA Level-3 adverse/qualified registry",
+      "publication": "SD-03",
+      "statutory_sources": [
+        "pbgc_shrinkage",
+        "level3_registry"
+      ],
+      "statutory_record_year_start": 2019,
+      "statutory_record_year_end": 2024
+    },
+    {
+      "entity_name": "SHARP HEALTHCARE",
+      "entity_type": "non_natural_person_organization",
+      "jurisdiction": "CA",
+      "risk_category": "cpa_peer_review_pbgc_shrinkage",
+      "risk_category_label": "CPA peer-review / PBGC pension-shrinkage dossier",
+      "violation_or_risk_class": "PBGC pension-shrinkage sponsor in ERISA Level-3 adverse/qualified registry",
+      "publication": "SD-03",
+      "statutory_sources": [
+        "pbgc_shrinkage",
+        "level3_registry"
+      ],
+      "statutory_record_year_start": 2019,
+      "statutory_record_year_end": 2024
+    },
+    {
+      "entity_name": "CENTRAL FLORIDA FAMILY HEALTH CENTER INC D B A TRUE HEALTH",
+      "entity_type": "non_natural_person_organization",
+      "jurisdiction": "FL",
+      "risk_category": "form_5500_schedule_h_late_remittance",
+      "risk_category_label": "Form 5500 Schedule H late participant remittance",
+      "violation_or_risk_class": "Outstanding late participant remittance (single-source amber)",
+      "publication": "F5500-SAMPLE",
+      "statutory_sources": [
+        "form_5500_schedule_h"
+      ],
+      "statutory_record_year_start": 2019,
+      "statutory_record_year_end": 2024
+    }
+  ]
+}

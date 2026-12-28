@@ -1,8 +1,9 @@
-"""Determination Data — Cross-Registry Risk Desk (public extract client, SDK 0.6.2).
+"""Determination Data — Cross-Registry Risk Desk (public extract client, SDK 0.7.0).
 
 Zero-key access to the public 1,000-row sample of the U.S. federal filing
-late-remittance register, plus the V2.0 hosted surfaces: OpenAPI, MCP manifest,
-idempotent unlock, self-serve corporate trial and the 5-year PIT panel Parquet.
+late-remittance register, plus the V2.1 hosted surfaces: OpenAPI, MCP manifest,
+idempotent unlock, self-serve corporate trial, the 5-year PIT panel Parquet and
+free-tier statutory public metadata previews on any screening hit.
 
     >>> from determinationdata_risk_desk import lookup_entity, apply_corporate_trial
     >>> lookup_entity("levain")[0]["late_amt_usd"]
@@ -41,6 +42,13 @@ from .client import (
     sample_info,
     unlock_evidence,
 )
+from .free_metadata import (  # noqa: E402
+    FREE_TIER_POLICY,
+    LOCKED_PAID_LAYER,
+    STATUTORY_RECORD_YEAR_RANGE,
+    public_metadata_examples,
+    summarize_free_metadata,
+)
 
 __all__ = [
     "BASE_URL",
@@ -71,4 +79,9 @@ __all__ = [
     "remote_mcp_ping",
     "sample_info",
     "unlock_evidence",
+    "FREE_TIER_POLICY",
+    "LOCKED_PAID_LAYER",
+    "STATUTORY_RECORD_YEAR_RANGE",
+    "public_metadata_examples",
+    "summarize_free_metadata",
 ]

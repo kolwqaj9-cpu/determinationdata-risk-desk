@@ -1,5 +1,11 @@
 {
   "name": "determination-data-statutory-desk",
-  "version": "2.4.0",
-  "mcp": "https://determinationdata.com/.well-known/mcp.json"
+  "version": "2.5.0",
+  "mcp": "https://determinationdata.com/.well-known/mcp.json",
+  "description": "Zero-upload bloom blind probe + HTTP-402 metered statutory desk MCP server (free tier: HIT count + jurisdiction, risk category, record year range, 10 plaintext non-natural-person examples).",
+  "repository": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk",
+  "icon": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/assets/icon.svg",
+  "maintainers": [
+    "kolwqaj9-cpu"
+  ]
 }

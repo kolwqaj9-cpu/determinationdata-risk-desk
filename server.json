@@ -1,12 +1,25 @@
 {
   "$schema": "https://determinationdata.com/schemas/mcp-manifest-v1.json",
   "name": "determination-data-statutory-desk",
-  "title": "Determination Data — Zero-Upload Bloom & HTTP-402 Metered Statutory Desk",
+  "title": "Determination Data \u2014 Zero-Upload Bloom & HTTP-402 Metered Statutory Desk",
   "version": "2.5.0",
   "protocol": "mcp",
   "transport": "streamable-http",
   "url": "https://determinationdata.com/api/mcp",
   "pypi_package": "determinationdata-statutory-desk",
+  "icon": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/assets/icon.svg",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/assets/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
   "m2m_prepaid_tiers_usd": {
     "monthly": 2500,
     "quarterly": 7500,
@@ -15,57 +28,63 @@
   "tools": [
     {
       "name": "local_bloom_blind_probe",
-      "description": "Millisecond local OMGBLM57 blind probe (0 bytes of entity IDs uploaded). When HIT=True, returns HTTP-402 prepaid API quota tiers ($2,500/mo, $7,500/qtr, $25,000/yr).",
+      "title": "Local bloom blind probe",
+      "description": "Millisecond local OMGBLM57 blind probe (0 bytes of entity IDs uploaded). When HIT=True, returns the HIT count, baseline statutory public metadata (jurisdiction, risk/violation category, statutory record year range, 10 real non-natural-person plaintext examples) plus HTTP-402 prepaid API quota tiers ($2,500/mo, $7,500/qtr, $25,000/yr). Multi-hop controller penetration, same-address shell clustering and the full offline DuckDB/XLSX dossier stay in the paid tier.",
+      "annotations": {
+        "title": "Local bloom blind probe",
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      },
       "inputSchema": {
         "type": "object",
         "properties": {
           "tokens": {
             "type": "array",
             "items": {
-              "type": "string"
-            }
+              "type": "string",
+              "pattern": "^[0-9a-fA-F]{32,64}$",
+              "description": "One SHA-256 hex entity token (32-64 hex characters) to probe in the local bloom index."
+            },
+            "minItems": 1,
+            "maxItems": 1000,
+            "description": "Array of 1-1,000 SHA-256 blind entity tokens (hex) probed locally; plaintext identifiers never leave the client."
           }
         },
-        "required": [
-          "tokens"
-        ]
-      },
-      "annotations": {
-        "readOnlyHint": true,
-        "destructiveHint": false,
-        "idempotentHint": true,
-        "openWorldHint": false
+        "required": ["tokens"]
       }
     },
     {
       "name": "unlock_statutory_evidence",
-      "description": "Consume 1 prepaid st_live_ M2M credit to pull cross-department pure statutory penalty/clawback JSON and lagged Parquet slice; returns HTTP 402 self-serve top-up JSON if depleted.",
+      "title": "Unlock paid statutory evidence",
+      "description": "Consume 1 prepaid st_live_ M2M credit to pull cross-department pure statutory penalty/clawback JSON, multi-hop controller penetration, same-address shell clustering and the lagged Parquet / full offline DuckDB-XLSX dossier slice; returns HTTP 402 self-serve top-up JSON if depleted. Billing is idempotent per (api_key fingerprint, entity_hash).",
+      "annotations": {
+        "title": "Unlock paid statutory evidence",
+        "readOnlyHint": false,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": true
+      },
       "inputSchema": {
         "type": "object",
         "properties": {
           "api_key": {
-            "type": "string"
+            "type": "string",
+            "description": "Prepaid st_live_ M2M API key for the paid statutory evidence tier (optional for HTTP-402 quote responses)."
           },
           "sku_id": {
-            "type": "string"
+            "type": "string",
+            "description": "Published SKU identifier to unlock, e.g. an SD-0x statutory desk volume or a DD-XLAKE flagship pack."
           },
           "entity_hash": {
-            "type": "string"
+            "type": "string",
+            "pattern": "^[0-9a-fA-F]{32,64}$",
+            "description": "SHA-256 blind entity hash (32-64 hex characters) identifying the entity whose evidence record is unlocked."
           }
         },
-        "required": [
-          "entity_hash"
-        ]
-      },
-      "annotations": {
-        "readOnlyHint": true,
-        "destructiveHint": false,
-        "idempotentHint": true,
-        "openWorldHint": false
+        "required": ["entity_hash"]
       }
     }
-  ],
-  "homepage": "https://determinationdata.com",
-  "repository": "https://github.com/kolwqaj9-cpu/determinationdata-risk-desk",
-  "icon": "https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/assets/icon.svg"
+  ]
 }
