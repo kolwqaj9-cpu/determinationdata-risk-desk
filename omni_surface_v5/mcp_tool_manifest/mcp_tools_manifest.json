@@ -1,7 +1,7 @@
 {
   "schema": "STRATA_OMNI_MCP_MANIFEST_V5",
-  "version": "0.2.20261228",
-  "generated_at": "2026-12-28 06:00:41",
+  "version": "0.2.20261229",
+  "generated_at": "2026-12-29 06:04:33",
   "cryptographic_prophet_proof": {
     "schema": "STRATA_CRYPTOGRAPHIC_PROPHET_PROOF_V3",
     "vintage_week": "2026-W52",
@@ -56,7 +56,7 @@
         "plaintiff_brand_stem",
         "court"
       ],
-      "rows_indexed": 393
+      "rows_indexed": 631
     }
   ]
 }
