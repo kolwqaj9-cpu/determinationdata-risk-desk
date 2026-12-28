@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 06:00:36",
+  "updated_at": "2026-12-29 06:04:32",
   "registry": [
     {
       "sku": "DD-NS-DECOM-01",
@@ -232,32 +232,32 @@
     {
       "sku": "DD-TRO-FREEZE-01",
       "title": "US Federal Schedule-A IP/TRO Seller Escrow Freeze Early-Warning Radar",
-      "full_rows": 393,
+      "full_rows": 631,
       "d1_http": 200,
       "d1_ok": true,
-      "hf_ok": true,
+      "hf_ok": false,
       "hf_url": "https://huggingface.co/datasets/shjkv/us-federal-schedule-a-tro-seller-freeze-shield-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25641350",
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25731317",
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-tro-freeze-01",
-      "sample_sha16": "ef27b48ba7e25851"
+      "sample_sha16": "ceb27bb43da3fbaf"
     },
     {
       "sku": "DD-TRO-COUNSEL-02",
       "title": "US Federal IP/TRO Multi-Defendant Defense Counsel Docket & Brand Velocity Feed",
-      "full_rows": 393,
+      "full_rows": 631,
       "d1_http": 200,
       "d1_ok": true,
-      "hf_ok": true,
+      "hf_ok": false,
       "hf_url": "https://huggingface.co/datasets/shjkv/us-federal-ip-tro-defense-counsel-docket-intake-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25641353",
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25731324",
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-tro-counsel-02",
-      "sample_sha16": "c0268054bab0221e"
+      "sample_sha16": "eee0d988618005fc"
     },
     {
       "sku": "DD-OMEGA-AUTO-021",
@@ -501,7 +501,7 @@
       "full_rows": 152,
       "d1_http": 200,
       "d1_ok": true,
-      "hf_ok": true,
+      "hf_ok": false,
       "hf_url": "https://huggingface.co/datasets/shjkv/fda-maude-adverse-events-x-orange-book-mass-tort-sample",
       "zenodo_ok": true,
       "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25699276",
@@ -516,14 +516,14 @@
       "full_rows": 147,
       "d1_http": 200,
       "d1_ok": true,
-      "hf_ok": true,
+      "hf_ok": false,
       "hf_url": "https://huggingface.co/datasets/shjkv/fda-orange-book-patent-cliff-x-maude-bd-sniper-sample",
       "zenodo_ok": true,
-      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25699284",
+      "zenodo_doi_url": "https://doi.org/10.5281/zenodo.25731374",
       "zenodo_version_sync_pending": false,
       "kaggle_ok": true,
       "kaggle_url": "https://www.kaggle.com/datasets/wqajkol/strata-dd-island5-pharma-bd-02",
-      "sample_sha16": "6016feeaf79d9597"
+      "sample_sha16": "5715004c403e75ee"
     },
     {
       "sku": "DD-OMEGA-AUTO-024",
