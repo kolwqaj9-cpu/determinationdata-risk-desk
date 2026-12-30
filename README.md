@@ -1,4 +1,8 @@
 <!-- STRATA-LIVE-DEMO -->
+
+[![public-manifest-verify](https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/actions/workflows/public_manifest_verify.yml/badge.svg)](https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/actions/workflows/public_manifest_verify.yml)
+`manifests/` CSVs are re-verified on every push (SHA-256 + row counts, read-only, zero credentials).
+
 ## 🚀 Live Browser Blind-Screener (Zero-Upload Demo)
 
 [![Open Live Screener](https://img.shields.io/badge/%F0%9F%9A%80_Live_Screener-Open_in_Browser-2563eb?style=for-the-badge)](https://huggingface.co/spaces/shjkv/statutory-risk-blind-screener)
