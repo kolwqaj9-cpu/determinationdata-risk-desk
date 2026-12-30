@@ -1,3 +1,12 @@
+<!-- WHOP_INSTANT_CARD_START -->
+> ### ⚡ Instant Checkout — Whop direct link is the #1 settlement rail (card / Apple Pay; no sales call, no invoice wait)
+> 1. **$29 — Statutory Risk Single Evidence Record (instant card via Whop):** https://whop.com/determinationdata-com/dd-single-evidence-29-statutory-risk-single-evidence-record
+> 2. **$149 — Commercial Property Tax Cohort Comps (instant card via Whop):** https://whop.com/determinationdata-com/dd-prop-tax-cohort-comps-149-commercial-property-tax-cohort-comps
+> 3. **Free zero-upload pre-screen sandbox (HF Static Space, SHA-256 in your browser):** https://shjkv-strata-blind-screener.static.hf.space/?src=hf_readme_top
+>
+> Non-FCRA public-registry data product; objective factual reconciliation only, not legal, tax, or licensed appraisal advice. Determination Data is a data product of Strata Data LLC.
+<!-- WHOP_INSTANT_CARD_END -->
+
 <!-- STRATA-LIVE-DEMO -->
 
 [![public-manifest-verify](https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/actions/workflows/public_manifest_verify.yml/badge.svg)](https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/actions/workflows/public_manifest_verify.yml)
@@ -26,13 +35,7 @@
 
 # determinationdata-risk-desk — U.S. & Multinational Corporate Statutory Filing Clearinghouse (`SDK 0.7.0`)
 
-<!-- WHOP_INSTANT_CARD_START -->
-> **⚡ Instant Card Checkout (Stripe / Apple Pay via Whop)** — self-serve, no sales call:
-> - **$29 DD-SINGLE-EVIDENCE-29 — Statutory Risk Single Evidence Record:** https://whop.com/determinationdata-com/dd-single-evidence-29-statutory-risk-single-evidence-record
-> - **$149 DD-PROP-TAX-COHORT-COMPS-149 — Commercial Property Tax Cohort Comps:** https://whop.com/determinationdata-com/dd-prop-tax-cohort-comps-149-commercial-property-tax-cohort-comps
->
-> Non-FCRA public-registry data product; objective factual reconciliation only, not legal, tax, or licensed appraisal advice. Determination Data is a data product of Strata Data LLC.
-<!-- WHOP_INSTANT_CARD_END -->
+
 
 
 > **Start here — self-serve, zero sales calls, zero upload:**
