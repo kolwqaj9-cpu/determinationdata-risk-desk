@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Zero-key MCP server & CLI for US statutory public records. Remote MCP: https://determinationdata.com/api/mcp (standby: h",
+  "alternateName": "determinationdata-risk-desk",
+  "description": "Zero-key MCP server & CLI for US statutory public records. Remote MCP: https://determinationdata.com/api/mcp (standby: https://desk.determinationdata.com/api/mcp). npm @determinationdata/risk-desk 0.6.2 · PyPI determinationdata-risk-desk 0.6.2",
+  "url": "https://kolwqaj9-cpu.github.io/determinationdata-risk-desk/",
+  "isAccessibleForFree": true,
+  "creator": {
+    "@type": "Organization",
+    "name": "Strata Data LLC",
+    "url": "https://determinationdata.com"
+  },
+  "variableMeasured": [
+    "statutory_risk_signal",
+    "entity_identifier",
+    "jurisdiction",
+    "filing_type",
+    "source_dataset",
+    "date"
+  ],
+  "offers": [
+    {
+      "@type": "Offer",
+      "price": "29",
+      "priceCurrency": "USD",
+      "url": "https://whop.com/determinationdata-com/dd-single-evidence-29-statutory-risk-single-evidence-record"
+    },
+    {
+      "@type": "Offer",
+      "price": "149",
+      "priceCurrency": "USD",
+      "url": "https://whop.com/determinationdata-com/dd-prop-tax-cohort-comps-149-commercial-property-tax-cohort-comps"
+    }
+  ]
+}
