@@ -1,0 +1,34 @@
+# determinationdata-risk-desk
+
+> Zero-key MCP server & CLI for US statutory public records. Remote MCP: https://determinationdata.com/api/mcp (standby: https://desk.determinationdata.com/api/mcp). npm @determinationdata/risk-desk 0.6.2 · PyPI determinationdata-risk-desk 0.6.2
+
+Publisher: Strata Data LLC (Determination Data) — https://determinationdata.com
+Dataset page: https://kolwqaj9-cpu.github.io/determinationdata-risk-desk/
+Colab notebook: https://colab.research.google.com/github/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/colab.ipynb
+JSON-LD: https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/dataset.jsonld
+
+## Schema (variableMeasured)
+- statutory_risk_signal
+- entity_identifier
+- jurisdiction
+- filing_type
+- source_dataset
+- date
+
+## Files
+- https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/croissant_mlcommons.json  (43495 bytes)
+- https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/datacite_schema_bundle.json  (30598 bytes)
+- https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/dcat_us_catalog.json  (38113 bytes)
+- https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/dcat_us_v11_catalog.json  (81217 bytes)
+- https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/dify_tool_manifest.json  (224 bytes)
+- https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/catalog/frictionless_datapackage.json  (33079 bytes)
+
+## Access
+Repository content: free (open reference data).
+- $29 Single-Entity Verification Report (instant, JSON+CSV by email): https://whop.com/determinationdata-com/dd-single-evidence-29-statutory-risk-single-evidence-record
+- $149 2026Q4 Multi-Jurisdiction Bundle (73 MB, 72 files, US DOL/OSHA, UK EPR/waste, GLEIF, property-tax cohort): https://whop.com/determinationdata-com/dd-prop-tax-cohort-comps-149-commercial-property-tax-cohort-comps
+- Interactive offline Bloom screener (EIN/UKCN/LEI): https://huggingface.co/spaces/shjkv/statutory-risk-blind-screener
+
+## Compliance
+Non-FCRA public-registry dataset. Not a consumer report; not legal, tax or investment advice.
+Source data: public filings / standards references only; zero natural-person consumer PII.
