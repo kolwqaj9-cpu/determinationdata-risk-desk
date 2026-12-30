@@ -1,0 +1,3 @@
+product_id,price_usd,url,delivery_format,refund_window_days,support_channel,manifest_sha256,manifest_files
+DD-SINGLE-EVIDENCE-29,29,https://whop.com/determinationdata-com/dd-single-evidence-29-statutory-risk-single-evidence-record,JSON+CSV report envelope via email reply loop,7,Whop order page ticket,4d714f35d716f33d1ca3293c817b634ef587d9837180672a7ed15be9dfcbf03f,13
+DD-PROP-TAX-COHORT-COMPS-149,149,https://whop.com/determinationdata-com/dd-prop-tax-cohort-comps-149-commercial-property-tax-cohort-comps,"Parquet+CSV+DuckDB+offline calculator, auto-delivered",7,Whop order page ticket,52c034620637ede05d2761a273eb5e2aca47fbe10f7642eddbdf5f7ecc5a88c5,73
