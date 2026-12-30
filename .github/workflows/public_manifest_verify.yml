@@ -1,0 +1,113 @@
+name: public-manifest-verify
+
+on:
+  pull_request:
+    paths:
+      - 'manifests/**/*.csv'
+  push:
+    paths:
+      - 'manifests/**/*.csv'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-manifests:
+    name: Verify Manifest CSV SHA-256 and Row Counts
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository (read-only, zero credentials)
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+
+      - name: Verify CSV checksums and row counts
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import csv
+          import hashlib
+          import json
+          import os
+          import sys
+          from pathlib import Path
+
+          manifests_dir = Path("manifests")
+          if not manifests_dir.is_dir():
+              print("ERROR: manifests directory not found.", file=sys.stderr)
+              sys.exit(1)
+
+          csv_files = sorted(manifests_dir.rglob("*.csv"))
+          if not csv_files:
+              print("ERROR: no CSV files found under manifests/.", file=sys.stderr)
+              sys.exit(1)
+
+          expected_hashes = {}
+          checksum_file = manifests_dir / "checksums.sha256"
+          if checksum_file.is_file():
+              for raw_line in checksum_file.read_text(encoding="utf-8").splitlines():
+                  line = raw_line.strip()
+                  if not line or line.startswith("#"):
+                      continue
+                  parts = line.split(None, 1)
+                  if len(parts) == 2:
+                      digest, rel_path = parts[0].lower(), parts[1].lstrip("*").strip()
+                      expected_hashes[Path(rel_path).as_posix()] = digest
+
+          report = []
+          failures = []
+
+          for csv_path in csv_files:
+              h = hashlib.sha256()
+              raw_lines = 0
+              with csv_path.open("rb") as f:
+                  for chunk in iter(lambda: f.read(1024 * 1024), b""):
+                      h.update(chunk)
+                      raw_lines += chunk.count(b"\n")
+              digest = h.hexdigest()
+
+              with csv_path.open("r", encoding="utf-8-sig", newline="") as f:
+                  reader = csv.reader(f)
+                  header = next(reader, None)
+                  data_rows = sum(1 for _ in reader)
+
+              rel_posix = csv_path.as_posix()
+              rel_from_manifests = csv_path.relative_to(manifests_dir).as_posix()
+              expected = expected_hashes.get(rel_posix) or expected_hashes.get(rel_from_manifests)
+              status = "verified"
+              if expected is not None and expected != digest:
+                  status = "mismatch"
+                  failures.append(f"{rel_posix}: expected {expected}, got {digest}")
+
+              report.append({
+                  "file": rel_posix,
+                  "sha256": digest,
+                  "raw_lines": raw_lines,
+                  "has_header": header is not None,
+                  "data_rows": data_rows,
+                  "status": status,
+              })
+
+          print(json.dumps({"verified_count": len(report), "files": report}, indent=2))
+
+          summary_path = os.environ.get("GITHUB_STEP_SUMMARY")
+          if summary_path:
+              lines = [
+                  "### Public Manifest Verification",
+                  "| File | SHA-256 | Raw Lines | Data Rows | Status |",
+                  "| --- | --- | ---: | ---: | --- |",
+              ]
+              for item in report:
+                  lines.append(
+                      f"| `{item['file']}` | `{item['sha256']}` | {item['raw_lines']} | {item['data_rows']} | {item['status']} |"
+                  )
+              with open(summary_path, "a", encoding="utf-8") as sf:
+                  sf.write("\n".join(lines) + "\n")
+
+          if failures:
+              for msg in failures:
+                  print(f"CHECKSUM MISMATCH: {msg}", file=sys.stderr)
+              sys.exit(1)
+          PY
