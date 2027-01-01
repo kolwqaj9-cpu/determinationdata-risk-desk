@@ -27,10 +27,10 @@
 <!-- OMNI_SURFACE_V6_START -->
 > **Omni-Surface V6 — Institutional Quickstart (Zero Sales Calls, Zero Upload):**
 > - **Browser-Local Zero-Upload Batch Screener:** https://determinationdata.com/#blind-screener | **60s Forensic Demo:** https://youtu.be/3HX3Vne4cA4
-> - **1-Click Remote MCP (`Claude` / `Cursor`, 5 Tools):** `https://determinationdata.com/api/mcp`
+> - **1-Click Remote MCP (`Claude` / `Cursor`, 5 Tools):** `https://determinationdata.com/api/mcp
 > - **M5 Empirical Odds (`4.28x` lift, `708` cases, median `76d` lead):** https://determinationdata.com/api/v1/empirical-odds
-> - **SSCG-55 Dual-Timestamp Replay Proof (OTS #980,846):** `curl -s https://determinationdata.com/api/v1/sscg/replay-certificate`
-> - **Self-Serve Red/Green P-Card SKUs:** [$149 Evaluation Slice](https://determinationdata.com/checkout/mor?sku=DD-LINTER-149&rail=card) | [$149 Safe-Harbor Clean Attestation](https://determinationdata.com/checkout/mor?sku=DD-SAFE-HARBOR-149&rail=card) | [$1,980 Workpaper + 1:3 Clean Peers](https://determinationdata.com/checkout/mor?sku=PS-01&rail=card) | [$1,980 Clean CapEx Whitelist (4,030)](https://determinationdata.com/checkout/mor?sku=DD-CLEAN-CAPEX-1980&rail=card)
+> - **SSCG-55 Dual-Timestamp Replay Proof (OTS #980,846):** `curl -s https://determinationdata.com/api/v1/sscg/replay-certificate
+> - **Self-Serve Red/Green P-Card SKUs:** [$149 Evaluation Slice](https://determinationdata.com/checkout/mor?sku=DD-LINTER-149&rail=card) | [$149 Safe-Harbor Clean Attestation](https://determinationdata.com/checkout/mor?sku=DD-SAFE-HARBOR-149&rail=card) | [$149 Workpaper + 1:3 Clean Peers](https://determinationdata.com/checkout/mor?sku=PS-01&rail=card) | [$149 Clean CapEx Whitelist (4,030)](https://determinationdata.com/checkout/mor?sku=DD-CLEAN-CAPEX-1980&rail=card)
 <!-- OMNI_SURFACE_V6_END -->
 
 # determinationdata-risk-desk — U.S. & Multinational Corporate Statutory Filing Clearinghouse (`SDK 0.7.0`)
@@ -51,11 +51,11 @@
 
 **Publisher:** Strata Data LLC (dba Determination Data · Albuquerque, NM, USA) · **Web:** https://determinationdata.com · **Written Desk:** `records@determinationdata.com` (100% asynchronous written onboarding — zero phone or sales calls)
 
-**Install (`0.6.2`):** `pip install determinationdata-risk-desk==0.6.2` · [PyPI (`0.6.2`)](https://pypi.org/project/determinationdata-risk-desk/) · `npx -y @determinationdata/risk-desk@0.6.2` · [npm (`0.6.2`)](https://www.npmjs.com/package/@determinationdata/risk-desk) · **Remote MCP:** `https://determinationdata.com/api/mcp`
+**Install (`0.6.2`):** `pip install determinationdata-risk-desk==0.6.2` · [PyPI (`0.6.2`)](https://pypi.org/project/determinationdata-risk-desk/) · `npx -y @determinationdata/risk-desk@0.6.2` · [npm (`0.6.2`)](https://www.npmjs.com/package/@determinationdata/risk-desk) · **Remote MCP:** `https://determinationdata.com/api/mcp
 
 > **How Blind-Hash Screening vs. Full Legal-Entity Delivery Works (Important):**
 > 1. **Stage 1 — Free Zero-Upload Local Blind Screen (`0` bytes leave your machine):** Use our `8,208`-byte `OMGBLM57` salted `.bloom` filters or `POST /api/v1/blind-probe` (SHA-256 digests) to test your vendor, bidder, or borrower list locally without disclosing a single counterparty name to us.
-> 2. **Stage 2 — Paid Departmental Slice (`USD $1,980`, 100% credited toward Annual Seat) or Annual `.duckdb` Vault:** Delivers **full unmasked corporate legal entity names, 2-letter states, federal UEIs / last-4 masked EINs, exact statutory dollar amounts, and official `.gov` docket verification references**. Strictly commercial legal entities only — **Not a consumer report (Non-FCRA), zero natural-person PII.**
+> 2. **Stage 2 — Paid Departmental Slice (`USD $149`, 100% credited toward Annual Seat) or Annual `.duckdb` Vault:** Delivers **full unmasked corporate legal entity names, 2-letter states, federal UEIs / last-4 masked EINs, exact statutory dollar amounts, and official `.gov` docket verification references**. Strictly commercial legal entities only — **Not a consumer report (Non-FCRA), zero natural-person PII.**
 
 ---
 
@@ -63,8 +63,8 @@
 
 | # | Commercial Statutory Check | Verified Cohort | Verify 3 Unmasked `>95d` `.gov` Cases | Local 0-Upload `.bloom` | Self-Serve Checkout & Signed Proforma |
 | :---: | :--- | :---: | :---: | :---: | :---: |
-| **1** | **10-Day Procurement Bid-Protest Disqualification Pack** (`FAR Part 9` cross-agency ERISA, OSHA/EPA & DOJ arrears on federal/state awardees) | `1,485` primes & subs | [Inspect 3 `.gov` Cases & Parquet](https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_op1_bid_protest_10day_sniper__gold) | [8KB `.bloom`](https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/public_hooks/v_wolf_op1_bid_protest_10day_sniper__gold/v_wolf_op1_bid_protest_10day_sniper__gold.bloom) | [**USD $1,980 Slice / Proforma →**](https://determinationdata.com/checkout/mor?sku=v_wolf_op1_bid_protest_10day_sniper__gold&ref=gh_root_hook1) |
-| **2** | **2-Hop Same-Plant Phoenix & Chameleon Successor Shell Graph** (Spotless new LLC/Corp registrations operating on fined or clawed-back industrial plant addresses) | `4,884` linked shells | [Inspect 3 `.gov` Cases & Parquet](https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_op2_phoenix_chameleon_2hop__gold) | [8KB `.bloom`](https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/public_hooks/v_wolf_op2_phoenix_chameleon_2hop__gold/v_wolf_op2_phoenix_chameleon_2hop__gold.bloom) | [**USD $1,980 Slice / Proforma →**](https://determinationdata.com/checkout/mor?sku=v_wolf_op2_phoenix_chameleon_2hop__gold&ref=gh_root_hook2) |
+| **1** | **10-Day Procurement Bid-Protest Disqualification Pack** (`FAR Part 9` cross-agency ERISA, OSHA/EPA & DOJ arrears on federal/state awardees) | `1,485` primes & subs | [Inspect 3 `.gov` Cases & Parquet](https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_op1_bid_protest_10day_sniper__gold) | [8KB `.bloom`](https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/public_hooks/v_wolf_op1_bid_protest_10day_sniper__gold/v_wolf_op1_bid_protest_10day_sniper__gold.bloom) | [**USD $149 Slice / Proforma →**](https://determinationdata.com/checkout/mor?sku=v_wolf_op1_bid_protest_10day_sniper__gold&ref=gh_root_hook1) |
+| **2** | **2-Hop Same-Plant Phoenix & Chameleon Successor Shell Graph** (Spotless new LLC/Corp registrations operating on fined or clawed-back industrial plant addresses) | `4,884` linked shells | [Inspect 3 `.gov` Cases & Parquet](https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_wolf_op2_phoenix_chameleon_2hop__gold) | [8KB `.bloom`](https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/public_hooks/v_wolf_op2_phoenix_chameleon_2hop__gold/v_wolf_op2_phoenix_chameleon_2hop__gold.bloom) | [**USD $149 Slice / Proforma →**](https://determinationdata.com/checkout/mor?sku=v_wolf_op2_phoenix_chameleon_2hop__gold&ref=gh_root_hook2) |
 | **3** | **81-Month U.S. Real-Economy Hard Statutory Default Nowcast Series** (Monthly dated corporate statutory breach aggregate paired with Treasury `10Y-2Y` curve; zero backfill) | `81` monthly vintages | [Inspect Macro Series & Parquet](https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/tree/main/public_hooks/v_r3_us_macro_real_economy_hard_default_index__gold) | [8KB `.bloom`](https://raw.githubusercontent.com/kolwqaj9-cpu/determinationdata-risk-desk/main/public_hooks/v_r3_us_macro_real_economy_hard_default_index__gold/v_r3_us_macro_real_economy_hard_default_index__gold.bloom) | [**Self-Serve Slice / Proforma →**](https://determinationdata.com/checkout/mor?sku=v_r3_us_macro_real_economy_hard_default_index__gold&ref=gh_root_hook3) |
 
 - **Browse All `103` Specialized Statutory Product Packs:** [`public_hooks/CATALOG_103_SKUS.md`](https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/blob/main/public_hooks/CATALOG_103_SKUS.md)
@@ -158,5 +158,36 @@ penetration, same-address shell clustering and the full offline DuckDB/XLSX doss
 
 ## Offline Python Risk Linter (`statutory-risk-linter` Wheel)
 - **Direct Wheel Download (`v0.2.20261225`):** [https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/releases/download/v0.2.20261225/statutory_risk_linter-0.1.0-py3-none-any.whl](https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/releases/download/v0.2.20261225/statutory_risk_linter-0.1.0-py3-none-any.whl)
-- **Install:** `pip install https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/releases/download/v0.2.20261225/statutory_risk_linter-0.1.0-py3-none-any.whl`
-- **Zero-Plaintext Local ERP Screening:** Pairs directly with [`strata_omni_radar_hash_index.parquet`](https://determinationdata.com/samples/strata_omni_radar_hash_index.parquet) and the remote MCP tollbooth (`https://determinationdata.com/api/mcp`).
+- **Install:** `pip install https://github.com/kolwqaj9-cpu/determinationdata-risk-desk/releases/download/v0.2.20261225/statutory_risk_linter-0.1.0-py3-none-any.whl
+- **Zero-Plaintext Local ERP Screening:** Pairs directly with [`strata_omni_radar_hash_index.parquet`](https://determinationdata.com/samples/strata_omni_radar_hash_index.parquet) and the remote MCP tollbooth (`https://determinationdata.com/api/mcp).
+
+
+---
+
+# DD-FRESH-JUR-US-CA-BURST-7D-990 — Full Corporate Entity Fingerprint Index (Public Verification Layer)
+
+**Publisher:** Strata Data LLC (dba Determination Data) · Business entities only · Non-FCRA · Zero natural-person PII
+
+This public layer exposes **all 297 matched corporate entity fingerprints** from the `DD-FRESH-JUR-US-CA-BURST-7D-990` statutory cross-source reconciliation volume, so compliance engineers can run an exact local blind collision against their own vendor ledger without uploading a single name.
+
+| Field | Public value |
+|---|---|
+| `entity_fingerprint` | SHA-256 derived 16-hex normalized corporate key |
+| `masked_key_prefix` | First 8 hex chars for lookup sharding |
+| `jurisdiction` | Sovereign statutory jurisdiction |
+| `red_flag_tier` | `CROSS_SOURCE_RED_FLAG` / `SINGLE_SOURCE_WATCH` |
+| `hit_source_count` | Number of orthogonal statutory sources agreeing |
+| `enforcement_case_id` | `[LOCKED_TIER_149]` |
+| `penalty_usd_equiv` | `[LOCKED_TIER_149]` |
+| `parent_ultimate_lei` | `[LOCKED_TIER_149]` |
+| `statutory_source_uri` | `[LOCKED_TIER_149]` |
+| `cross_source_hard_key` | `[LOCKED_TIER_149]` |
+
+## Single-Source Normal vs Cross-Source Contradiction (Corporate Entities)
+- Jurisdiction `US_CA`: single-source corporate registry = Active / Good Standing; cross-agency orthogonal alignment = adverse statutory signal. `enforcement_case_id` / `penalty_usd_equiv` / `parent_ultimate_lei` / `statutory_source_uri` = `[LOCKED_TIER_149]`.
+- Jurisdiction `US_CA`: single-source corporate registry = Active / Good Standing; cross-agency orthogonal alignment = adverse statutory signal. `enforcement_case_id` / `penalty_usd_equiv` / `parent_ultimate_lei` / `statutory_source_uri` = `[LOCKED_TIER_149]`.
+
+## Unlock the Full Orthogonal Workpaper ($149 One-Time Software Tool License)
+https://determinationdata.com/checkout/mor?sku=DD-FRESH-JUR-US-CA-BURST-7D-990&gate=certificate&src=bait_kaggle_flagship-dd-fresh-jur-us-ca-burst-7d-990
+
+Pure static · Zero external links · Zero macros · 100% local air-gapped execution · SHA-256 lineage + timestamp proof + Ed25519 signed audit deliverable. Under the $200/$250 corporate-card small-software expense threshold; no vendor onboarding approval required.
